@@ -1,0 +1,14 @@
+{
+  "hash": "f6d9c7ff875b9425",
+  "source": "A browser tests every link against every rule in the tag, which takes time on a page with many links. Set {0} to {1} to omit the tag:",
+  "text": "Un navigateur teste chaque lien par rapport à chaque règle de la balise, ce qui prend du temps sur une page contenant de nombreux liens. Définissez {0} sur {1} pour omettre la balise :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un navigateur teste chaque lien par rapport à chaque règle de la balise, ce qui prend du temps sur une page contenant de nombreux liens. Définissez {0} sur {1} pour omettre la balise :"
+  },
+  "updatedAt": "2026-11-29T23:22:55.155Z"
+}

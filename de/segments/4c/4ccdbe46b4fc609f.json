@@ -1,0 +1,15 @@
+{
+  "hash": "4ccdbe46b4fc609f",
+  "source": "Scripted pages emit their own speculation rules tag scoped to the {0} route patterns, so browsers can prefetch and prerender those targets before a full-page navigation to them. When view transitions are enabled, these pages also opt into declarative cross-document view transitions to animate the navigation. To disable the tag, set {1} to {2}.",
+  "text": "Seiten mit Skripten geben ein eigenes Speculation-Rules-Tag aus, das auf die Routenmuster von {0} beschränkt ist, sodass Browser diese Ziele vor einer vollständigen Seitennavigation vorab abrufen und vorab rendern können. Sind View Transitions aktiviert, nutzen diese Seiten außerdem deklarative dokumentübergreifende View Transitions, um die Navigation zu animieren. Um das Tag zu deaktivieren, setze {1} auf {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b4e99e0d63b56a49",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Seiten mit Skripten geben ein eigenes Speculation-Rules-Tag aus, das auf die Routenmuster von {0} beschränkt ist, sodass Browser diese Ziele vor einer vollständigen Seitennavigation vorab abrufen und vorab rendern können. Sind View Transitions aktiviert, nutzen diese Seiten außerdem deklarative dokumentübergreifende View Transitions, um die Navigation zu animieren. Um das Tag zu deaktivieren, setze {1} auf {2}."
+  },
+  "updatedAt": "2026-11-29T23:22:55.155Z"
+}

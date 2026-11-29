@@ -1,0 +1,14 @@
+{
+  "hash": "f6d9c7ff875b9425",
+  "source": "A browser tests every link against every rule in the tag, which takes time on a page with many links. Set {0} to {1} to omit the tag:",
+  "text": "Ein Browser prüft jeden Link gegen jede Regel im Tag, was auf einer Seite mit vielen Links Zeit kostet. Setze {0} auf {1}, um das Tag wegzulassen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Browser prüft jeden Link gegen jede Regel im Tag, was auf einer Seite mit vielen Links Zeit kostet. Setze {0} auf {1}, um das Tag wegzulassen:"
+  },
+  "updatedAt": "2026-11-29T23:22:55.155Z"
+}

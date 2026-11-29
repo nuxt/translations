@@ -1,0 +1,14 @@
+{
+  "hash": "a13e4d20cc27b36b",
+  "source": "Nuxt emits a {0}speculation rules{/0} tag for {1}routes served without scripts{/1}. Scripted pages that can link to those routes emit their own rules. Supporting browsers then prefetch and prerender the next navigation.",
+  "text": "Nuxt gibt ein {0}Speculation-Rules{/0}-Tag für {1}Routen aus, die ohne Skripte ausgeliefert werden{/1}. Seiten mit Skripten, die auf diese Routen verlinken können, geben ihre eigenen Regeln aus. Unterstützende Browser laden die nächste Navigation dann vorab und führen ein Vorab-Rendering durch.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt gibt ein {0}Speculation-Rules{/0}-Tag für {1}Routen aus, die ohne Skripte ausgeliefert werden{/1}. Seiten mit Skripten, die auf diese Routen verlinken können, geben ihre eigenen Regeln aus. Unterstützende Browser laden die nächste Navigation dann vorab und führen ein Vorab-Rendering durch."
+  },
+  "updatedAt": "2026-11-29T23:22:55.155Z"
+}
