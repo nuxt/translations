@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "e34e7e40b9c6bfe6de50466f7f68dabb2db715ab",
+  "sha": "398ec114b7527699b5f6993bbe568fb8d9e944a6",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -3689,6 +3689,7 @@
       {"hash":"d62c51b12a5e1bf0","kind":"heading","format":"markdown","words":1,"skeleton":"Type-checking"},
       {"hash":"69534e6a089f8cae","kind":"paragraph","format":"markdown","words":13,"skeleton":"By default, Nuxt doesn't check types when you run {0} or {1}, for performance reasons.","placeholders":["link","link"]},
       {"hash":"dec3de8f86cbadb6","kind":"paragraph","format":"markdown","words":13,"skeleton":"To enable type-checking at build or development time, install {0} and {1} as development dependency:","placeholders":["code","code"]},
+      {"hash":"c10ab3993c459d49","kind":"component-slot","format":"markdown","words":14,"skeleton":"{0} is not yet compatible with TypeScript 7, so make sure you install TypeScript 6 for now.","placeholders":["code"]},
       {"hash":"9c8ddac7d4552075","kind":"paragraph","format":"markdown","words":7,"skeleton":"Then, run {0} command to check your types:","placeholders":["link"]},
       {"hash":"14a99b9f9dea3897","kind":"code-label","format":"plain","words":1,"skeleton":"Terminal"},
       {"hash":"c7c9db8e244c16c6","kind":"paragraph","format":"markdown","words":17,"skeleton":"To enable type-checking at build or development time, you can also use the {0} option in your {1} file:","placeholders":["link","code"]},
@@ -11137,7 +11138,7 @@
       {"hash":"a65e6acf430b25f5","kind":"paragraph","format":"markdown","words":4,"skeleton":"**See**: {0}tsconfig.json information{/0}","placeholders":["link"]},
       {"hash":"a00644508de97e85","kind":"heading","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
       {"hash":"54609d7d43b0c0f2","kind":"paragraph","format":"markdown","words":3,"skeleton":"Enable type checking."},
-      {"hash":"ffc269e2ee196f18","kind":"paragraph","format":"markdown","words":36,"skeleton":"If set to {0}, this will type check in development and at build time. Set to {1} to type check only when building, or {2} to type check only in the dev server. Requires installing {3} and {4} as dev dependencies.","placeholders":["code","code","code","code","code"]},
+      {"hash":"ed0a6c76f00489c6","kind":"paragraph","format":"markdown","words":37,"skeleton":"If set to {0}, this will type check in development and at build time. Set to {1} to type check only when building, or {2} to type check only in the dev server. Requires installing {3} (v6) and {4} as dev dependencies.","placeholders":["code","code","code","code","code"]},
       {"hash":"332c963f865ed314","kind":"list-item","format":"markdown","words":1,"skeleton":"**Type**: {0}","placeholders":["code"]},
       {"hash":"208a46c5715f5991","kind":"list-item","format":"markdown","words":1,"skeleton":"**Default:** {0}","placeholders":["code"]},
       {"hash":"e213b1f05363da8d","kind":"paragraph","format":"markdown","words":4,"skeleton":"**See**: {0}Nuxt TypeScript docs{/0}","placeholders":["link"]},

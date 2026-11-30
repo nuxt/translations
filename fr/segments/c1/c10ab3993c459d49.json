@@ -1,0 +1,14 @@
+{
+  "hash": "c10ab3993c459d49",
+  "source": "{0} is not yet compatible with TypeScript 7, so make sure you install TypeScript 6 for now.",
+  "text": "{0} n'est pas encore compatible avec TypeScript 7, veillez donc à installer TypeScript 6 pour le moment.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} n'est pas encore compatible avec TypeScript 7, veillez donc à installer TypeScript 6 pour le moment."
+  },
+  "updatedAt": "2026-11-30T20:26:26.447Z"
+}
