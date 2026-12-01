@@ -1,0 +1,14 @@
+{
+  "hash": "7d2bcf9417fc7b88",
+  "source": "If your module reads a webpack default from {0}, read the Nuxt option it derives from, or the generated configuration in the {1} hook ({2} with the rspack and rsbuild builders):",
+  "text": "Si votre module lit une valeur par défaut de webpack depuis {0}, lisez l'option Nuxt dont elle découle, ou la configuration générée dans le hook {1} ({2} avec les builders rspack et rsbuild) :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre module lit une valeur par défaut de webpack depuis {0}, lisez l'option Nuxt dont elle découle, ou la configuration générée dans le hook {1} ({2} avec les builders rspack et rsbuild) :"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

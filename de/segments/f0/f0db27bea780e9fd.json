@@ -1,0 +1,14 @@
+{
+  "hash": "f0db27bea780e9fd",
+  "source": "Resolving {0} no longer depends on the builder. The builder reads the options when the build starts, so changes that modules make to {1}, {2} or {3} reach the webpack configuration.",
+  "text": "Das Auflösen von {0} hängt nicht mehr vom Builder ab. Der Builder liest die Optionen, wenn der Build startet. Änderungen, die Module an {1}, {2} oder {3} vornehmen, gelangen daher in die webpack-Konfiguration.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Auflösen von {0} hängt nicht mehr vom Builder ab. Der Builder liest die Optionen, wenn der Build startet. Änderungen, die Module an {1}, {2} oder {3} vornehmen, gelangen daher in die webpack-Konfiguration."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

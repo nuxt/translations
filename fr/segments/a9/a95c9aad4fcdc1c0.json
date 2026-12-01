@@ -1,0 +1,14 @@
+{
+  "hash": "a95c9aad4fcdc1c0",
+  "source": "If you set both {0} and {1}, a tag set in the {2} value replaces the list for that tag, and the other tags keep their {3} value.",
+  "text": "Si vous définissez à la fois {0} et {1}, une balise définie dans la valeur de {2} remplace la liste de cette balise, et les autres balises conservent leur valeur de {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous définissez à la fois {0} et {1}, une balise définie dans la valeur de {2} remplace la liste de cette balise, et les autres balises conservent leur valeur de {3}."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "f5e824bc86c6c0df",
+  "source": "{0} holds only what your {1}, layers and modules set. The defaults Nuxt derives for Vite, such as {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} and the {10} and {11} plugin options, are added by {12} when it creates the Vite config. They are not in {13}, so in a module {14} is {15} unless it is configured, and {16} only contains the entries that were configured.",
+  "text": "{0} enthält nur, was deine {1}, Layer und Module setzen. Die Standardwerte, die Nuxt für Vite ableitet, etwa {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} sowie die Plugin-Optionen {10} und {11}, werden von {12} ergänzt, wenn die Vite-Konfiguration erstellt wird. Sie stehen nicht in {13}. In einem Modul ist {14} daher {15}, sofern es nicht konfiguriert wurde, und {16} enthält nur die Einträge, die konfiguriert wurden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält nur, was deine {1}, Layer und Module setzen. Die Standardwerte, die Nuxt für Vite ableitet, etwa {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9} sowie die Plugin-Optionen {10} und {11}, werden von {12} ergänzt, wenn die Vite-Konfiguration erstellt wird. Sie stehen nicht in {13}. In einem Modul ist {14} daher {15}, sofern es nicht konfiguriert wurde, und {16} enthält nur die Einträge, die konfiguriert wurden."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

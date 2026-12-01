@@ -1,0 +1,14 @@
+{
+  "hash": "60c18982faa311a0",
+  "source": "**Default:** {0}, or {1} with the {2} server builder ({3})",
+  "text": "**Par défaut :** {0}, ou {1} avec le builder serveur {2} ({3})",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Par défaut :** {0}, ou {1} avec le builder serveur {2} ({3})"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

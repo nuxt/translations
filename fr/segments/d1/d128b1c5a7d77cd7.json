@@ -1,0 +1,14 @@
+{
+  "hash": "d128b1c5a7d77cd7",
+  "source": "**Vite defaults**: {0} {1}only holds what your config and modules set{/1}, and the Vite builder adds its defaults when it creates the Vite config",
+  "text": "**Valeurs par défaut de Vite** : {0} {1}ne contient que ce que définissent votre configuration et vos modules{/1}, et le builder Vite ajoute ses valeurs par défaut lorsqu'il crée la configuration de Vite",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Valeurs par défaut de Vite** : {0} {1}ne contient que ce que définissent votre configuration et vos modules{/1}, et le builder Vite ajoute ses valeurs par défaut lorsqu'il crée la configuration de Vite"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

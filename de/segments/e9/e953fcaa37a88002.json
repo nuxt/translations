@@ -1,0 +1,14 @@
+{
+  "hash": "e953fcaa37a88002",
+  "source": "**webpack defaults**: {0} and {1} {2}only hold what your config and modules set{/2}, and the webpack and rspack builders add their defaults when they create their configuration",
+  "text": "**webpack-Standardwerte**: {0} und {1} {2}enthalten nur, was deine Konfiguration und deine Module setzen{/2}. Die webpack- und rspack-Builder ergänzen ihre Standardwerte, wenn sie ihre Konfiguration erstellen",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**webpack-Standardwerte**: {0} und {1} {2}enthalten nur, was deine Konfiguration und deine Module setzen{/2}. Die webpack- und rspack-Builder ergänzen ihre Standardwerte, wenn sie ihre Konfiguration erstellen"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

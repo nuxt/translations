@@ -1,0 +1,14 @@
+{
+  "hash": "9d4935d10b8fc947",
+  "source": "Merged on top of the {0}, {1} and {2} options.",
+  "text": "Wird über die Optionen {0}, {1} und {2} zusammengeführt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird über die Optionen {0}, {1} und {2} zusammengeführt."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

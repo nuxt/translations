@@ -1,0 +1,14 @@
+{
+  "hash": "619239927ebe746a",
+  "source": "If the {0} value uses the {1} form, its other keys are kept and its {2} are merged with the tags from {3}.",
+  "text": "Si la valeur de {0} utilise la forme {1}, ses autres clés sont conservées et ses {2} sont fusionnés avec les balises de {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si la valeur de {0} utilise la forme {1}, ses autres clés sont conservées et ses {2} sont fusionnés avec les balises de {3}."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

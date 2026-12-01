@@ -1,0 +1,14 @@
+{
+  "hash": "93f8750afdea927c",
+  "source": "If you read {0} to check a {1} header yourself, also read {2}.",
+  "text": "Si vous lisez {0} pour vérifier vous-même un en-tête {1}, lisez aussi {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous lisez {0} pour vérifier vous-même un en-tête {1}, lisez aussi {2}."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

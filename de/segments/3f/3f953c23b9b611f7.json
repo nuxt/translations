@@ -1,0 +1,14 @@
+{
+  "hash": "3f953c23b9b611f7",
+  "source": "{0} only holds the values set for webpack, which the webpack builder merges on top of {1}, so a module that needs the options the webpack build compiles with has to combine both.",
+  "text": "{0} enthält nur die Werte, die für webpack gesetzt sind und die der webpack-Builder über {1} legt. Ein Modul, das die Optionen benötigt, mit denen der webpack-Build kompiliert, muss daher beide kombinieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält nur die Werte, die für webpack gesetzt sind und die der webpack-Builder über {1} legt. Ein Modul, das die Optionen benötigt, mit denen der webpack-Build kompiliert, muss daher beide kombinieren."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

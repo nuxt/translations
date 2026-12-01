@@ -1,0 +1,14 @@
+{
+  "hash": "14857639321a44f8",
+  "source": "If your module changes a value that the builder derives, such as {0}, assign the option rather than mutating the existing object, which is {1} unless it is configured:",
+  "text": "Wenn dein Modul einen Wert ändert, den der Builder ableitet, etwa {0}, weise die Option neu zu, anstatt das vorhandene Objekt zu verändern. Dieses ist {1}, sofern es nicht konfiguriert wurde:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn dein Modul einen Wert ändert, den der Builder ableitet, etwa {0}, weise die Option neu zu, anstatt das vorhandene Objekt zu verändern. Dieses ist {1}, sofern es nicht konfiguriert wurde:"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

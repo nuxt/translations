@@ -1,0 +1,14 @@
+{
+  "hash": "7f7c98c1c01c8aad",
+  "source": "{0} and {1} only contain the values set in {2}, in layers and by modules. The webpack and rspack builders apply the defaults, such as those of {3}, {4} and {5}, when they create their configuration.",
+  "text": "{0} et {1} ne contiennent que les valeurs définies dans {2}, dans les layers (couches) et par les modules. Les builders webpack et rspack appliquent les valeurs par défaut, comme celles de {3}, {4} et {5}, lorsqu'ils créent leur configuration.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} ne contiennent que les valeurs définies dans {2}, dans les layers (couches) et par les modules. Les builders webpack et rspack appliquent les valeurs par défaut, comme celles de {3}, {4} et {5}, lorsqu'ils créent leur configuration."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

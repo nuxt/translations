@@ -1,0 +1,14 @@
+{
+  "hash": "b91d5ab9108a9fde",
+  "source": "Vue compiler options for every builder are in {0} and {1}. {2} only holds the values set for Vite, which the Vite builder merges on top of them, so a module that needs the options Vite compiles with has to combine both. A module that adds a tag or a node transform to {3} keeps Nuxt's own rules and transforms.",
+  "text": "Les options du compilateur Vue pour tous les builders se trouvent dans {0} et {1}. {2} ne contient que les valeurs définies pour Vite, que le builder Vite fusionne par-dessus celles-ci ; un module qui a besoin des options avec lesquelles Vite compile doit donc combiner les deux. Un module qui ajoute une balise ou une transformation de nœud à {3} conserve les règles et transformations propres à Nuxt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les options du compilateur Vue pour tous les builders se trouvent dans {0} et {1}. {2} ne contient que les valeurs définies pour Vite, que le builder Vite fusionne par-dessus celles-ci ; un module qui a besoin des options avec lesquelles Vite compile doit donc combiner les deux. Un module qui ajoute une balise ou une transformation de nœud à {3} conserve les règles et transformations propres à Nuxt."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "0cba5dff42e679c0",
+  "source": "Writing into {0} works as before, and what you write still takes precedence over the builder's defaults:",
+  "text": "Das Schreiben in {0} funktioniert wie bisher, und was du dort festlegst, hat weiterhin Vorrang vor den Standardwerten des Builders:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Schreiben in {0} funktioniert wie bisher, und was du dort festlegst, hat weiterhin Vorrang vor den Standardwerten des Builders:"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

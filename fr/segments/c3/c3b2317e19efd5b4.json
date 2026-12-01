@@ -1,0 +1,14 @@
+{
+  "hash": "c3b2317e19efd5b4",
+  "source": "The Vite builder owns these defaults, so it derives them from the final Nuxt options when it builds. Changes a module makes to options such as {0} or {1} after {2} has loaded are now reflected in the Vite config.",
+  "text": "Le builder Vite possède ces valeurs par défaut : il les déduit donc des options finales de Nuxt lors du build. Les modifications qu'un module apporte à des options comme {0} ou {1} après le chargement de {2} sont désormais prises en compte dans la configuration de Vite.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le builder Vite possède ces valeurs par défaut : il les déduit donc des options finales de Nuxt lors du build. Les modifications qu'un module apporte à des options comme {0} ou {1} après le chargement de {2} sont désormais prises en compte dans la configuration de Vite."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

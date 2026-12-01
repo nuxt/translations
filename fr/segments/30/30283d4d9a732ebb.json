@@ -1,0 +1,14 @@
+{
+  "hash": "30283d4d9a732ebb",
+  "source": "The objects and arrays that modules write into always exist: {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7} and {8}.",
+  "text": "Les objets et tableaux dans lesquels les modules écrivent existent toujours : {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7} et {8}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les objets et tableaux dans lesquels les modules écrivent existent toujours : {0}, {1}, {2}, {3}, {4}, {5}, {6}, {7} et {8}."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

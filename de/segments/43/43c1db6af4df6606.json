@@ -1,0 +1,14 @@
+{
+  "hash": "43c1db6af4df6606",
+  "source": "If your {0} sets both {1} and {2}, the Vite build uses both, with the Vite value taking precedence for an option set in each. Nuxt's default asset URL rules for {3}, {4}, {5}, {6} and {7} apply whether you set {8} or {9}. To turn one off, give it an empty list of attributes:",
+  "text": "Wenn deine {0} sowohl {1} als auch {2} setzt, verwendet der Vite-Build beide. Bei einer Option, die in beiden gesetzt ist, hat der Vite-Wert Vorrang. Die Standardregeln von Nuxt für Asset-URLs bei {3}, {4}, {5}, {6} und {7} gelten unabhängig davon, ob du {8} oder {9} setzt. Um eine Regel zu deaktivieren, gib ihr eine leere Liste von Attributen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn deine {0} sowohl {1} als auch {2} setzt, verwendet der Vite-Build beide. Bei einer Option, die in beiden gesetzt ist, hat der Vite-Wert Vorrang. Die Standardregeln von Nuxt für Asset-URLs bei {3}, {4}, {5}, {6} und {7} gelten unabhängig davon, ob du {8} oder {9} setzt. Um eine Regel zu deaktivieren, gib ihr eine leere Liste von Attributen:"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

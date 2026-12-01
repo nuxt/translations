@@ -1,0 +1,14 @@
+{
+  "hash": "d67a28e15cd6956c",
+  "source": "The defaults below are applied by {0} when it creates the Vite config. They are not present in {1}, which only holds what your configuration and modules set.",
+  "text": "Les valeurs par défaut ci-dessous sont appliquées par {0} lors de la création de la configuration Vite. Elles ne sont pas présentes dans {1}, qui ne contient que ce que définissent votre configuration et vos modules.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs par défaut ci-dessous sont appliquées par {0} lors de la création de la configuration Vite. Elles ne sont pas présentes dans {1}, qui ne contient que ce que définissent votre configuration et vos modules."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

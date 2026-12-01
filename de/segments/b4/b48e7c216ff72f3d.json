@@ -1,0 +1,14 @@
+{
+  "hash": "b48e7c216ff72f3d",
+  "source": "{0} and {1} are merged on top of {2} and {3}, rather than replacing them. {4} from both are kept.",
+  "text": "{0} und {1} werden über {2} und {3} gelegt, anstatt sie zu ersetzen. {4} aus beiden bleiben erhalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} werden über {2} und {3} gelegt, anstatt sie zu ersetzen. {4} aus beiden bleiben erhalten."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

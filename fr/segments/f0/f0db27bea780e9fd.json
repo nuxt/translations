@@ -1,0 +1,14 @@
+{
+  "hash": "f0db27bea780e9fd",
+  "source": "Resolving {0} no longer depends on the builder. The builder reads the options when the build starts, so changes that modules make to {1}, {2} or {3} reach the webpack configuration.",
+  "text": "La résolution de {0} ne dépend plus du builder. Le builder lit les options au démarrage du build, de sorte que les modifications que les modules apportent à {1}, {2} ou {3} sont prises en compte dans la configuration de webpack.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La résolution de {0} ne dépend plus du builder. Le builder lit les options au démarrage du build, de sorte que les modifications que les modules apportent à {1}, {2} ou {3} sont prises en compte dans la configuration de webpack."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

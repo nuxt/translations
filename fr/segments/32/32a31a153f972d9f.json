@@ -1,0 +1,14 @@
+{
+  "hash": "32a31a153f972d9f",
+  "source": "{0} and {1} also apply to {2}, {3}, {4} and {5}.",
+  "text": "{0} et {1} s'appliquent également à {2}, {3}, {4} et {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} s'appliquent également à {2}, {3}, {4} et {5}."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a1c6883ee9fe8755",
+  "source": "If you set both {0} and {1}, both apply, with the {2} value taking precedence for each option. Previously the {3} value replaced the {4} one. The {5} of {6} run first.",
+  "text": "Si vous définissez à la fois {0} et {1}, les deux s'appliquent, la valeur de {2} étant prioritaire pour chaque option. Auparavant, la valeur de {3} remplaçait celle de {4}. Les {5} de {6} s'exécutent en premier.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous définissez à la fois {0} et {1}, les deux s'appliquent, la valeur de {2} étant prioritaire pour chaque option. Auparavant, la valeur de {3} remplaçait celle de {4}. Les {5} de {6} s'exécutent en premier."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

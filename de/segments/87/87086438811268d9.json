@@ -1,0 +1,14 @@
+{
+  "hash": "87086438811268d9",
+  "source": "Modules can keep writing into {0}, for example pushing to {1} or setting {2}.",
+  "text": "Module können weiterhin in {0} schreiben, zum Beispiel indem sie in {1} pushen oder {2} setzen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Module können weiterhin in {0} schreiben, zum Beispiel indem sie in {1} pushen oder {2} setzen."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cc03c0424532ea94",
+  "source": "Merged on top of {0}.",
+  "text": "Wird über {0} zusammengeführt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird über {0} zusammengeführt."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

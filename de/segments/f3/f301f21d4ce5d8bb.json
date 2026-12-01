@@ -1,0 +1,14 @@
+{
+  "hash": "f301f21d4ce5d8bb",
+  "source": "{0} is applied. Previously it was ignored.",
+  "text": "{0} wird angewendet. Zuvor wurde es ignoriert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} wird angewendet. Zuvor wurde es ignoriert."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

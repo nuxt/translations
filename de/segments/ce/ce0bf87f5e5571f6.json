@@ -1,0 +1,14 @@
+{
+  "hash": "ce0bf87f5e5571f6",
+  "source": "To read the final Vite config, including Nuxt's defaults, use {0} in a Vite plugin, as described in {1}Migration to Vite Environment API{/1}:",
+  "text": "Um die finale Vite-Konfiguration einschließlich der Nuxt-Standardwerte auszulesen, verwende {0} in einem Vite-Plugin, wie in {1}Migration zur Vite Environment API{/1} beschrieben:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um die finale Vite-Konfiguration einschließlich der Nuxt-Standardwerte auszulesen, verwende {0} in einem Vite-Plugin, wie in {1}Migration zur Vite Environment API{/1} beschrieben:"
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

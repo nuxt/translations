@@ -1,0 +1,14 @@
+{
+  "hash": "33ca12fdac36b0c9",
+  "source": "{0}, {1} with each of its loader objects (such as {2} or {3}), and {4} always exist.",
+  "text": "{0}, {1} avec chacun de ses objets de loader (comme {2} ou {3}) et {4} existent toujours.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} avec chacun de ses objets de loader (comme {2} ou {3}) et {4} existent toujours."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "7be04cc7e5c68924",
+  "source": "{0} no longer includes {1}. Each builder still allows the hosts in both.",
+  "text": "{0} enthält {1} nicht mehr. Jeder Builder erlaubt weiterhin die Hosts aus beiden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält {1} nicht mehr. Jeder Builder erlaubt weiterhin die Hosts aus beiden."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

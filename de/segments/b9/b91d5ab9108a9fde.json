@@ -1,0 +1,14 @@
+{
+  "hash": "b91d5ab9108a9fde",
+  "source": "Vue compiler options for every builder are in {0} and {1}. {2} only holds the values set for Vite, which the Vite builder merges on top of them, so a module that needs the options Vite compiles with has to combine both. A module that adds a tag or a node transform to {3} keeps Nuxt's own rules and transforms.",
+  "text": "Die Vue-Compiler-Optionen für alle Builder stehen in {0} und {1}. {2} enthält nur die Werte, die für Vite gesetzt sind und die der Vite-Builder darüber legt. Ein Modul, das die Optionen benötigt, mit denen Vite kompiliert, muss daher beide kombinieren. Ein Modul, das {3} ein Tag oder eine Node-Transformation hinzufügt, behält die eigenen Regeln und Transformationen von Nuxt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Vue-Compiler-Optionen für alle Builder stehen in {0} und {1}. {2} enthält nur die Werte, die für Vite gesetzt sind und die der Vite-Builder darüber legt. Ein Modul, das die Optionen benötigt, mit denen Vite kompiliert, muss daher beide kombinieren. Ein Modul, das {3} ein Tag oder eine Node-Transformation hinzufügt, behält die eigenen Regeln und Transformationen von Nuxt."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}

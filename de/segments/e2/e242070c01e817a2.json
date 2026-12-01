@@ -1,0 +1,14 @@
+{
+  "hash": "e242070c01e817a2",
+  "source": "Configure the esbuild options used by the webpack and rspack builders, which merge {0} on top. The builders apply the defaults below, so {1} only contains the values you set.",
+  "text": "Konfiguriere die esbuild-Optionen, die von den Builders für webpack und rspack verwendet werden und die {0} darüber zusammenführen. Die Builder wenden die unten stehenden Standardwerte an, daher enthält {1} nur die Werte, die du festlegst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Konfiguriere die esbuild-Optionen, die von den Builders für webpack und rspack verwendet werden und die {0} darüber zusammenführen. Die Builder wenden die unten stehenden Standardwerte an, daher enthält {1} nur die Werte, die du festlegst."
+  },
+  "updatedAt": "2026-12-01T19:19:18.820Z"
+}
