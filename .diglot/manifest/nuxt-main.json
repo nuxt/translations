@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "4d063f4132233c4e055140dac2dd931b00406816",
+  "sha": "2cf4baa2650dbff98a72677a5d1620b6990aecbb",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -2029,6 +2029,7 @@
       {"hash":"ce0bf87f5e5571f6","kind":"paragraph","format":"markdown","words":22,"skeleton":"To read the final Vite config, including Nuxt's defaults, use {0} in a Vite plugin, as described in {1}Migration to Vite Environment API{/1}:","placeholders":["code","link"]},
       {"hash":"b91d5ab9108a9fde","kind":"paragraph","format":"markdown","words":56,"skeleton":"Vue compiler options for every builder are in {0} and {1}. {2} only holds the values set for Vite, which the Vite builder merges on top of them, so a module that needs the options Vite compiles with has to combine both. A module that adds a tag or a node transform to {3} keeps Nuxt's own rules and transforms.","placeholders":["code","code","code","code"]},
       {"hash":"43c1db6af4df6606","kind":"paragraph","format":"markdown","words":45,"skeleton":"If your {0} sets both {1} and {2}, the Vite build uses both, with the Vite value taking precedence for an option set in each. Nuxt's default asset URL rules for {3}, {4}, {5}, {6} and {7} apply whether you set {8} or {9}. To turn one off, give it an empty list of attributes:","placeholders":["code","code","code","code","code","code","code","code","code","code"]},
+      {"hash":"5d265195c40f60d7","kind":"paragraph","format":"markdown","words":14,"skeleton":"In the {0} form, the default rules are merged into {1}, so turn one off there.","placeholders":["code","code"]},
       {"hash":"93f8750afdea927c","kind":"paragraph","format":"markdown","words":10,"skeleton":"If you read {0} to check a {1} header yourself, also read {2}.","placeholders":["code","code","code"]},
       {"hash":"b046047d32ff7586","kind":"heading","format":"markdown","words":6,"skeleton":"webpack Defaults Are No Longer in {0}","placeholders":["code"]},
       {"hash":"512707ef0d2f0874","kind":"paragraph","format":"markdown","words":3,"skeleton":"🚦 **Impact Level**: Minimal"},

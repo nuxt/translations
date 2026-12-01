@@ -1,0 +1,14 @@
+{
+  "hash": "5d265195c40f60d7",
+  "source": "In the {0} form, the default rules are merged into {1}, so turn one off there.",
+  "text": "Dans la forme {0}, les règles par défaut sont fusionnées dans {1} ; désactivez-en donc une à cet endroit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans la forme {0}, les règles par défaut sont fusionnées dans {1} ; désactivez-en donc une à cet endroit."
+  },
+  "updatedAt": "2026-12-01T21:58:01.568Z"
+}

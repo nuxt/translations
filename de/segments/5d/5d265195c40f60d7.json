@@ -1,0 +1,14 @@
+{
+  "hash": "5d265195c40f60d7",
+  "source": "In the {0} form, the default rules are merged into {1}, so turn one off there.",
+  "text": "In der Form {0} werden die Standardregeln in {1} zusammengeführt, deaktiviere also dort eine Regel, wenn du sie nicht brauchst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In der Form {0} werden die Standardregeln in {1} zusammengeführt, deaktiviere also dort eine Regel, wenn du sie nicht brauchst."
+  },
+  "updatedAt": "2026-12-01T21:58:01.568Z"
+}
