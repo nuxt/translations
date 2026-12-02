@@ -1,0 +1,14 @@
+{
+  "hash": "e92126e7dd30a5dd",
+  "source": "Whether to auto-import utilities from Vue, Nuxt, modules and your own directories, and generate their global type declarations.",
+  "text": "Legt fest, ob Hilfsfunktionen aus Vue, Nuxt, Modulen und deinen eigenen Verzeichnissen automatisch importiert und ihre globalen Typdeklarationen generiert werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Legt fest, ob Hilfsfunktionen aus Vue, Nuxt, Modulen und deinen eigenen Verzeichnissen automatisch importiert und ihre globalen Typdeklarationen generiert werden."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

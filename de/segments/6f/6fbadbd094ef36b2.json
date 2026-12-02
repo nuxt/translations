@@ -1,0 +1,14 @@
+{
+  "hash": "6fbadbd094ef36b2",
+  "source": "These values only matter to Nitro, so the Nitro server builder derives them when it creates the Nitro config. The two lists hold routes and matchers the user wants applied, so one replacing the other silently dropped entries.",
+  "text": "Diese Werte sind nur für Nitro relevant, daher leitet der Nitro-Server-Builder sie ab, wenn er die Nitro-Konfiguration erstellt. Die beiden Listen enthalten Routen und Matcher, die die Nutzenden angewendet haben möchten, sodass das stille Ersetzen der einen durch die andere Einträge verworfen hat.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Diese Werte sind nur für Nitro relevant, daher leitet der Nitro-Server-Builder sie ab, wenn er die Nitro-Konfiguration erstellt. Die beiden Listen enthalten Routen und Matcher, die die Nutzenden angewendet haben möchten, sodass das stille Ersetzen der einen durch die andere Einträge verworfen hat."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

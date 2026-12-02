@@ -1,0 +1,14 @@
+{
+  "hash": "00a935b06c4b05cd",
+  "source": "Deprecated. Use the top-level {0} option instead, which this object is merged into. Nitro receives {1} with {2} set to {3}.",
+  "text": "Wird nicht mehr empfohlen. Verwende stattdessen die Option {0} auf oberster Ebene, in die dieses Objekt zusammengeführt wird. Nitro erhält {1} mit {2} auf {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird nicht mehr empfohlen. Verwende stattdessen die Option {0} auf oberster Ebene, in die dieses Objekt zusammengeführt wird. Nitro erhält {1} mit {2} auf {3}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

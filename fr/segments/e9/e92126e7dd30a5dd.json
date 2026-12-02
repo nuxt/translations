@@ -1,0 +1,14 @@
+{
+  "hash": "e92126e7dd30a5dd",
+  "source": "Whether to auto-import utilities from Vue, Nuxt, modules and your own directories, and generate their global type declarations.",
+  "text": "Indique s'il faut importer automatiquement les utilitaires de Vue, de Nuxt, des modules et de vos propres répertoires, et générer leurs déclarations de types globales.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique s'il faut importer automatiquement les utilitaires de Vue, de Nuxt, des modules et de vos propres répertoires, et générer leurs déclarations de types globales."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

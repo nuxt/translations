@@ -1,0 +1,14 @@
+{
+  "hash": "74844201b630b67e",
+  "source": "Assigning a boolean to {0} still works, but no longer type-checks. Set {1} instead:",
+  "text": "Affecter un booléen à {0} fonctionne toujours, mais n'est plus validé par le typage. Définissez plutôt {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Affecter un booléen à {0} fonctionne toujours, mais n'est plus validé par le typage. Définissez plutôt {1} :"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

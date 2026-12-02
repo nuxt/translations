@@ -1,0 +1,14 @@
+{
+  "hash": "18e6ef54686c816e",
+  "source": "{0}, which is the same object as {1}, no longer contains {2}, and keeps a relative {3} such as {4} as configured. {5} adds the prefix and resolves the base URL in the runtime config it passes to Nitro, after the {6} hook.",
+  "text": "{0}, qui est le même objet que {1}, ne contient plus {2} et conserve tel que configuré un {3} relatif comme {4}. {5} ajoute le préfixe et résout l'URL de base dans le runtime config qu'il transmet à Nitro, après le hook {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, qui est le même objet que {1}, ne contient plus {2} et conserve tel que configuré un {3} relatif comme {4}. {5} ajoute le préfixe et résout l'URL de base dans le runtime config qu'il transmet à Nitro, après le hook {6}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

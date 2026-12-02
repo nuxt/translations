@@ -1,0 +1,14 @@
+{
+  "hash": "bccb16773c96a023",
+  "source": "{0} is always an object. {1} and {2} become {3} and {4}, and a {5} string becomes an array. The pages module sets {6} and the default {7} once it has run, as it did before.",
+  "text": "{0} ist immer ein Objekt. {1} und {2} werden zu {3} und {4}, und ein {5}-String wird zu einem Array. Das Seiten-Modul setzt {6} und den Standardwert von {7}, sobald es ausgeführt wurde, wie zuvor.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist immer ein Objekt. {1} und {2} werden zu {3} und {4}, und ein {5}-String wird zu einem Array. Das Seiten-Modul setzt {6} und den Standardwert von {7}, sobald es ausgeführt wurde, wie zuvor."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "594291bb5b7aee67",
+  "source": "{0} always has {1}, {2}, {3}, {4}, {5}, {6}, {7} and {8}. The built-in presets, the {9} virtual module and the build directory transform are still added by the imports module, so they are not listed in {10}.",
+  "text": "{0} contient toujours {1}, {2}, {3}, {4}, {5}, {6}, {7} et {8}. Les presets intégrés, le module virtuel {9} et la transformation du répertoire de build sont toujours ajoutés par le module imports ; ils ne figurent donc pas dans {10}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} contient toujours {1}, {2}, {3}, {4}, {5}, {6}, {7} et {8}. Les presets intégrés, le module virtuel {9} et la transformation du répertoire de build sont toujours ajoutés par le module imports ; ils ne figurent donc pas dans {10}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

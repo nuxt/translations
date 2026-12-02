@@ -1,0 +1,14 @@
+{
+  "hash": "d33abb12d1bd61f6",
+  "source": "The defaults used to be split between config loading and each module's own {0}, so a module reading {1} or {2} saw a different value from the one Nuxt used.",
+  "text": "Die Standardwerte waren früher zwischen dem Laden der Konfiguration und dem jeweils eigenen {0} der einzelnen Module aufgeteilt, sodass ein Modul, das {1} oder {2} las, einen anderen Wert sah als den, den Nuxt verwendete.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Standardwerte waren früher zwischen dem Laden der Konfiguration und dem jeweils eigenen {0} der einzelnen Module aufgeteilt, sodass ein Modul, das {1} oder {2} las, einen anderen Wert sah als den, den Nuxt verwendete."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

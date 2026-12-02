@@ -1,0 +1,14 @@
+{
+  "hash": "00a935b06c4b05cd",
+  "source": "Deprecated. Use the top-level {0} option instead, which this object is merged into. Nitro receives {1} with {2} set to {3}.",
+  "text": "Obsolète. Utilisez plutôt l'option de premier niveau {0}, dans laquelle cet objet est fusionné. Nitro reçoit {1} avec {2} défini sur {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Obsolète. Utilisez plutôt l'option de premier niveau {0}, dans laquelle cet objet est fusionné. Nitro reçoit {1} avec {2} défini sur {3}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

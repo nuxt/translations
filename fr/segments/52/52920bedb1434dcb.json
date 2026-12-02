@@ -1,0 +1,14 @@
+{
+  "hash": "52920bedb1434dcb",
+  "source": "**Nitro-only values**: {0} {1}no longer contains {2}{/1}, and {3} only applies to Nitro",
+  "text": "**Valeurs propres à Nitro** : {0} {1}ne contient plus {2}{/1}, et {3} ne s'applique qu'à Nitro",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Valeurs propres à Nitro** : {0} {1}ne contient plus {2}{/1}, et {3} ne s'applique qu'à Nitro"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

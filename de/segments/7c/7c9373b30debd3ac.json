@@ -1,0 +1,14 @@
+{
+  "hash": "7c9373b30debd3ac",
+  "source": "If you read {0}, it is an array. When the config doesn't set it, it is {1} until the pages module has run and set the default, so a module that reads it earlier needs to handle {2}.",
+  "text": "Wenn du {0} liest, ist es ein Array. Wenn die Konfiguration es nicht setzt, ist es {1}, bis das Seiten-Modul ausgeführt wurde und den Standardwert gesetzt hat. Ein Modul, das es früher liest, muss daher {2} berücksichtigen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du {0} liest, ist es ein Array. Wenn die Konfiguration es nicht setzt, ist es {1}, bis das Seiten-Modul ausgeführt wurde und den Standardwert gesetzt hat. Ein Modul, das es früher liest, muss daher {2} berücksichtigen."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

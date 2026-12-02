@@ -1,0 +1,14 @@
+{
+  "hash": "e2ecaa1aac862be0",
+  "source": "{0} is always an object with every toggle set to {1} or {2}.",
+  "text": "{0} ist immer ein Objekt, bei dem jeder Schalter auf {1} oder {2} gesetzt ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist immer ein Objekt, bei dem jeder Schalter auf {1} oder {2} gesetzt ist."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

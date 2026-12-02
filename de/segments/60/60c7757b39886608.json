@@ -1,0 +1,14 @@
+{
+  "hash": "60c7757b39886608",
+  "source": "{0} no longer has {1}, which was always {2}.",
+  "text": "{0} hat kein {1} mehr, das immer {2} war.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} hat kein {1} mehr, das immer {2} war."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

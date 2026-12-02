@@ -1,0 +1,14 @@
+{
+  "hash": "eb54e713b0c7c8df",
+  "source": "The defaults of {0}, {1} and {2} are applied when {3} is loaded, so modules see them in {4} rather than only inside the built-in modules:",
+  "text": "Les valeurs par défaut de {0}, {1} et {2} sont appliquées lors du chargement de {3}, de sorte que les modules les voient dans {4} et non plus seulement à l'intérieur des modules intégrés :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs par défaut de {0}, {1} et {2} sont appliquées lors du chargement de {3}, de sorte que les modules les voient dans {4} et non plus seulement à l'intérieur des modules intégrés :"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

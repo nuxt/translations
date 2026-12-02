@@ -1,0 +1,14 @@
+{
+  "hash": "79bd1c83405a46d0",
+  "source": "When {0} or {1} is set in both {2} and {3}, the two lists are combined, and Nuxt warns with {4}. Previously the {5} list replaced the top-level one, so a config that sets both now prerenders the routes from both. Any other key in {6} still replaces the same key in {7}.",
+  "text": "Lorsque {0} ou {1} est défini à la fois dans {2} et dans {3}, les deux listes sont combinées et Nuxt émet un avertissement avec {4}. Auparavant, la liste de {5} remplaçait celle du niveau supérieur ; une configuration qui définit les deux prérend donc désormais les routes des deux listes. Toute autre clé de {6} remplace toujours la même clé de {7}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque {0} ou {1} est défini à la fois dans {2} et dans {3}, les deux listes sont combinées et Nuxt émet un avertissement avec {4}. Auparavant, la liste de {5} remplaçait celle du niveau supérieur ; une configuration qui définit les deux prérend donc désormais les routes des deux listes. Toute autre clé de {6} remplace toujours la même clé de {7}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

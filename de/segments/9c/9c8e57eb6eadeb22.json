@@ -1,0 +1,14 @@
+{
+  "hash": "9c8e57eb6eadeb22",
+  "source": "If your module checks {0} against a boolean, read {1} instead. This works in Nuxt 4 and Nuxt 5:",
+  "text": "Wenn dein Modul {0} mit einem Boolean vergleicht, lies stattdessen {1}. Das funktioniert in Nuxt 4 und Nuxt 5:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn dein Modul {0} mit einem Boolean vergleicht, lies stattdessen {1}. Das funktioniert in Nuxt 4 und Nuxt 5:"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

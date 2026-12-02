@@ -1,0 +1,14 @@
+{
+  "hash": "d2ba31ec8c647a5d",
+  "source": "{0} only changes the channels Nitro forwards. {1} no longer reflects it.",
+  "text": "{0} ändert nur die Kanäle, die Nitro weiterleitet. {1} spiegelt dies nicht mehr wider.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ändert nur die Kanäle, die Nitro weiterleitet. {1} spiegelt dies nicht mehr wider."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

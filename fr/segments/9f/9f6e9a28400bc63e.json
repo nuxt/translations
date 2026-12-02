@@ -1,0 +1,14 @@
+{
+  "hash": "9f6e9a28400bc63e",
+  "source": "If you read {0} as a boolean, read the toggle you need instead, for example {1}.",
+  "text": "Si vous lisez {0} comme un booléen, lisez plutôt l'option dont vous avez besoin, par exemple {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous lisez {0} comme un booléen, lisez plutôt l'option dont vous avez besoin, par exemple {1}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

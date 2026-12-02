@@ -1,0 +1,14 @@
+{
+  "hash": "4a51cccaddd29e57",
+  "source": "To read the runtime config Nitro uses, read {0} from a {1} hook:",
+  "text": "Pour lire le runtime config utilisé par Nitro, lisez {0} depuis un hook {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour lire le runtime config utilisé par Nitro, lisez {0} depuis un hook {1} :"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

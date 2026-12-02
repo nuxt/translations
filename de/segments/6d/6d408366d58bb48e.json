@@ -1,0 +1,14 @@
+{
+  "hash": "6d408366d58bb48e",
+  "source": "Whether to auto-import Nuxt's versions of {0}, {1} and {2}. The idle callbacks are polyfilled in browsers without them, and {3} reports calls made during server-side rendering.",
+  "text": "Legt fest, ob die Nuxt-Versionen von {0}, {1} und {2} automatisch importiert werden. Die Idle-Callbacks werden in Browsern, die sie nicht unterstützen, per Polyfill bereitgestellt, und {3} meldet Aufrufe, die beim serverseitigen Rendering erfolgen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Legt fest, ob die Nuxt-Versionen von {0}, {1} und {2} automatisch importiert werden. Die Idle-Callbacks werden in Browsern, die sie nicht unterstützen, per Polyfill bereitgestellt, und {3} meldet Aufrufe, die beim serverseitigen Rendering erfolgen."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

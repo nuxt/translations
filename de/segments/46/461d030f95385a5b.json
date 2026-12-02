@@ -1,0 +1,14 @@
+{
+  "hash": "461d030f95385a5b",
+  "source": "A value set in {0} in {1} is merged into {2}. Previously it was ignored.",
+  "text": "Ein Wert, der in {0} in {1} gesetzt wird, wird in {2} übernommen. Zuvor wurde er ignoriert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Wert, der in {0} in {1} gesetzt wird, wird in {2} übernommen. Zuvor wurde er ignoriert."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

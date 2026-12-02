@@ -1,0 +1,15 @@
+{
+  "hash": "fa7ab38b7fa7ec86",
+  "source": "The top-level {0} option applies whichever {1} you use. Builder-specific options, such as Nitro's {2} or {3}, can be set in {4}. {5} and {6} are added to the top-level lists.",
+  "text": "Die Option {0} auf oberster Ebene gilt unabhängig davon, welchen {1} du verwendest. Builder-spezifische Optionen, wie {2} oder {3} von Nitro, lassen sich in {4} festlegen. {5} und {6} werden zu den Listen auf oberster Ebene hinzugefügt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2e58615ce40a5785",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Option {0} auf oberster Ebene gilt unabhängig davon, welchen {1} du verwendest. Builder-spezifische Optionen, wie {2} oder {3} von Nitro, lassen sich in {4} festlegen. {5} und {6} werden zu den Listen auf oberster Ebene hinzugefügt."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

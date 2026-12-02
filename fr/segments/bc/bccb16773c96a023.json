@@ -1,0 +1,14 @@
+{
+  "hash": "bccb16773c96a023",
+  "source": "{0} is always an object. {1} and {2} become {3} and {4}, and a {5} string becomes an array. The pages module sets {6} and the default {7} once it has run, as it did before.",
+  "text": "{0} est toujours un objet. {1} et {2} deviennent {3} et {4}, et une chaîne {5} devient un tableau. Le module pages définit {6} et la valeur par défaut de {7} une fois exécuté, comme auparavant.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours un objet. {1} et {2} deviennent {3} et {4}, et une chaîne {5} devient un tableau. Le module pages définit {6} et la valeur par défaut de {7} une fois exécuté, comme auparavant."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "53f6541b94a977eb",
+  "source": "Deprecated. Use the top-level {0} option instead. A route set here replaces the same route in {1}.",
+  "text": "Obsolète. Utilisez plutôt l'option de premier niveau {0}. Une route définie ici remplace la même route dans {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Obsolète. Utilisez plutôt l'option de premier niveau {0}. Une route définie ici remplace la même route dans {1}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

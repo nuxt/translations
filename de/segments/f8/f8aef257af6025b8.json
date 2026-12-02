@@ -1,0 +1,14 @@
+{
+  "hash": "f8aef257af6025b8",
+  "source": "**Built-in module options**: The defaults of {0}, {1} and {2} are {3}in {4} from the start{/3}, and {5} is always an object",
+  "text": "**Optionen der integrierten Module**: Die Standardwerte von {0}, {1} und {2} werden {3}von Anfang an in {4} gesetzt{/3}, und {5} ist immer ein Objekt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Optionen der integrierten Module**: Die Standardwerte von {0}, {1} und {2} werden {3}von Anfang an in {4} gesetzt{/3}, und {5} ist immer ein Objekt"
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

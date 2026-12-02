@@ -1,0 +1,14 @@
+{
+  "hash": "7c9373b30debd3ac",
+  "source": "If you read {0}, it is an array. When the config doesn't set it, it is {1} until the pages module has run and set the default, so a module that reads it earlier needs to handle {2}.",
+  "text": "Si vous lisez {0}, il s'agit d'un tableau. Lorsque la configuration ne le définit pas, il vaut {1} jusqu'à ce que le module pages soit exécuté et définisse la valeur par défaut ; un module qui le lit plus tôt doit donc gérer {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous lisez {0}, il s'agit d'un tableau. Lorsque la configuration ne le définit pas, il vaut {1} jusqu'à ce que le module pages soit exécuté et définisse la valeur par défaut ; un module qui le lit plus tôt doit donc gérer {2}."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}

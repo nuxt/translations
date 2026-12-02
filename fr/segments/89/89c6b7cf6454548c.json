@@ -1,0 +1,14 @@
+{
+  "hash": "89c6b7cf6454548c",
+  "source": "{0} is always a boolean.",
+  "text": "{0} est toujours un booléen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours un booléen."
+  },
+  "updatedAt": "2026-12-02T01:42:29.054Z"
+}
