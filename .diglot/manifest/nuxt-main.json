@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "5616c7350cf164d26ef2da5ac1624be385fc9c34",
+  "sha": "c3a99cbcbfa9b0dff50c9470dd0ec8480ded6d7b",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -6795,7 +6795,7 @@
       {"hash":"526e0087cc3f254d","kind":"table-cell","format":"markdown","words":1,"skeleton":"Description"},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
-      {"hash":"367fae49deaabf91","kind":"table-cell","format":"markdown","words":1,"skeleton":"{0} + {1}destr{/1}.","placeholders":["code","link"]},
+      {"hash":"17c5de5aa3f60960","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0} + {1}","placeholders":["code","code"]},
       {"hash":"1ec502cfc02b419b","kind":"table-cell","format":"markdown","words":64,"skeleton":"Custom function to decode the cookie value. Since the value of a cookie has a limited character set (and must be a simple string), this function can be used to decode a previously encoded cookie value into a JavaScript string or other object.{0}**Note:** If an error is thrown from this function, the original, non-decoded cookie value will be returned as the cookie's value.","placeholders":["break"]},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
