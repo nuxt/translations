@@ -1,0 +1,14 @@
+{
+  "hash": "ba229109ef2844a3",
+  "source": "**Normalized options**: {0}, {1} and {2} {3}are always objects{/3}, and {4} and {5} are removed",
+  "text": "**Options normalisées** : {0}, {1} et {2} {3}sont toujours des objets{/3}, et {4} et {5} sont supprimés",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Options normalisées** : {0}, {1} et {2} {3}sont toujours des objets{/3}, et {4} et {5} sont supprimés"
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

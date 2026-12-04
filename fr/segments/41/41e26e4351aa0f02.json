@@ -1,0 +1,14 @@
+{
+  "hash": "41e26e4351aa0f02",
+  "source": "If you read {0} or {1} from {2}, read the layers from {3} instead, or use {4} from {5} for their directories.",
+  "text": "Si vous lisez {0} ou {1} depuis {2}, lisez plutôt les layers depuis {3}, ou utilisez {4} de {5} pour leurs répertoires.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous lisez {0} ou {1} depuis {2}, lisez plutôt les layers depuis {3}, ou utilisez {4} de {5} pour leurs répertoires."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

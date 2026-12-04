@@ -1,0 +1,14 @@
+{
+  "hash": "928cd74027b5607a",
+  "source": "{0} is always a map of dates with a {1} key, including the dates set with the {2} and {3} environment variables. {4} becomes {5}. Modules already saw this map, and now the result of {6} has it too. If no date is configured, {7} is an empty string until Nuxt starts and applies its fallback date.",
+  "text": "{0} est toujours une table de dates avec une clé {1}, y compris les dates définies avec les variables d'environnement {2} et {3}. {4} devient {5}. Les modules voyaient déjà cette table, et désormais le résultat de {6} la contient aussi. Si aucune date n'est configurée, {7} est une chaîne vide jusqu'à ce que Nuxt démarre et applique sa date de repli.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours une table de dates avec une clé {1}, y compris les dates définies avec les variables d'environnement {2} et {3}. {4} devient {5}. Les modules voyaient déjà cette table, et désormais le résultat de {6} la contient aussi. Si aucune date n'est configurée, {7} est une chaîne vide jusqu'à ce que Nuxt démarre et applique sa date de repli."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

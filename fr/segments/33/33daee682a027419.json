@@ -1,0 +1,14 @@
+{
+  "hash": "33daee682a027419",
+  "source": "If your module also supports Nuxt 4, where {0} can still be a boolean or an object without {1}, use a check that works with both:",
+  "text": "Si votre module prend aussi en charge Nuxt 4, où {0} peut encore être un booléen ou un objet sans {1}, utilisez une vérification qui fonctionne dans les deux cas :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre module prend aussi en charge Nuxt 4, où {0} peut encore être un booléen ou un objet sans {1}, utilisez une vérification qui fonctionne dans les deux cas :"
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

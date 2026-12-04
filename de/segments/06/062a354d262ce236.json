@@ -1,0 +1,14 @@
+{
+  "hash": "062a354d262ce236",
+  "source": "Nuxt normalizes these options when it loads {0}, so {1} no longer holds them in the shape they were written in:",
+  "text": "Nuxt normalisiert diese Optionen beim Laden von {0}, sodass {1} sie nicht mehr in der Form enthält, in der sie geschrieben wurden:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt normalisiert diese Optionen beim Laden von {0}, sodass {1} sie nicht mehr in der Form enthält, in der sie geschrieben wurden:"
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

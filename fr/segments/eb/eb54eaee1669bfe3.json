@@ -1,0 +1,14 @@
+{
+  "hash": "eb54eaee1669bfe3",
+  "source": "{0} is always an object with a boolean {1}, which defaults to {2}. {3} becomes {4}.",
+  "text": "{0} est toujours un objet avec un booléen {1}, dont la valeur par défaut est {2}. {3} devient {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours un objet avec un booléen {1}, dont la valeur par défaut est {2}. {3} devient {4}."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "fcc20edd66593b7e",
+  "source": "Code that reads {0} or {1} had to handle a boolean and an object, and a check such as {2} treated {3} as enabled. {4} and {5} are consumed when layers are loaded, so they had no value left in {6}.",
+  "text": "Le code qui lit {0} ou {1} devait gérer un booléen et un objet, et une vérification telle que {2} considérait {3} comme activé. {4} et {5} sont consommés lors du chargement des layers, ils n'avaient donc plus de valeur dans {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le code qui lit {0} ou {1} devait gérer un booléen et un objet, et une vérification telle que {2} considérait {3} comme activé. {4} et {5} sont consommés lors du chargement des layers, ils n'avaient donc plus de valeur dans {6}."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

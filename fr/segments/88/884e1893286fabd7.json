@@ -1,0 +1,14 @@
+{
+  "hash": "884e1893286fabd7",
+  "source": "{0} and {1} are removed. They are still accepted in {2}, and the layers they point to are listed in {3}.",
+  "text": "{0} et {1} sont supprimés. Ils sont toujours acceptés dans {2}, et les layers vers lesquels ils pointent sont listés dans {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} sont supprimés. Ils sont toujours acceptés dans {2}, et les layers vers lesquels ils pointent sont listés dans {3}."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

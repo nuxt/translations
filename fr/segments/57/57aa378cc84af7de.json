@@ -1,0 +1,14 @@
+{
+  "hash": "57aa378cc84af7de",
+  "source": "If your module reads {0}, check {1}:",
+  "text": "Si votre module lit {0}, vérifiez {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre module lit {0}, vérifiez {1} :"
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}

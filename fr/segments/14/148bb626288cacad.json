@@ -1,0 +1,14 @@
+{
+  "hash": "148bb626288cacad",
+  "source": "{0} is always an object. {1} becomes {2} and {3} becomes {4}. When {5} is not set, {6} is not set either, and {7} asks for consent as before. With the {8} environment variable set, {9} is {10}.",
+  "text": "{0} est toujours un objet. {1} devient {2} et {3} devient {4}. Lorsque {5} n'est pas défini, {6} ne l'est pas non plus, et {7} demande le consentement comme auparavant. Avec la variable d'environnement {8} définie, {9} vaut {10}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours un objet. {1} devient {2} et {3} devient {4}. Lorsque {5} n'est pas défini, {6} ne l'est pas non plus, et {7} demande le consentement comme auparavant. Avec la variable d'environnement {8} définie, {9} vaut {10}."
+  },
+  "updatedAt": "2026-12-04T19:56:03.206Z"
+}
