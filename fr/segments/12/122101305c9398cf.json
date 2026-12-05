@@ -1,0 +1,14 @@
+{
+  "hash": "122101305c9398cf",
+  "source": "If your module keeps a reference to {0} and changes it in a later hook, read {1} again in that hook.",
+  "text": "Si votre module conserve une référence à {0} et la modifie dans un hook ultérieur, relisez {1} dans ce hook.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre module conserve une référence à {0} et la modifie dans un hook ultérieur, relisez {1} dans ce hook."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

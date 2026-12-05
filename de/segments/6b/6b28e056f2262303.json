@@ -1,0 +1,14 @@
+{
+  "hash": "6b28e056f2262303",
+  "source": "**Vue node transforms**: Nuxt's own {0} are {1}in {2}{/1} rather than in the Vue compiler options of each builder",
+  "text": "**Vue-Node-Transforms**: Die eigenen {0} von Nuxt sind {1}in {2}{/1} enthalten und nicht in den Vue-Compiler-Optionen des jeweiligen Builders",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Vue-Node-Transforms**: Die eigenen {0} von Nuxt sind {1}in {2}{/1} enthalten und nicht in den Vue-Compiler-Optionen des jeweiligen Builders"
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

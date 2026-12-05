@@ -1,0 +1,14 @@
+{
+  "hash": "c26c793511537d6f",
+  "source": "Nuxt adds its own {0} here, and each builder merges its own Vue compiler options on top.",
+  "text": "Nuxt ajoute ici ses propres {0}, et chaque builder y fusionne ses propres options du compilateur Vue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt ajoute ici ses propres {0}, et chaque builder y fusionne ses propres options du compilateur Vue."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

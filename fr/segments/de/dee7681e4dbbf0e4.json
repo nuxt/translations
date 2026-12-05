@@ -1,0 +1,15 @@
+{
+  "hash": "dee7681e4dbbf0e4",
+  "source": "Options passed to {0}. {1} is merged on top of the {2}, {3} and {4} options.",
+  "text": "Options transmises à {0}. {1} est fusionné par-dessus les options {2}, {3} et {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "cb062f850dbd39dd",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Options transmises à {0}. {1} est fusionné par-dessus les options {2}, {3} et {4}."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

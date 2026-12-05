@@ -1,0 +1,14 @@
+{
+  "hash": "837bb822d92fde12",
+  "source": "Nuxt appends the component resolution transform in the {0} hook and the other two in {1}, after the {2} already in {3}. Each time, it assigns a new {4} object.",
+  "text": "Nuxt hängt die Transform für die Komponentenauflösung im {0}-Hook an und die beiden anderen in {1}, nach den {2}, die bereits in {3} stehen. Dabei weist es jedes Mal ein neues {4}-Objekt zu.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt hängt die Transform für die Komponentenauflösung im {0}-Hook an und die beiden anderen in {1}, nach den {2}, die bereits in {3} stehen. Dabei weist es jedes Mal ein neues {4}-Objekt zu."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

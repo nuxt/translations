@@ -1,0 +1,14 @@
+{
+  "hash": "7ff8bfb61487b391",
+  "source": "If your module adds a node transform that changes which component an element renders, for example by renaming its tag, and Nuxt should resolve the new component, add it to {0} in the setup of your module, so it runs before Nuxt's transforms.",
+  "text": "Wenn dein Modul eine Node-Transform hinzufügt, die ändert, welche Komponente ein Element rendert, etwa indem sie dessen Tag umbenennt, und Nuxt die neue Komponente auflösen soll, füge sie im Setup deines Moduls zu {0} hinzu, damit sie vor den Transforms von Nuxt läuft.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn dein Modul eine Node-Transform hinzufügt, die ändert, welche Komponente ein Element rendert, etwa indem sie dessen Tag umbenennt, und Nuxt die neue Komponente auflösen soll, füge sie im Setup deines Moduls zu {0} hinzu, damit sie vor den Transforms von Nuxt läuft."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

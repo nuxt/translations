@@ -1,0 +1,14 @@
+{
+  "hash": "bcbeeb46d2f13402",
+  "source": "As a result, the {0} set in {1}, {2} or {3} run after Nuxt's.",
+  "text": "Par conséquent, les {0} définis dans {1}, {2} ou {3} s'exécutent après ceux de Nuxt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par conséquent, les {0} définis dans {1}, {2} ou {3} s'exécutent après ceux de Nuxt."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

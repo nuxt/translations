@@ -1,0 +1,14 @@
+{
+  "hash": "77b1439e81d4c546",
+  "source": "Each builder merges its own Vue compiler options on top of {0}, so Nuxt adds its transforms in one place, and a module that replaces the compiler options of one builder keeps them.",
+  "text": "Chaque builder fusionne ses propres options du compilateur Vue par-dessus {0}, de sorte que Nuxt ajoute ses transformations à un seul endroit, et qu'un module qui remplace les options du compilateur d'un builder les conserve.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Chaque builder fusionne ses propres options du compilateur Vue par-dessus {0}, de sorte que Nuxt ajoute ses transformations à un seul endroit, et qu'un module qui remplace les options du compilateur d'un builder les conserve."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "77b1439e81d4c546",
+  "source": "Each builder merges its own Vue compiler options on top of {0}, so Nuxt adds its transforms in one place, and a module that replaces the compiler options of one builder keeps them.",
+  "text": "Jeder Builder führt seine eigenen Vue-Compiler-Optionen oben auf {0} zusammen. So fügt Nuxt seine Transforms an einer einzigen Stelle hinzu, und ein Modul, das die Compiler-Optionen eines Builders ersetzt, behält sie bei.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Builder führt seine eigenen Vue-Compiler-Optionen oben auf {0} zusammen. So fügt Nuxt seine Transforms an einer einzigen Stelle hinzu, und ein Modul, das die Compiler-Optionen eines Builders ersetzt, behält sie bei."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "2a0eb0d27e839f70",
+  "source": "The Vue compiler {0} that Nuxt adds for component resolution, template diagnostics and {1} are in {2}, which every builder reads. {3}, {4} and {5} only hold what your config and modules set.",
+  "text": "Die Vue-Compiler-{0}, die Nuxt für die Komponentenauflösung, Vorlagendiagnosen und {1} hinzufügt, befinden sich in {2}, das jeder Builder liest. {3}, {4} und {5} enthalten nur das, was deine Konfiguration und deine Module festlegen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Vue-Compiler-{0}, die Nuxt für die Komponentenauflösung, Vorlagendiagnosen und {1} hinzufügt, befinden sich in {2}, das jeder Builder liest. {3}, {4} und {5} enthalten nur das, was deine Konfiguration und deine Module festlegen."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

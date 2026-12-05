@@ -1,0 +1,14 @@
+{
+  "hash": "fd76de622a2a4528",
+  "source": "If your module looks for one of Nuxt's transforms in the compiler options of a builder, read {0} instead.",
+  "text": "Si votre module recherche l'une des transformations de Nuxt dans les options du compilateur d'un builder, lisez plutôt {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre module recherche l'une des transformations de Nuxt dans les options du compilateur d'un builder, lisez plutôt {0}."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "6bcdfbf841c7abea",
+  "source": "The Rsbuild builder does not read the {0} options, so move any you set to the {1} option. For example, {2} becomes {3}, which is merged on top of the {4} options in the same way, and options for one build go under {5} or {6}. PostCSS plugins are still configured with {7}, and {8} writes an {9}Rsdoctor{/9} report.",
+  "text": "Le builder Rsbuild ne lit pas les options {0} ; déplacez donc celles que vous avez définies vers l'option {1}. Par exemple, {2} devient {3}, qui est fusionnée par-dessus les options {4} de la même manière, et les options propres à un build se placent sous {5} ou {6}. Les plugins PostCSS se configurent toujours avec {7}, et {8} génère un rapport {9}Rsdoctor{/9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "938dcf367892b98a",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le builder Rsbuild ne lit pas les options {0} ; déplacez donc celles que vous avez définies vers l'option {1}. Par exemple, {2} devient {3}, qui est fusionnée par-dessus les options {4} de la même manière, et les options propres à un build se placent sous {5} ou {6}. Les plugins PostCSS se configurent toujours avec {7}, et {8} génère un rapport {9}Rsdoctor{/9}."
+  },
+  "updatedAt": "2026-12-05T00:26:51.713Z"
+}
