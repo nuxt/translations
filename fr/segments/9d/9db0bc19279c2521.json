@@ -1,0 +1,15 @@
+{
+  "hash": "9db0bc19279c2521",
+  "source": "The Nitro {0} and {1} builders are experimental. With the Vite app builder, Vite builds the server and {2} is ignored.",
+  "text": "Les builders {0} et {1} de Nitro sont expérimentaux. Avec le builder d'application Vite, Vite construit le serveur et {2} est ignoré.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9208dc1900e30bc0",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les builders {0} et {1} de Nitro sont expérimentaux. Avec le builder d'application Vite, Vite construit le serveur et {2} est ignoré."
+  },
+  "updatedAt": "2026-12-05T18:12:46.546Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "9c26f9f29dc8e201",
+  "source": "The server builder decides which of the two paths is in use. A server builder declares whether its build is a pass of its own, run after the app build, or an environment of the app builder's build. {0} builds as a Vite environment with {1} and as a pass of its own with other app builders, and a server builder with no build pass of its own (such as {2}) declares that Vite is building everything.",
+  "text": "Welcher der beiden Pfade verwendet wird, entscheidet der Server-Builder. Ein Server-Builder gibt an, ob sein Build ein eigener Durchlauf nach dem App-Build ist oder ein Environment im Build des App-Builders. {0} wird mit {1} als Vite-Environment und mit anderen App-Buildern als eigener Durchlauf erzeugt, und ein Server-Builder ohne eigenen Build-Durchlauf (etwa {2}) gibt an, dass Vite alles erzeugt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "8a8e780efb7797c9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Welcher der beiden Pfade verwendet wird, entscheidet der Server-Builder. Ein Server-Builder gibt an, ob sein Build ein eigener Durchlauf nach dem App-Build ist oder ein Environment im Build des App-Builders. {0} wird mit {1} als Vite-Environment und mit anderen App-Buildern als eigener Durchlauf erzeugt, und ein Server-Builder ohne eigenen Build-Durchlauf (etwa {2}) gibt an, dass Vite alles erzeugt."
+  },
+  "updatedAt": "2026-12-05T18:12:46.546Z"
+}

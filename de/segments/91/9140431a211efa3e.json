@@ -1,0 +1,14 @@
+{
+  "hash": "9140431a211efa3e",
+  "source": "{0} can no longer be disabled. It still resolves to {1} with {2}, but {3} is ignored and logs {4}. With the default server builder, that matches how the server is built, so modules that read it keep working. See {5}Nitro Builds as a Vite Environment{/5}.",
+  "text": "{0} lässt sich nicht mehr deaktivieren. Es wird weiterhin zu {1} mit {2} aufgelöst, aber {3} wird ignoriert und protokolliert {4}. Mit dem standardmäßigen Server-Builder entspricht das der Art, wie der Server erzeugt wird, sodass Module, die es auslesen, weiterhin funktionieren. Siehe {5}Nitro-Builds als Vite-Environment{/5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} lässt sich nicht mehr deaktivieren. Es wird weiterhin zu {1} mit {2} aufgelöst, aber {3} wird ignoriert und protokolliert {4}. Mit dem standardmäßigen Server-Builder entspricht das der Art, wie der Server erzeugt wird, sodass Module, die es auslesen, weiterhin funktionieren. Siehe {5}Nitro-Builds als Vite-Environment{/5}."
+  },
+  "updatedAt": "2026-12-05T18:12:46.546Z"
+}

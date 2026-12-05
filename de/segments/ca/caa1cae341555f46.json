@@ -1,0 +1,15 @@
+{
+  "hash": "caa1cae341555f46",
+  "source": "With {0} and the default server builder, Nitro is built as a {1}Vite environment{/1} through the {2} plugin rather than through Nitro's own Rolldown pipeline. Server and client are built by one Vite build, and server code goes through the Vite plugins and resolution your app code already uses.",
+  "text": "Mit {0} und dem Standard-Server-Builder wird Nitro über das {2}-Plugin als {1}Vite-Umgebung{/1} erzeugt und nicht mehr über Nitros eigene Rolldown-Pipeline. Server und Client werden in einem einzigen Vite-Build erzeugt, und der Servercode durchläuft dieselben Vite-Plugins und dieselbe Auflösung wie dein App-Code.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e0583d6312476be8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} und dem Standard-Server-Builder wird Nitro über das {2}-Plugin als {1}Vite-Umgebung{/1} erzeugt und nicht mehr über Nitros eigene Rolldown-Pipeline. Server und Client werden in einem einzigen Vite-Build erzeugt, und der Servercode durchläuft dieselben Vite-Plugins und dieselbe Auflösung wie dein App-Code."
+  },
+  "updatedAt": "2026-12-05T18:12:46.546Z"
+}

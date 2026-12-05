@@ -1,0 +1,14 @@
+{
+  "hash": "53e48fae465bad58",
+  "source": "This can't be turned off. {0} is deprecated: it is always {1} with {2}, and setting it to {3} is ignored and logs a warning ({4}). See {5}Removed Configuration Options{/5}.",
+  "text": "Dies lässt sich nicht ausschalten. {0} wird nicht mehr empfohlen: Es ist immer {1} mit {2} gesetzt, und das Setzen auf {3} wird ignoriert und protokolliert eine Warnung ({4}). Siehe {5}Entfernte Konfigurationsoptionen{/5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dies lässt sich nicht ausschalten. {0} wird nicht mehr empfohlen: Es ist immer {1} mit {2} gesetzt, und das Setzen auf {3} wird ignoriert und protokolliert eine Warnung ({4}). Siehe {5}Entfernte Konfigurationsoptionen{/5}."
+  },
+  "updatedAt": "2026-12-05T18:12:46.546Z"
+}
