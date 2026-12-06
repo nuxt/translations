@@ -1,0 +1,14 @@
+{
+  "hash": "600ba5e4e94613aa",
+  "source": "**Dependency resolution in development**: A Vite plugin's {0} {1}applies to dependencies imported during SSR{/1} in development, as it does in a build",
+  "text": "**Auflösung von Abhängigkeiten in der Entwicklung**: {0} eines Vite-Plugins {1}gilt in der Entwicklung für Abhängigkeiten, die während SSR importiert werden{/1}, genau wie bei einem Build",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Auflösung von Abhängigkeiten in der Entwicklung**: {0} eines Vite-Plugins {1}gilt in der Entwicklung für Abhängigkeiten, die während SSR importiert werden{/1}, genau wie bei einem Build"
+  },
+  "updatedAt": "2026-12-06T09:05:39.484Z"
+}

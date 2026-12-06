@@ -1,0 +1,14 @@
+{
+  "hash": "761f015b7ab40a8c",
+  "source": "a JavaScript file inside {0} is loaded with Node.js, unless its package is in {1} or the id has a query",
+  "text": "eine JavaScript-Datei in {0} wird mit Node.js geladen, es sei denn, ihr Paket steht in {1} oder die ID enthält eine Query",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "eine JavaScript-Datei in {0} wird mit Node.js geladen, es sei denn, ihr Paket steht in {1} oder die ID enthält eine Query"
+  },
+  "updatedAt": "2026-12-06T09:05:39.484Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "178d7400fc76ec7f",
+  "source": "A plugin that returns nothing, or marks the import as external, leaves it to Node.js resolution.",
+  "text": "Gibt ein Plugin nichts zurück oder markiert es den Import als extern, überlässt es die Auflösung Node.js.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gibt ein Plugin nichts zurück oder markiert es den Import als extern, überlässt es die Auflösung Node.js."
+  },
+  "updatedAt": "2026-12-06T09:05:39.484Z"
+}

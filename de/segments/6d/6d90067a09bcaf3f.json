@@ -1,0 +1,14 @@
+{
+  "hash": "6d90067a09bcaf3f",
+  "source": "In development, a dependency imported during server-side rendering that Vite loads from {0} with Node.js is resolved through your Vite plugins first, as it is in a production build. If a plugin's {1} hook returns a different module for it, that module is used:",
+  "text": "In der Entwicklung wird eine Abhängigkeit, die während des serverseitigen Renderings importiert und von Vite aus {0} mit Node.js geladen wird, zuerst über deine Vite-Plugins aufgelöst – genau wie in einem Produktions-Build. Gibt der {1}-Hook eines Plugins dafür ein anderes Modul zurück, wird dieses Modul verwendet:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In der Entwicklung wird eine Abhängigkeit, die während des serverseitigen Renderings importiert und von Vite aus {0} mit Node.js geladen wird, zuerst über deine Vite-Plugins aufgelöst – genau wie in einem Produktions-Build. Gibt der {1}-Hook eines Plugins dafür ein anderes Modul zurück, wird dieses Modul verwendet:"
+  },
+  "updatedAt": "2026-12-06T09:05:39.484Z"
+}

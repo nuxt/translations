@@ -1,0 +1,14 @@
+{
+  "hash": "b349c24ffa748a6e",
+  "source": "No changes are needed if your app renders the same in development and in production. If a Vite plugin should only redirect a dependency in a production build, set {0} on that plugin.",
+  "text": "Aucune modification n'est nécessaire si votre application s'affiche de la même manière en développement et en production. Si un plugin Vite ne doit rediriger une dépendance que dans un build de production, définissez {0} sur ce plugin.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Aucune modification n'est nécessaire si votre application s'affiche de la même manière en développement et en production. Si un plugin Vite ne doit rediriger une dépendance que dans un build de production, définissez {0} sur ce plugin."
+  },
+  "updatedAt": "2026-12-06T09:05:39.484Z"
+}
