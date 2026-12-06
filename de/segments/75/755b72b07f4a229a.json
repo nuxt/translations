@@ -1,0 +1,14 @@
+{
+  "hash": "755b72b07f4a229a",
+  "source": "A {0}Standard Schema{/0} for the module options. If provided, the merged options are validated against it and {1} receives its output. See {2}example{/2}.",
+  "text": "Ein {0}Standard Schema{/0} für die Moduloptionen. Wenn du es angibst, werden die zusammengeführten Optionen dagegen validiert und {1} erhält dessen Ausgabe. Siehe {2}Beispiel{/2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}Standard Schema{/0} für die Moduloptionen. Wenn du es angibst, werden die zusammengeführten Optionen dagegen validiert und {1} erhält dessen Ausgabe. Siehe {2}Beispiel{/2}."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

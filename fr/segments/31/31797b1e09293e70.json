@@ -1,0 +1,14 @@
+{
+  "hash": "31797b1e09293e70",
+  "source": "{0} accepts any {1}Standard Schema{/1}, such as a {2}Zod{/2}, {3}Valibot{/3} or {4}ArkType{/4} object. Nuxt merges the inline options, the options under {5} in {6} and {7}, validates the result against the schema, and passes the output of the schema to {8}.",
+  "text": "{0} accepte n'importe quel {1}Standard Schema{/1}, comme un objet {2}Zod{/2}, {3}Valibot{/3} ou {4}ArkType{/4}. Nuxt fusionne les options en ligne, les options définies sous {5} dans {6} et {7}, valide le résultat par rapport au schéma, puis transmet la sortie du schéma à {8}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} accepte n'importe quel {1}Standard Schema{/1}, comme un objet {2}Zod{/2}, {3}Valibot{/3} ou {4}ArkType{/4}. Nuxt fusionne les options en ligne, les options définies sous {5} dans {6} et {7}, valide le résultat par rapport au schéma, puis transmet la sortie du schéma à {8}."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

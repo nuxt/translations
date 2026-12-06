@@ -1,0 +1,14 @@
+{
+  "hash": "4f5977465c508f0e",
+  "source": "An {0} schema object in {1} is still applied, but logs a {2} warning and is no longer accepted by the {3} types. Support for it will be removed in Nuxt 6.",
+  "text": "Ein {0}-Schemaobjekt in {1} wird weiterhin angewendet, protokolliert jedoch eine {2}-Warnung und wird von den {3}-Typen nicht mehr akzeptiert. Die Unterstützung dafür wird in Nuxt 6 entfernt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}-Schemaobjekt in {1} wird weiterhin angewendet, protokolliert jedoch eine {2}-Warnung und wird von den {3}-Typen nicht mehr akzeptiert. Die Unterstützung dafür wird in Nuxt 6 entfernt."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

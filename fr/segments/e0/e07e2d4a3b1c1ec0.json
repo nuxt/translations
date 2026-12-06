@@ -1,0 +1,15 @@
+{
+  "hash": "e07e2d4a3b1c1ec0",
+  "source": "A value without a default, such as {0} above, is required. Nuxt warns about a missing value while building, and the server does not start until it is provided (here with {1}). A required plain string that only a default leaves empty, such as a placeholder a module sets, is reported the same way. An environment variable that sets an empty string counts as provided, and a schema such as {2} accepts one. Give the schema a default such as {3} if empty is valid. While prerendering, only reading a missing value throws, so a page that depends on it fails to prerender while other pages are unaffected. Make a value optional with {4} or the equivalent in your schema library.",
+  "text": "Une valeur sans valeur par défaut, comme {0} ci-dessus, est obligatoire. Nuxt avertit d'une valeur manquante pendant le build, et le serveur ne démarre pas tant qu'elle n'est pas fournie (ici avec {1}). Une chaîne de caractères simple obligatoire que seule une valeur par défaut laisse vide, comme un espace réservé défini par un module, est signalée de la même manière. Une variable d'environnement qui définit une chaîne vide est considérée comme fournie, et un schéma tel que {2} l'accepte. Donnez au schéma une valeur par défaut telle que {3} si une valeur vide est valide. Pendant le prérendu, seule la lecture d'une valeur manquante lève une erreur : une page qui en dépend échoue donc à être prérendue, tandis que les autres pages ne sont pas affectées. Rendez une valeur facultative avec {4} ou l'équivalent dans votre bibliothèque de schémas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e21dbd5273e44104",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une valeur sans valeur par défaut, comme {0} ci-dessus, est obligatoire. Nuxt avertit d'une valeur manquante pendant le build, et le serveur ne démarre pas tant qu'elle n'est pas fournie (ici avec {1}). Une chaîne de caractères simple obligatoire que seule une valeur par défaut laisse vide, comme un espace réservé défini par un module, est signalée de la même manière. Une variable d'environnement qui définit une chaîne vide est considérée comme fournie, et un schéma tel que {2} l'accepte. Donnez au schéma une valeur par défaut telle que {3} si une valeur vide est valide. Pendant le prérendu, seule la lecture d'une valeur manquante lève une erreur : une page qui en dépend échoue donc à être prérendue, tandis que les autres pages ne sont pas affectées. Rendez une valeur facultative avec {4} ou l'équivalent dans votre bibliothèque de schémas."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

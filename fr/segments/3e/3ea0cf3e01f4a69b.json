@@ -1,0 +1,14 @@
+{
+  "hash": "3ea0cf3e01f4a69b",
+  "source": "The options under {0} in {1} stay as they were configured, and are typed with the input type of the schema. Only {2} and {3} receive the validated output. A module disabled with {4} is not validated.",
+  "text": "Les options sous {0} dans {1} restent telles qu'elles ont été configurées et sont typées avec le type d'entrée du schéma. Seuls {2} et {3} reçoivent la sortie validée. Un module désactivé avec {4} n'est pas validé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les options sous {0} dans {1} restent telles qu'elles ont été configurées et sont typées avec le type d'entrée du schéma. Seuls {2} et {3} reçoivent la sortie validée. Un module désactivé avec {4} n'est pas validé."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

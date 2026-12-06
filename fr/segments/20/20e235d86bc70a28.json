@@ -1,0 +1,14 @@
+{
+  "hash": "20e235d86bc70a28",
+  "source": "The {0} option of {1} accepts a {2}Standard Schema{/2}, such as a Zod, Valibot or ArkType object. The merged module options are validated against it, {3} receives its output, and the option types are inferred from it. If the options do not match, Nuxt stops with a {4} error listing every issue.",
+  "text": "L'option {0} de {1} accepte un {2}Standard Schema{/2}, tel qu'un objet Zod, Valibot ou ArkType. Les options de module fusionnées sont validées par rapport à celui-ci, {3} reçoit sa sortie et les types des options en sont déduits. Si les options ne correspondent pas, Nuxt s'arrête avec une erreur {4} qui liste chaque problème.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option {0} de {1} accepte un {2}Standard Schema{/2}, tel qu'un objet Zod, Valibot ou ArkType. Les options de module fusionnées sont validées par rapport à celui-ci, {3} reçoit sa sortie et les types des options en sont déduits. Si les options ne correspondent pas, Nuxt s'arrête avec une erreur {4} qui liste chaque problème."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

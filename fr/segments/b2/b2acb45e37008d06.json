@@ -1,0 +1,14 @@
+{
+  "hash": "b2acb45e37008d06",
+  "source": "The schema library is imported when Nuxt loads the module, which adds to the startup time of every project that uses it. In our measurements, importing the library alone took about 20 ms for Zod, 3 ms for Valibot and 24 ms for ArkType. Nuxt imports modules concurrently, so in a project with a single module the median {0} time stayed within 5 ms of a module using plain {1}.",
+  "text": "La bibliothèque de schéma est importée lorsque Nuxt charge le module, ce qui allonge le temps de démarrage de chaque projet qui l'utilise. Dans nos mesures, l'importation de la bibliothèque seule a pris environ 20 ms pour Zod, 3 ms pour Valibot et 24 ms pour ArkType. Nuxt importe les modules de manière concurrente ; ainsi, dans un projet avec un seul module, le temps médian de {0} est resté à moins de 5 ms de celui d'un module utilisant simplement {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La bibliothèque de schéma est importée lorsque Nuxt charge le module, ce qui allonge le temps de démarrage de chaque projet qui l'utilise. Dans nos mesures, l'importation de la bibliothèque seule a pris environ 20 ms pour Zod, 3 ms pour Valibot et 24 ms pour ArkType. Nuxt importe les modules de manière concurrente ; ainsi, dans un projet avec un seul module, le temps médian de {0} est resté à moins de 5 ms de celui d'un module utilisant simplement {1}."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

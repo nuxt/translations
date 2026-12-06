@@ -1,0 +1,15 @@
+{
+  "hash": "e07e2d4a3b1c1ec0",
+  "source": "A value without a default, such as {0} above, is required. Nuxt warns about a missing value while building, and the server does not start until it is provided (here with {1}). A required plain string that only a default leaves empty, such as a placeholder a module sets, is reported the same way. An environment variable that sets an empty string counts as provided, and a schema such as {2} accepts one. Give the schema a default such as {3} if empty is valid. While prerendering, only reading a missing value throws, so a page that depends on it fails to prerender while other pages are unaffected. Make a value optional with {4} or the equivalent in your schema library.",
+  "text": "Ein Wert ohne Standardwert, wie {0} oben, ist erforderlich. Nuxt warnt beim Erzeugen vor einem fehlenden Wert, und der Server startet erst, wenn er angegeben wird (hier mit {1}). Ein erforderlicher einfacher String, den nur ein Standardwert leer lässt, etwa ein Platzhalter, den ein Modul setzt, wird auf dieselbe Weise gemeldet. Eine Umgebungsvariable, die einen leeren String setzt, gilt als angegeben, und ein Schema wie {2} akzeptiert ihn. Gib dem Schema einen Standardwert wie {3}, wenn ein leerer Wert gültig ist. Beim Vorab-Rendering schlägt nur das Lesen eines fehlenden Werts fehl. Eine Seite, die davon abhängt, kann daher nicht vorab gerendert werden, während andere Seiten unberührt bleiben. Mit {4} oder dem Äquivalent in deiner Schema-Bibliothek machst du einen Wert optional.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e21dbd5273e44104",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Wert ohne Standardwert, wie {0} oben, ist erforderlich. Nuxt warnt beim Erzeugen vor einem fehlenden Wert, und der Server startet erst, wenn er angegeben wird (hier mit {1}). Ein erforderlicher einfacher String, den nur ein Standardwert leer lässt, etwa ein Platzhalter, den ein Modul setzt, wird auf dieselbe Weise gemeldet. Eine Umgebungsvariable, die einen leeren String setzt, gilt als angegeben, und ein Schema wie {2} akzeptiert ihn. Gib dem Schema einen Standardwert wie {3}, wenn ein leerer Wert gültig ist. Beim Vorab-Rendering schlägt nur das Lesen eines fehlenden Werts fehl. Eine Seite, die davon abhängt, kann daher nicht vorab gerendert werden, während andere Seiten unberührt bleiben. Mit {4} oder dem Äquivalent in deiner Schema-Bibliothek machst du einen Wert optional."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

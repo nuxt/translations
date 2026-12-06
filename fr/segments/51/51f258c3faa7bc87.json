@@ -1,0 +1,14 @@
+{
+  "hash": "51f258c3faa7bc87",
+  "source": "**Module option schemas**: {0} {1}validates module options with a Standard Schema{/1}, and an {2} object in {3} is deprecated",
+  "text": "**Schémas des options de module** : {0} {1}valide les options de module avec un Standard Schema{/1}, et un objet {2} dans {3} est obsolète",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Schémas des options de module** : {0} {1}valide les options de module avec un Standard Schema{/1}, et un objet {2} dans {3} est obsolète"
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "169e5cf27a8cf000",
+  "source": "If the options do not match the schema, Nuxt stops with an error that lists every issue:",
+  "text": "Stimmen die Optionen nicht mit dem Schema überein, bricht Nuxt mit einem Fehler ab, der jedes Problem auflistet:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Stimmen die Optionen nicht mit dem Schema überein, bricht Nuxt mit einem Fehler ab, der jedes Problem auflistet:"
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

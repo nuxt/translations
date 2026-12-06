@@ -1,0 +1,14 @@
+{
+  "hash": "59f9984d69a9d106",
+  "source": "An {0} schema object in {1} still works, but logs a deprecation warning and is not accepted by the types. Support for it will be removed in Nuxt 6. Use a Standard Schema, or move the default values to {2}.",
+  "text": "Ein {0}-Schemaobjekt in {1} funktioniert weiterhin, protokolliert aber eine Warnung zur Abkündigung und wird von den Typen nicht akzeptiert. Die Unterstützung dafür wird in Nuxt 6 entfernt. Verwende ein Standard Schema oder verschiebe die Standardwerte nach {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}-Schemaobjekt in {1} funktioniert weiterhin, protokolliert aber eine Warnung zur Abkündigung und wird von den Typen nicht akzeptiert. Die Unterstützung dafür wird in Nuxt 6 entfernt. Verwende ein Standard Schema oder verschiebe die Standardwerte nach {2}."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

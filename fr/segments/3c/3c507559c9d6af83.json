@@ -1,0 +1,14 @@
+{
+  "hash": "3c507559c9d6af83",
+  "source": "The option types come from the schema, so {0} does not need a type argument. {1} and {2} receive the output type of the schema, while {3} and the module options in {4} use its input type. In the example above, {5} and {6} are optional in {7} because they have defaults.",
+  "text": "Les types des options proviennent du schéma, donc {0} n'a pas besoin d'argument de type. {1} et {2} reçoivent le type de sortie du schéma, tandis que {3} et les options du module dans {4} utilisent son type d'entrée. Dans l'exemple ci-dessus, {5} et {6} sont optionnels dans {7} car ils ont des valeurs par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les types des options proviennent du schéma, donc {0} n'a pas besoin d'argument de type. {1} et {2} reçoivent le type de sortie du schéma, tandis que {3} et les options du module dans {4} utilisent son type d'entrée. Dans l'exemple ci-dessus, {5} et {6} sont optionnels dans {7} car ils ont des valeurs par défaut."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

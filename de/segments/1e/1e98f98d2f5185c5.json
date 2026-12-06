@@ -1,0 +1,14 @@
+{
+  "hash": "1e98f98d2f5185c5",
+  "source": "Whether keys that the schema does not declare reach {0} depends on the library. A Zod {1} and a Valibot {2} remove them, while an ArkType {3} keeps them. To reject unknown keys instead, use {4}, {5} or ArkType's {6}.",
+  "text": "Ob Schlüssel, die das Schema nicht deklariert, bei {0} ankommen, hängt von der Bibliothek ab. Ein Zod-{1} und ein Valibot-{2} entfernen sie, während ein ArkType-{3} sie beibehält. Um unbekannte Schlüssel stattdessen abzulehnen, verwende {4}, {5} oder {6} von ArkType.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ob Schlüssel, die das Schema nicht deklariert, bei {0} ankommen, hängt von der Bibliothek ab. Ein Zod-{1} und ein Valibot-{2} entfernen sie, während ein ArkType-{3} sie beibehält. Um unbekannte Schlüssel stattdessen abzulehnen, verwende {4}, {5} oder {6} von ArkType."
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

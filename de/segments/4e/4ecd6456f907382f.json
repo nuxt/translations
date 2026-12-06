@@ -1,0 +1,14 @@
+{
+  "hash": "4ecd6456f907382f",
+  "source": "options is typed as { apiKey: string, baseURL: string, timeout: number }",
+  "text": "options wird typisiert als { apiKey: string, baseURL: string, timeout: number }",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "options wird typisiert als { apiKey: string, baseURL: string, timeout: number }"
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}

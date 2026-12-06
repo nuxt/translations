@@ -1,0 +1,14 @@
+{
+  "hash": "08c214f9a4294b71",
+  "source": "If you see a {0} warning for a module you do not maintain, report it to the module author. If you maintain the module, replace the {1} object with a Standard Schema, or move its default values to {2}:",
+  "text": "Wenn du eine {0}-Warnung für ein Modul siehst, das du nicht pflegst, melde sie der Autorin oder dem Autor des Moduls. Wenn du das Modul selbst pflegst, ersetze das {1}-Objekt durch ein Standard Schema oder verschiebe die Standardwerte nach {2}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du eine {0}-Warnung für ein Modul siehst, das du nicht pflegst, melde sie der Autorin oder dem Autor des Moduls. Wenn du das Modul selbst pflegst, ersetze das {1}-Objekt durch ein Standard Schema oder verschiebe die Standardwerte nach {2}:"
+  },
+  "updatedAt": "2026-12-06T16:32:14.949Z"
+}
