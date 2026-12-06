@@ -1,0 +1,15 @@
+{
+  "hash": "00a83ca22260bdd7",
+  "source": "Nuxt decides which of the two paths is in use before any module runs, from what both builders declare in their {0}. The server builds as an environment of the app builder's build when the app builder declares {1} (as {2} does) and the server builder can build as one (see {3}Declaring the Server Builder{/3}). Otherwise it builds as a pass of its own, run after the app build. {4} builds as a Vite environment with {5} and as a pass of its own with other app builders, and a server builder with no build pass of its own (such as {6}) requires an app builder that can host it.",
+  "text": "Nuxt détermine lequel des deux chemins est utilisé avant l'exécution de tout module, à partir de ce que les deux builders déclarent dans leur {0}. Le server builder se construit comme un environnement du build de l'app builder lorsque ce dernier déclare {1} (comme le fait {2}) et que le server builder peut se construire comme tel (voir {3}Declaring the Server Builder{/3}). Sinon, il se construit comme une passe à part entière, exécutée après le build de l'application. {4} se construit comme un environnement Vite avec {5} et comme une passe à part entière avec les autres app builders, et un server builder sans passe de build propre (comme {6}) requiert un app builder capable de l'héberger.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9c26f9f29dc8e201",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt détermine lequel des deux chemins est utilisé avant l'exécution de tout module, à partir de ce que les deux builders déclarent dans leur {0}. Le server builder se construit comme un environnement du build de l'app builder lorsque ce dernier déclare {1} (comme le fait {2}) et que le server builder peut se construire comme tel (voir {3}Declaring the Server Builder{/3}). Sinon, il se construit comme une passe à part entière, exécutée après le build de l'application. {4} se construit comme un environnement Vite avec {5} et comme une passe à part entière avec les autres app builders, et un server builder sans passe de build propre (comme {6}) requiert un app builder capable de l'héberger."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

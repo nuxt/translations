@@ -1,0 +1,14 @@
+{
+  "hash": "1852f12da6621555",
+  "source": "the version of the server builder contract this builder was written for",
+  "text": "la version du contrat de builder de serveur pour laquelle ce builder a été écrit",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "la version du contrat de builder de serveur pour laquelle ce builder a été écrit"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

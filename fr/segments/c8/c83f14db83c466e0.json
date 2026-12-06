@@ -1,0 +1,14 @@
+{
+  "hash": "c83f14db83c466e0",
+  "source": "{0} (from {1}) is {2} when the server builds as an environment of the app builder's build, as it does with {3} and the default server builder",
+  "text": "{0} (issu de {1}) vaut {2} lorsque le serveur est construit comme un environnement du build de l'app builder, comme c'est le cas avec {3} et le server builder par défaut",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (issu de {1}) vaut {2} lorsque le serveur est construit comme un environnement du build de l'app builder, comme c'est le cas avec {3} et le server builder par défaut"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c4cd16d9820c32a2",
+  "source": "{0} is the Nitro major the server builder declares",
+  "text": "{0} est la version majeure de Nitro déclarée par le server builder",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est la version majeure de Nitro déclarée par le server builder"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

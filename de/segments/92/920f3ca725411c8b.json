@@ -1,0 +1,14 @@
+{
+  "hash": "920f3ca725411c8b",
+  "source": "The result is available to modules as {0} from {1}, which is not public API, from the {2} hook onwards. On an instance loaded with {3} that has not been readied, it is {4}.",
+  "text": "Das Ergebnis steht Modulen ab dem Hook {2} als {0} aus {1} zur Verfügung, was keine öffentliche API ist. Bei einer mit {3} geladenen Instanz, die noch nicht bereitgemacht wurde, ist es {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Ergebnis steht Modulen ab dem Hook {2} als {0} aus {1} zur Verfügung, was keine öffentliche API ist. Bei einer mit {3} geladenen Instanz, die noch nicht bereitgemacht wurde, ist es {4}."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

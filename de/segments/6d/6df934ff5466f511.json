@@ -1,0 +1,15 @@
+{
+  "hash": "6df934ff5466f511",
+  "source": "For a custom app builder, you only need to satisfy the generic contract. The Vite Environment API integration is built for {0}. Other app builders use the legacy Nitro Rollup path, unless a custom one declares {1} in its {2}, meaning it runs a Vite build that can host the server as an environment.",
+  "text": "Für einen benutzerdefinierten App-Builder musst du nur den allgemeinen Vertrag erfüllen. Die Integration der Vite Environment API ist für {0} gebaut. Andere App-Builder verwenden den älteren Nitro-Rollup-Pfad, es sei denn, ein benutzerdefinierter deklariert {1} in seinem {2}. Das bedeutet, dass er einen Vite-Build ausführt, der den Server als Environment hosten kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2e1542dd418f8102",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Für einen benutzerdefinierten App-Builder musst du nur den allgemeinen Vertrag erfüllen. Die Integration der Vite Environment API ist für {0} gebaut. Andere App-Builder verwenden den älteren Nitro-Rollup-Pfad, es sei denn, ein benutzerdefinierter deklariert {1} in seinem {2}. Das bedeutet, dass er einen Vite-Build ausführt, der den Server als Environment hosten kann."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

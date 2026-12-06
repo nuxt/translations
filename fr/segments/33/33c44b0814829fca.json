@@ -1,0 +1,14 @@
+{
+  "hash": "33c44b0814829fca",
+  "source": "If your tool loads Nuxt with {0} and inspects the instance or its options before {1}, read these values in a hook that runs from {2} onwards, or after {3}:",
+  "text": "Si votre outil charge Nuxt avec {0} et inspecte l'instance ou ses options avant {1}, lisez ces valeurs dans un hook exécuté à partir de {2}, ou après {3} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si votre outil charge Nuxt avec {0} et inspecte l'instance ou ses options avant {1}, lisez ces valeurs dans un hook exécuté à partir de {2}, ou après {3} :"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

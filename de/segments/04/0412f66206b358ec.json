@@ -1,0 +1,14 @@
+{
+  "hash": "0412f66206b358ec",
+  "source": "After {0} and before {1}, {2} is {3} and {4} is {5}.",
+  "text": "Nach {0} und vor {1} ist {2} {3} und {4} ist {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nach {0} und vor {1} ist {2} {3} und {4} ist {5}."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

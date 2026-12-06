@@ -1,0 +1,14 @@
+{
+  "hash": "2373852e2ce4e1c6",
+  "source": "A server builder is a module exporting {0}, and a {1} object beside it that tells Nuxt what the builder is. The same shape applies whether {2} is a package name, a path, or an inline object:",
+  "text": "Un builder de serveur est un module qui exporte {0}, accompagné d'un objet {1} qui indique à Nuxt ce qu'est le builder. La même structure s'applique, que {2} soit un nom de package, un chemin ou un objet en ligne :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un builder de serveur est un module qui exporte {0}, accompagné d'un objet {1} qui indique à Nuxt ce qu'est le builder. La même structure s'applique, que {2} soit un nom de package, un chemin ou un objet en ligne :"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

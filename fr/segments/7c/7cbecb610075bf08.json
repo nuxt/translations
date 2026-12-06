@@ -1,0 +1,14 @@
+{
+  "hash": "7cbecb610075bf08",
+  "source": "Check for {0} before using {1} or {2} to pick Nitro-specific code.",
+  "text": "Vérifiez {0} avant d'utiliser {1} ou {2} pour choisir du code spécifique à Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vérifiez {0} avant d'utiliser {1} ou {2} pour choisir du code spécifique à Nitro."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

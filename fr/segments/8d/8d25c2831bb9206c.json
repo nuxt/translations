@@ -1,0 +1,14 @@
+{
+  "hash": "8d25c2831bb9206c",
+  "source": "For a server builder that does not run on Nitro, such as {0}, {1} from {2} and {3} are {4}.",
+  "text": "Pour un server builder qui ne s'exécute pas sur Nitro, comme {0}, {1} depuis {2} et {3} valent {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour un server builder qui ne s'exécute pas sur Nitro, comme {0}, {1} depuis {2} et {3} valent {4}."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

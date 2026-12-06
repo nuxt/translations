@@ -1,0 +1,14 @@
+{
+  "hash": "1298528e42e7ef3c",
+  "source": "{0} can be called before {1}. Until the server builder is loaded, it resolves the version from the installed {2} or {3} package.",
+  "text": "{0} peut être appelé avant {1}. Tant que le server builder n'est pas chargé, il détermine la version à partir du package {2} ou {3} installé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} peut être appelé avant {1}. Tant que le server builder n'est pas chargé, il détermine la version à partir du package {2} ou {3} installé."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

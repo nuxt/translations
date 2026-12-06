@@ -1,0 +1,14 @@
+{
+  "hash": "ff7061288e3f96e8",
+  "source": "Values derived from {0} ({1}, {2} and {3}) are set from the {4} hook onwards. Code that loads Nuxt with {5} and reads them before {6} gets {7} for {8}, {9} for {10}, and a {11} resolved from the installed {12} or {13} package. For a server builder without a Nitro engine, {14} and {15} are {16}. {17} and {18} are internal and have never been part of the public API, so prefer {19} from {20}, and read any of them from the {21} hook onwards or after {22}.",
+  "text": "Les valeurs dérivées de {0} ({1}, {2} et {3}) sont définies à partir du hook {4}. Le code qui charge Nuxt avec {5} et les lit avant {6} obtient {7} pour {8}, {9} pour {10}, et un {11} résolu à partir du package {12} ou {13} installé. Pour un builder de serveur sans moteur Nitro, {14} et {15} valent {16}. {17} et {18} sont internes et n'ont jamais fait partie de l'API publique ; privilégiez donc {19} depuis {20}, et lisez-les à partir du hook {21} ou après {22}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs dérivées de {0} ({1}, {2} et {3}) sont définies à partir du hook {4}. Le code qui charge Nuxt avec {5} et les lit avant {6} obtient {7} pour {8}, {9} pour {10}, et un {11} résolu à partir du package {12} ou {13} installé. Pour un builder de serveur sans moteur Nitro, {14} et {15} valent {16}. {17} et {18} sont internes et n'ont jamais fait partie de l'API publique ; privilégiez donc {19} depuis {20}, et lisez-les à partir du hook {21} ou après {22}."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

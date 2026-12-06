@@ -1,0 +1,14 @@
+{
+  "hash": "79efbd1f1aad2737",
+  "source": "🚦 **Impact Level**: Minimal (only for tools that load Nuxt themselves)",
+  "text": "🚦 **Auswirkung**: Minimal (nur für Tools, die Nuxt selbst laden)",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "🚦 **Auswirkung**: Minimal (nur für Tools, die Nuxt selbst laden)"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

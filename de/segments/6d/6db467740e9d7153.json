@@ -1,0 +1,14 @@
+{
+  "hash": "6db467740e9d7153",
+  "source": "Specify the server builder to use for bundling the server part of your application. Set it in {0}: the server builder is loaded before modules run, and changing {1} from a module is an error.",
+  "text": "Lege fest, welchen Server-Builder du zum Bündeln des Server-Teils deiner Anwendung verwenden möchtest. Setze ihn in {0}: Der Server-Builder wird geladen, bevor Module ausgeführt werden, und das Ändern von {1} aus einem Modul heraus führt zu einem Fehler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lege fest, welchen Server-Builder du zum Bündeln des Server-Teils deiner Anwendung verwenden möchtest. Setze ihn in {0}: Der Server-Builder wird geladen, bevor Module ausgeführt werden, und das Ändern von {1} aus einem Modul heraus führt zu einem Fehler."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

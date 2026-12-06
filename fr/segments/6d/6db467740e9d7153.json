@@ -1,0 +1,14 @@
+{
+  "hash": "6db467740e9d7153",
+  "source": "Specify the server builder to use for bundling the server part of your application. Set it in {0}: the server builder is loaded before modules run, and changing {1} from a module is an error.",
+  "text": "Indiquez le builder serveur à utiliser pour empaqueter la partie serveur de votre application. Définissez-le dans {0} : le builder serveur est chargé avant l'exécution des modules, et modifier {1} depuis un module provoque une erreur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indiquez le builder serveur à utiliser pour empaqueter la partie serveur de votre application. Définissez-le dans {0} : le builder serveur est chargé avant l'exécution des modules, et modifier {1} depuis un module provoque une erreur."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

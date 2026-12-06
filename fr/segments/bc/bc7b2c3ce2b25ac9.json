@@ -1,0 +1,14 @@
+{
+  "hash": "bc7b2c3ce2b25ac9",
+  "source": "Modules run after the server builder is loaded, so they see the declared values.",
+  "text": "Les modules s'exécutent une fois le server builder chargé ; ils voient donc les valeurs déclarées.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les modules s'exécutent une fois le server builder chargé ; ils voient donc les valeurs déclarées."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

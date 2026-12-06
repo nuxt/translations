@@ -1,0 +1,14 @@
+{
+  "hash": "2b0aa901794e8102",
+  "source": "A builder that declares no {0} is treated as {1} with no engine.",
+  "text": "Ein Builder, der kein {0} deklariert, wird als {1} ohne Engine behandelt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Builder, der kein {0} deklariert, wird als {1} ohne Engine behandelt."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "847825c663355df7",
+  "source": "Nuxt loads the {0}server builder{/0} when it initializes, before installing modules, and reads what it runs on from the {1} the builder exports. Values derived from it are set from the {2} hook onwards:",
+  "text": "Nuxt charge le {0}server builder{/0} lors de son initialisation, avant d'installer les modules, et lit l'environnement sur lequel il s'exécute à partir de {1} exporté par le builder. Les valeurs qui en sont dérivées sont définies à partir du hook {2} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt charge le {0}server builder{/0} lors de son initialisation, avant d'installer les modules, et lit l'environnement sur lequel il s'exécute à partir de {1} exporté par le builder. Les valeurs qui en sont dérivées sont définies à partir du hook {2} :"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

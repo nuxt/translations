@@ -1,0 +1,14 @@
+{
+  "hash": "303234c481966a45",
+  "source": "Nuxt warns when {0} differs from the version it supports, and fails when a builder that declares {1} is paired with an app builder that cannot host it.",
+  "text": "Nuxt gibt eine Warnung aus, wenn {0} von der unterstützten Version abweicht, und schlägt fehl, wenn ein Builder, der {1} deklariert, mit einem App-Builder kombiniert wird, der ihn nicht hosten kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt gibt eine Warnung aus, wenn {0} von der unterstützten Version abweicht, und schlägt fehl, wenn ein Builder, der {1} deklariert, mit einem App-Builder kombiniert wird, der ihn nicht hosten kann."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

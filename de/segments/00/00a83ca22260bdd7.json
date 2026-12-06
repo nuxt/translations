@@ -1,0 +1,15 @@
+{
+  "hash": "00a83ca22260bdd7",
+  "source": "Nuxt decides which of the two paths is in use before any module runs, from what both builders declare in their {0}. The server builds as an environment of the app builder's build when the app builder declares {1} (as {2} does) and the server builder can build as one (see {3}Declaring the Server Builder{/3}). Otherwise it builds as a pass of its own, run after the app build. {4} builds as a Vite environment with {5} and as a pass of its own with other app builders, and a server builder with no build pass of its own (such as {6}) requires an app builder that can host it.",
+  "text": "Nuxt entscheidet, welcher der beiden Pfade verwendet wird, bevor ein Modul ausgeführt wird, anhand dessen, was beide Builder in ihrer {0} deklarieren. Der Server wird als Environment im Build des App-Builders erzeugt, wenn der App-Builder {1} deklariert (wie {2} es tut) und der Server-Builder als eines erzeugt werden kann (siehe {3}Server-Builder deklarieren{/3}). Andernfalls wird er als eigener Durchlauf nach dem App-Build erzeugt. {4} wird mit {5} als Vite-Environment und mit anderen App-Buildern als eigener Durchlauf erzeugt, und ein Server-Builder ohne eigenen Build-Durchlauf (etwa {6}) setzt einen App-Builder voraus, der ihn hosten kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9c26f9f29dc8e201",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt entscheidet, welcher der beiden Pfade verwendet wird, bevor ein Modul ausgeführt wird, anhand dessen, was beide Builder in ihrer {0} deklarieren. Der Server wird als Environment im Build des App-Builders erzeugt, wenn der App-Builder {1} deklariert (wie {2} es tut) und der Server-Builder als eines erzeugt werden kann (siehe {3}Server-Builder deklarieren{/3}). Andernfalls wird er als eigener Durchlauf nach dem App-Build erzeugt. {4} wird mit {5} als Vite-Environment und mit anderen App-Buildern als eigener Durchlauf erzeugt, und ein Server-Builder ohne eigenen Build-Durchlauf (etwa {6}) setzt einen App-Builder voraus, der ihn hosten kann."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

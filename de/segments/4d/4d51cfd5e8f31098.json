@@ -1,0 +1,14 @@
+{
+  "hash": "4d51cfd5e8f31098",
+  "source": "{0} is an internal option and {1} is an internal entry point. Neither has ever been part of the public API, so use {2} from {3} to ask which Nitro major the server builder runs on.",
+  "text": "{0} ist eine interne Option und {1} ein interner Einstiegspunkt. Beides war nie Teil der öffentlichen API. Verwende daher {2} aus {3}, um abzufragen, auf welcher Nitro-Hauptversion der Server-Builder läuft.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist eine interne Option und {1} ein interner Einstiegspunkt. Beides war nie Teil der öffentlichen API. Verwende daher {2} aus {3}, um abzufragen, auf welcher Nitro-Hauptversion der Server-Builder läuft."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

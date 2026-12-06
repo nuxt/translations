@@ -1,0 +1,14 @@
+{
+  "hash": "e32441edfe984339",
+  "source": "the server engine the builder runs on, if any",
+  "text": "le moteur serveur sur lequel le builder s'exécute, le cas échéant",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "le moteur serveur sur lequel le builder s'exécute, le cas échéant"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

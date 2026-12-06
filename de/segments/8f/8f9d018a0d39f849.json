@@ -1,0 +1,14 @@
+{
+  "hash": "8f9d018a0d39f849",
+  "source": "**Server builder loaded on initialization**: Values derived from the server builder are {0}set when Nuxt initializes{/0}, so tools that load Nuxt with {1} read them after {2}",
+  "text": "**Server-Builder wird bei der Initialisierung geladen**: Aus dem Server-Builder abgeleitete Werte werden {0}beim Initialisieren von Nuxt gesetzt{/0}. Tools, die Nuxt mit {1} laden, lesen sie daher nach {2}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Server-Builder wird bei der Initialisierung geladen**: Aus dem Server-Builder abgeleitete Werte werden {0}beim Initialisieren von Nuxt gesetzt{/0}. Tools, die Nuxt mit {1} laden, lesen sie daher nach {2}"
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

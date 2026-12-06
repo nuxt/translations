@@ -1,0 +1,15 @@
+{
+  "hash": "6ce39ffecbf35523",
+  "source": "Nuxt recognizes the three official app builder specifiers ({0}, {1}, {2}) by name for builder-specific behavior elsewhere in the build. A custom builder works through the generic contract described below, and uses the legacy (non-Vite-environment) path unless it declares {3}.",
+  "text": "Nuxt erkennt die drei offiziellen App-Builder-Specifier ({0}, {1}, {2}) anhand ihres Namens und wendet an anderen Stellen im Build builder-spezifisches Verhalten an. Ein eigener Builder arbeitet über den unten beschriebenen generischen Vertrag und verwendet den Legacy-Pfad (ohne Vite-Environments), sofern er nicht {3} deklariert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a7ab3eab68a3a0ce",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt erkennt die drei offiziellen App-Builder-Specifier ({0}, {1}, {2}) anhand ihres Namens und wendet an anderen Stellen im Build builder-spezifisches Verhalten an. Ein eigener Builder arbeitet über den unten beschriebenen generischen Vertrag und verwendet den Legacy-Pfad (ohne Vite-Environments), sofern er nicht {3} deklariert."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

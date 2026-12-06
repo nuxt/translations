@@ -1,0 +1,14 @@
+{
+  "hash": "55a16c3a9610cabe",
+  "source": "Whether the app builder can host the server build as an environment of its own build.",
+  "text": "Ob der App-Builder den Server-Build als eigene Umgebung innerhalb seines eigenen Builds hosten kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ob der App-Builder den Server-Build als eigene Umgebung innerhalb seines eigenen Builds hosten kann."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}

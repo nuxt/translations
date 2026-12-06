@@ -1,0 +1,14 @@
+{
+  "hash": "2d22c701d9d3a7b4",
+  "source": "Nuxt loads the server builder when it initializes, before installing modules, and reads {0} straight away, so modules see the server APIs and Nitro version it declares from their {1}. It calls {2} later, after the modules have run. Because of this, {3} is set in {4}, and a module that changes it makes Nuxt fail with {5}. The same applies to {6} when the server builder can build as an environment of the app builder's build ({7}).",
+  "text": "Nuxt charge le builder de serveur lors de son initialisation, avant d'installer les modules, et lit {0} immédiatement, de sorte que les modules voient les API serveur et la version de Nitro qu'il déclare depuis leur {1}. Il appelle {2} plus tard, une fois les modules exécutés. Pour cette raison, {3} est défini dans {4}, et un module qui le modifie fait échouer Nuxt avec {5}. Il en va de même pour {6} lorsque le builder de serveur peut compiler comme un environnement du build du builder d'application ({7}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt charge le builder de serveur lors de son initialisation, avant d'installer les modules, et lit {0} immédiatement, de sorte que les modules voient les API serveur et la version de Nitro qu'il déclare depuis leur {1}. Il appelle {2} plus tard, une fois les modules exécutés. Pour cette raison, {3} est défini dans {4}, et un module qui le modifie fait échouer Nuxt avec {5}. Il en va de même pour {6} lorsque le builder de serveur peut compiler comme un environnement du build du builder d'application ({7})."
+  },
+  "updatedAt": "2026-12-06T12:56:57.288Z"
+}
