@@ -1,0 +1,14 @@
+{
+  "hash": "a38286c85d997e03",
+  "source": "**{0} deprecated**: Type a schema for a runtime config or app config value as {1}",
+  "text": "**{0} obsolète** : typez un schéma pour une valeur de runtime config ou d'app config avec {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0} obsolète** : typez un schéma pour une valeur de runtime config ou d'app config avec {1}"
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}

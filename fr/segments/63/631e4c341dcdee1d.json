@@ -1,0 +1,14 @@
+{
+  "hash": "631e4c341dcdee1d",
+  "source": "Replace the import, and move the type argument to the output position:",
+  "text": "Remplacez l'import et déplacez l'argument de type vers la position de sortie :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Remplacez l'import et déplacez l'argument de type vers la position de sortie :"
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}

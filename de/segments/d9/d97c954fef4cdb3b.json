@@ -1,0 +1,14 @@
+{
+  "hash": "d97c954fef4cdb3b",
+  "source": "The type describes app config values as well as runtime config ones, and the interfaces it was built from are exported from {0}.",
+  "text": "Der Typ beschreibt sowohl Werte der App-Konfiguration als auch der Laufzeitkonfiguration. Die Interfaces, aus denen er aufgebaut wurde, werden aus {0} exportiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Typ beschreibt sowohl Werte der App-Konfiguration als auch der Laufzeitkonfiguration. Die Interfaces, aus denen er aufgebaut wurde, werden aus {0} exportiert."
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}

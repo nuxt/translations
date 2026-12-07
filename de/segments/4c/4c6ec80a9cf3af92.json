@@ -1,0 +1,14 @@
+{
+  "hash": "4c6ec80a9cf3af92",
+  "source": "The {0} type that {1} exports is deprecated in favour of {2}, a schema that validates values and can describe them as JSON Schema. {3} is an alias of {4}, and will be removed in a future major release.",
+  "text": "Der Typ {0}, den {1} exportiert, wird nicht mehr empfohlen. Stattdessen gibt es {2}, ein Schema, das Werte validiert und als JSON Schema beschreiben kann. {3} ist ein Alias für {4} und wird in einem zukünftigen Major-Release entfernt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Typ {0}, den {1} exportiert, wird nicht mehr empfohlen. Stattdessen gibt es {2}, ein Schema, das Werte validiert und als JSON Schema beschreiben kann. {3} ist ein Alias für {4} und wird in einem zukünftigen Major-Release entfernt."
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}

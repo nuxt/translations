@@ -1,0 +1,14 @@
+{
+  "hash": "d97c954fef4cdb3b",
+  "source": "The type describes app config values as well as runtime config ones, and the interfaces it was built from are exported from {0}.",
+  "text": "Ce type décrit aussi bien les valeurs d'app config que celles de runtime config, et les interfaces à partir desquelles il a été construit sont exportées depuis {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ce type décrit aussi bien les valeurs d'app config que celles de runtime config, et les interfaces à partir desquelles il a été construit sont exportées depuis {0}."
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "48e2d8c7e9e629eb",
+  "source": "{0} Type Is Deprecated",
+  "text": "Der Typ {0} wird nicht mehr empfohlen",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Typ {0} wird nicht mehr empfohlen"
+  },
+  "updatedAt": "2026-12-07T22:30:51.720Z"
+}
