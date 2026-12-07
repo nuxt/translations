@@ -1,0 +1,14 @@
+{
+  "hash": "e9a2ca2ee962dac5",
+  "source": "The defaults in a {0} file only described your app config. The default of a schema in {1} is part of your app config at runtime, and your {2} values are merged with it. Check that your app config still has the values you expect: for example, an array default is combined with the array set in {3} rather than replaced by it.",
+  "text": "Die Standardwerte in einer {0}-Datei haben deine App-Konfiguration nur beschrieben. Der Standardwert eines Schemas in {1} ist zur Laufzeit Teil deiner App-Konfiguration, und deine {2}-Werte werden damit zusammengeführt. Prüfe, ob deine App-Konfiguration noch die erwarteten Werte enthält: Ein Standardwert in Form eines Arrays wird beispielsweise mit dem in {3} gesetzten Array kombiniert und nicht von ihm ersetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Standardwerte in einer {0}-Datei haben deine App-Konfiguration nur beschrieben. Der Standardwert eines Schemas in {1} ist zur Laufzeit Teil deiner App-Konfiguration, und deine {2}-Werte werden damit zusammengeführt. Prüfe, ob deine App-Konfiguration noch die erwarteten Werte enthält: Ein Standardwert in Form eines Arrays wird beispielsweise mit dem in {3} gesetzten Array kombiniert und nicht von ihm ersetzt."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

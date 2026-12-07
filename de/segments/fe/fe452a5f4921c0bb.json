@@ -1,0 +1,14 @@
+{
+  "hash": "fe452a5f4921c0bb",
+  "source": "Nuxt warns when a value in the {0} of a {1} does not match its schema. In development, Nuxt also checks the app config merged from your {2} files when the server starts or reloads, and warns about values of the wrong type, values outside an enum or union, and missing values that the schema requires. Refinements, such as a minimum length or a URL format, are only checked for values in {3}. The schemas are not included in your app bundle, and the app config is not validated in production. Nuxt passes a JSON Schema of the declared values to the {4} hook and writes it to {5}.",
+  "text": "Nuxt warnt, wenn ein Wert in der {0} eines {1} nicht zu seinem Schema passt. In der Entwicklung prüft Nuxt außerdem die aus deinen {2}-Dateien zusammengeführte App-Konfiguration, wenn der Server startet oder neu lädt, und warnt vor Werten mit falschem Typ, Werten außerhalb eines Enums oder einer Union sowie fehlenden Werten, die das Schema verlangt. Verfeinerungen wie eine Mindestlänge oder ein URL-Format werden nur für Werte in {3} geprüft. Die Schemas sind nicht in deinem App-Bundle enthalten, und die App-Konfiguration wird in der Produktion nicht validiert. Nuxt übergibt ein JSON Schema der deklarierten Werte an den Hook {4} und schreibt es nach {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt warnt, wenn ein Wert in der {0} eines {1} nicht zu seinem Schema passt. In der Entwicklung prüft Nuxt außerdem die aus deinen {2}-Dateien zusammengeführte App-Konfiguration, wenn der Server startet oder neu lädt, und warnt vor Werten mit falschem Typ, Werten außerhalb eines Enums oder einer Union sowie fehlenden Werten, die das Schema verlangt. Verfeinerungen wie eine Mindestlänge oder ein URL-Format werden nur für Werte in {3} geprüft. Die Schemas sind nicht in deinem App-Bundle enthalten, und die App-Konfiguration wird in der Produktion nicht validiert. Nuxt übergibt ein JSON Schema der deklarierten Werte an den Hook {4} und schreibt es nach {5}."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

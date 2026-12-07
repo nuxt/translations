@@ -1,0 +1,14 @@
+{
+  "hash": "ae271c593c96757a",
+  "source": "App config schemas are {0}declared in the {1} option of {2}{/0} instead, with a {3}Standard Schema{/3} that also implements {4}Standard JSON Schema{/4}, such as a Zod or ArkType schema, or a Valibot schema wrapped in {5}. Nuxt generates the types of {6} and {7} from them, and warns about app config values that do not match them. The {8} hook is still called, but its payload has changed: it now receives a JSON Schema (draft 2020-12) of the app config values declared with a schema, rather than the resolved {9} schema, and the same object is written to {10}. Hook consumers that read the old object (such as its {11} values) need to be updated.",
+  "text": "Les schémas d'app config sont plutôt {0}déclarés dans l'option {1} de {2}{/0}, avec un {3}Standard Schema{/3} qui implémente aussi {4}Standard JSON Schema{/4}, comme un schéma Zod ou ArkType, ou un schéma Valibot encapsulé dans {5}. Nuxt en génère les types de {6} et {7}, et signale les valeurs d'app config qui ne leur correspondent pas. Le hook {8} est toujours appelé, mais son payload (charge utile) a changé : il reçoit désormais un JSON Schema (draft 2020-12) des valeurs d'app config déclarées avec un schéma, plutôt que le schéma {9} résolu, et le même objet est écrit dans {10}. Les consommateurs du hook qui lisent l'ancien objet (comme ses valeurs {11}) doivent être mis à jour.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les schémas d'app config sont plutôt {0}déclarés dans l'option {1} de {2}{/0}, avec un {3}Standard Schema{/3} qui implémente aussi {4}Standard JSON Schema{/4}, comme un schéma Zod ou ArkType, ou un schéma Valibot encapsulé dans {5}. Nuxt en génère les types de {6} et {7}, et signale les valeurs d'app config qui ne leur correspondent pas. Le hook {8} est toujours appelé, mais son payload (charge utile) a changé : il reçoit désormais un JSON Schema (draft 2020-12) des valeurs d'app config déclarées avec un schéma, plutôt que le schéma {9} résolu, et le même objet est écrit dans {10}. Les consommateurs du hook qui lisent l'ancien objet (comme ses valeurs {11}) doivent être mis à jour."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

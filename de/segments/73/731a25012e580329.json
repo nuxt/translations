@@ -1,0 +1,14 @@
+{
+  "hash": "731a25012e580329",
+  "source": "Any value in the {0} option of {1}, or the whole of {2}, can be a {3}Standard Schema{/3} that also implements {4}Standard JSON Schema{/4}, such as a schema from {5}Zod{/5} or {6}ArkType{/6}, or a {7}Valibot{/7} schema wrapped in {8}. The schema sets the type of the value, and its default value (if any) is used as the default.",
+  "text": "Jeder Wert in der Option {0} von {1} oder die gesamte Option {2} kann ein {3}Standard Schema{/3} sein, das zusätzlich {4}Standard JSON Schema{/4} implementiert, etwa ein Schema von {5}Zod{/5} oder {6}ArkType{/6}, oder ein {7}Valibot{/7}-Schema, das in {8} eingebunden ist. Das Schema legt den Typ des Werts fest, und sein Standardwert (falls vorhanden) wird als Standard verwendet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Wert in der Option {0} von {1} oder die gesamte Option {2} kann ein {3}Standard Schema{/3} sein, das zusätzlich {4}Standard JSON Schema{/4} implementiert, etwa ein Schema von {5}Zod{/5} oder {6}ArkType{/6}, oder ein {7}Valibot{/7}-Schema, das in {8} eingebunden ist. Das Schema legt den Typ des Werts fest, und sein Standardwert (falls vorhanden) wird als Standard verwendet."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

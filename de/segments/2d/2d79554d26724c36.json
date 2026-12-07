@@ -1,0 +1,14 @@
+{
+  "hash": "2d79554d26724c36",
+  "source": "A module that still uses {0}, such as {1}, keeps working, but its app config is not typed until it moves to {2}.",
+  "text": "Ein Modul, das weiterhin {0} verwendet, wie etwa {1}, funktioniert weiter, aber seine App-Konfiguration ist nicht typisiert, bis es auf {2} umgestellt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Modul, das weiterhin {0} verwendet, wie etwa {1}, funktioniert weiter, aber seine App-Konfiguration ist nicht typisiert, bis es auf {2} umgestellt wird."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "31234bef09f99df0",
+  "source": "The schema is replaced by its default value straight away, so later modules read plain values from {0}. A value the user has set at the same path, such as {1} in their {2}, is kept and becomes the default of the schema. A schema the user has declared at the same path takes precedence over the module's. Nuxt generates types for {3} and {4} from the schema, so users get completion and type errors in their {5} files.",
+  "text": "Das Schema wird sofort durch seinen Standardwert ersetzt, sodass später ausgeführte Module einfache Werte aus {0} lesen. Ein Wert, den die Nutzenden am selben Pfad festgelegt haben, etwa {1} in ihrer {2}, bleibt erhalten und wird zum Standardwert des Schemas. Ein Schema, das die Nutzenden am selben Pfad deklariert haben, hat Vorrang vor dem Schema des Moduls. Nuxt generiert aus dem Schema Typen für {3} und {4}, sodass Nutzende in ihren {5}-Dateien Autovervollständigung und Typfehler erhalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Schema wird sofort durch seinen Standardwert ersetzt, sodass später ausgeführte Module einfache Werte aus {0} lesen. Ein Wert, den die Nutzenden am selben Pfad festgelegt haben, etwa {1} in ihrer {2}, bleibt erhalten und wird zum Standardwert des Schemas. Ein Schema, das die Nutzenden am selben Pfad deklariert haben, hat Vorrang vor dem Schema des Moduls. Nuxt generiert aus dem Schema Typen für {3} und {4}, sodass Nutzende in ihren {5}-Dateien Autovervollständigung und Typfehler erhalten."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

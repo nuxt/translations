@@ -1,0 +1,14 @@
+{
+  "hash": "f622830c2436d20b",
+  "source": "Any value, or the whole app config, can be a {0}schema{/0} that sets its type and default value.",
+  "text": "Jeder Wert – oder die gesamte App-Konfiguration – kann ein {0}Schema{/0} sein, das den Typ und den Standardwert festlegt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Wert – oder die gesamte App-Konfiguration – kann ein {0}Schema{/0} sein, das den Typ und den Standardwert festlegt."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

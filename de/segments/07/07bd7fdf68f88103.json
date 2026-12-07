@@ -1,0 +1,14 @@
+{
+  "hash": "07bd7fdf68f88103",
+  "source": "Move the app config schema from your {0} file into {1} in {2} (in a layer, the layer's own {3}), then delete the {4} file. The schema library needs to be a dependency of the project or layer that declares the schema.",
+  "text": "Verschiebe das Schema der App-Konfiguration aus deiner {0}-Datei nach {1} in {2} (in einem Layer in die {3} des Layers selbst) und lösche anschließend die {4}-Datei. Die Schema-Bibliothek muss eine Abhängigkeit des Projekts oder Layers sein, das das Schema deklariert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verschiebe das Schema der App-Konfiguration aus deiner {0}-Datei nach {1} in {2} (in einem Layer in die {3} des Layers selbst) und lösche anschließend die {4}-Datei. Die Schema-Bibliothek muss eine Abhängigkeit des Projekts oder Layers sein, das das Schema deklariert."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

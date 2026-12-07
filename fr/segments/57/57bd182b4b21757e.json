@@ -1,0 +1,15 @@
+{
+  "hash": "57bd182b4b21757e",
+  "source": "To give a value a type that its default does not describe, such as an enum or a union, {0}declare it with a schema{/0}. However, there are some cases where you might want to type it yourself. There are two possible things you might want to type.",
+  "text": "Pour donner à une valeur un type que sa valeur par défaut ne décrit pas, comme une énumération (enum) ou une union, {0}déclarez-la avec un schéma{/0}. Cependant, dans certains cas, vous pouvez vouloir la typer vous-même. Il y a deux choses possibles que vous pourriez vouloir typer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c3a60346486bea81",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour donner à une valeur un type que sa valeur par défaut ne décrit pas, comme une énumération (enum) ou une union, {0}déclarez-la avec un schéma{/0}. Cependant, dans certains cas, vous pouvez vouloir la typer vous-même. Il y a deux choses possibles que vous pourriez vouloir typer."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "9f1d964b05e61d5c",
+  "source": "A schema was assigned to the app config directly.",
+  "text": "Der App-Konfiguration wurde direkt ein Schema zugewiesen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der App-Konfiguration wurde direkt ein Schema zugewiesen."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

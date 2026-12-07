@@ -1,0 +1,14 @@
+{
+  "hash": "210e6d50c4535b48",
+  "source": "When a {0}layer{/0} declares a schema, a plain value at the same path in the {1} of a higher-priority {2} becomes the default of the schema. Modules declare schemas with {3} from {4}.",
+  "text": "Lorsqu'un {0}layer (couche){/0} déclare un schéma, une valeur simple au même chemin dans le {1} d'un {2} de priorité supérieure devient la valeur par défaut du schéma. Les modules déclarent des schémas avec {3} de {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsqu'un {0}layer (couche){/0} déclare un schéma, une valeur simple au même chemin dans le {1} d'un {2} de priorité supérieure devient la valeur par défaut du schéma. Les modules déclarent des schémas avec {3} de {4}."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "82fbc6aa24b0b93d",
+  "source": "This error is reported when a schema does not implement Standard JSON Schema, or when the schema library cannot convert it (for example a schema that uses transforms). A schema for the whole of {0} or {1} must also describe a single object rather than a union.",
+  "text": "Cette erreur est signalée lorsqu'un schéma n'implémente pas Standard JSON Schema, ou lorsque la bibliothèque de schémas ne peut pas le convertir (par exemple, un schéma qui utilise des transformations). Un schéma pour l'ensemble de {0} ou {1} doit également décrire un objet unique plutôt qu'une union.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ecf8e18e92dc1c51",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cette erreur est signalée lorsqu'un schéma n'implémente pas Standard JSON Schema, ou lorsque la bibliothèque de schémas ne peut pas le convertir (par exemple, un schéma qui utilise des transformations). Un schéma pour l'ensemble de {0} ou {1} doit également décrire un objet unique plutôt qu'une union."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

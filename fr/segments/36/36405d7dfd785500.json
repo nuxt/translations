@@ -1,0 +1,15 @@
+{
+  "hash": "36405d7dfd785500",
+  "source": "A runtime config or app config schema cannot be converted to JSON Schema.",
+  "text": "Un schéma runtime config ou app config ne peut pas être converti en JSON Schema.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "93e77d3aab4d00bf",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un schéma runtime config ou app config ne peut pas être converti en JSON Schema."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

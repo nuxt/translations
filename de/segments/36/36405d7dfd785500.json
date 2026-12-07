@@ -1,0 +1,15 @@
+{
+  "hash": "36405d7dfd785500",
+  "source": "A runtime config or app config schema cannot be converted to JSON Schema.",
+  "text": "Ein Schema der Laufzeitkonfiguration oder App-Konfiguration kann nicht in JSON Schema umgewandelt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "93e77d3aab4d00bf",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Schema der Laufzeitkonfiguration oder App-Konfiguration kann nicht in JSON Schema umgewandelt werden."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

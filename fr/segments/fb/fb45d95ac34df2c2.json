@@ -1,0 +1,14 @@
+{
+  "hash": "fb45d95ac34df2c2",
+  "source": "On versions of Nuxt without support for app config schemas, a schema is replaced by its default value.",
+  "text": "Dans les versions de Nuxt qui ne prennent pas en charge les schémas d'app config, un schéma est remplacé par sa valeur par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans les versions de Nuxt qui ne prennent pas en charge les schémas d'app config, un schéma est remplacé par sa valeur par défaut."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

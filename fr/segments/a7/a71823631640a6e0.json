@@ -1,0 +1,14 @@
+{
+  "hash": "a71823631640a6e0",
+  "source": "A value in {0} is a {1}schema{/1}. Nuxt replaces schemas with their default values when the configuration is loaded, and when a module calls {2}. A schema assigned to {3} directly is never replaced, so the schema object would end up in your app bundle instead of its value.",
+  "text": "Une valeur dans {0} est un {1}schéma{/1}. Nuxt remplace les schémas par leurs valeurs par défaut lorsque la configuration est chargée, et lorsqu'un module appelle {2}. Un schéma assigné directement à {3} n'est jamais remplacé : l'objet schéma se retrouverait donc dans votre bundle d'application au lieu de sa valeur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une valeur dans {0} est un {1}schéma{/1}. Nuxt remplace les schémas par leurs valeurs par défaut lorsque la configuration est chargée, et lorsqu'un module appelle {2}. Un schéma assigné directement à {3} n'est jamais remplacé : l'objet schéma se retrouverait donc dans votre bundle d'application au lieu de sa valeur."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

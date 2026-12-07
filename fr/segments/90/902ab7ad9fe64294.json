@@ -1,0 +1,14 @@
+{
+  "hash": "902ab7ad9fe64294",
+  "source": "If you maintain a module that adds app config with the {0} hook or {1}, pass a schema to {2} instead. This also gives your users types for your app config. Older versions of {3} do not accept a schema here, so make sure your module depends on {4} v4.8 or later:",
+  "text": "Si vous maintenez un module qui ajoute de l'app config avec le hook {0} ou {1}, passez plutôt un schéma à {2}. Cela fournit aussi à vos utilisateurs des types pour votre app config. Les anciennes versions de {3} n'acceptent pas de schéma ici, donc assurez-vous que votre module dépend de {4} v4.8 ou ultérieure :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous maintenez un module qui ajoute de l'app config avec le hook {0} ou {1}, passez plutôt un schéma à {2}. Cela fournit aussi à vos utilisateurs des types pour votre app config. Les anciennes versions de {3} n'acceptent pas de schéma ici, donc assurez-vous que votre module dépend de {4} v4.8 ou ultérieure :"
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "00f5991779a90e98",
+  "source": "If you used a {0} file to type custom top-level keys in {1}, augment {2} instead. Nuxt copies keys it does not define into {3} as they are:",
+  "text": "Wenn du eine {0}-Datei genutzt hast, um eigene Schlüssel auf oberster Ebene in {1} zu typisieren, erweitere stattdessen {2}. Nuxt übernimmt Schlüssel, die es nicht selbst definiert, unverändert in {3}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du eine {0}-Datei genutzt hast, um eigene Schlüssel auf oberster Ebene in {1} zu typisieren, erweitere stattdessen {2}. Nuxt übernimmt Schlüssel, die es nicht selbst definiert, unverändert in {3}:"
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "ae271c593c96757a",
+  "source": "App config schemas are {0}declared in the {1} option of {2}{/0} instead, with a {3}Standard Schema{/3} that also implements {4}Standard JSON Schema{/4}, such as a Zod or ArkType schema, or a Valibot schema wrapped in {5}. Nuxt generates the types of {6} and {7} from them, and warns about app config values that do not match them. The {8} hook is still called, but its payload has changed: it now receives a JSON Schema (draft 2020-12) of the app config values declared with a schema, rather than the resolved {9} schema, and the same object is written to {10}. Hook consumers that read the old object (such as its {11} values) need to be updated.",
+  "text": "App-Konfigurations-Schemas werden stattdessen {0}in der Option {1} von {2} deklariert{/0}, und zwar mit einem {3}Standard Schema{/3}, das auch {4}Standard JSON Schema{/4} implementiert, etwa einem Zod- oder ArkType-Schema oder einem in {5} eingebetteten Valibot-Schema. Nuxt generiert daraus die Typen von {6} und {7} und warnt bei Werten der App-Konfiguration, die nicht zu den Schemas passen. Der hook {8} wird weiterhin aufgerufen, aber seine Payload hat sich geändert: Er erhält nun ein JSON Schema (Draft 2020-12) der mit einem Schema deklarierten Werte der App-Konfiguration statt des aufgelösten {9}-Schemas, und dasselbe Objekt wird nach {10} geschrieben. Code, der den hook nutzt und das alte Objekt liest (etwa dessen {11}-Werte), muss angepasst werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "App-Konfigurations-Schemas werden stattdessen {0}in der Option {1} von {2} deklariert{/0}, und zwar mit einem {3}Standard Schema{/3}, das auch {4}Standard JSON Schema{/4} implementiert, etwa einem Zod- oder ArkType-Schema oder einem in {5} eingebetteten Valibot-Schema. Nuxt generiert daraus die Typen von {6} und {7} und warnt bei Werten der App-Konfiguration, die nicht zu den Schemas passen. Der hook {8} wird weiterhin aufgerufen, aber seine Payload hat sich geändert: Er erhält nun ein JSON Schema (Draft 2020-12) der mit einem Schema deklarierten Werte der App-Konfiguration statt des aufgelösten {9}-Schemas, und dasselbe Objekt wird nach {10} geschrieben. Code, der den hook nutzt und das alte Objekt liest (etwa dessen {11}-Werte), muss angepasst werden."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

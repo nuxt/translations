@@ -1,0 +1,15 @@
+{
+  "hash": "1c13073fb35af6de",
+  "source": "Nuxt reads the type and default value of a {0}runtime config schema{/0} or an {1}app config schema{/1} from its {2}Standard JSON Schema{/2} when the configuration is loaded. The schema itself is not included in your server bundle.",
+  "text": "Nuxt liest den Typ und den Standardwert eines {0}Schemas der Laufzeitkonfiguration{/0} oder eines {1}Schemas der App-Konfiguration{/1} aus dessen {2}Standard JSON Schema{/2}, wenn die Konfiguration geladen wird. Das Schema selbst ist nicht in deinem Server-Bundle enthalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "bc7f7712c6f5d130",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt liest den Typ und den Standardwert eines {0}Schemas der Laufzeitkonfiguration{/0} oder eines {1}Schemas der App-Konfiguration{/1} aus dessen {2}Standard JSON Schema{/2}, wenn die Konfiguration geladen wird. Das Schema selbst ist nicht in deinem Server-Bundle enthalten."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

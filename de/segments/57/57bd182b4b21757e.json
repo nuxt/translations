@@ -1,0 +1,15 @@
+{
+  "hash": "57bd182b4b21757e",
+  "source": "To give a value a type that its default does not describe, such as an enum or a union, {0}declare it with a schema{/0}. However, there are some cases where you might want to type it yourself. There are two possible things you might want to type.",
+  "text": "Um einem Wert einen Typ zu geben, den sein Standardwert nicht beschreibt, etwa eine Enum oder eine Union, {0}deklariere ihn mit einem Schema{/0}. Es gibt jedoch Fälle, in denen du sie selbst typisieren möchtest. Dabei kommen zwei Dinge infrage.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c3a60346486bea81",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um einem Wert einen Typ zu geben, den sein Standardwert nicht beschreibt, etwa eine Enum oder eine Union, {0}deklariere ihn mit einem Schema{/0}. Es gibt jedoch Fälle, in denen du sie selbst typisieren möchtest. Dabei kommen zwei Dinge infrage."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

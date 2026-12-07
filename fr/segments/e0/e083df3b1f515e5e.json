@@ -1,0 +1,14 @@
+{
+  "hash": "e083df3b1f515e5e",
+  "source": "Values in {0} files are plain values, and a value that does not match the schema is a type error:",
+  "text": "Les valeurs des fichiers {0} sont des valeurs simples, et une valeur qui ne correspond pas au schéma est une erreur de type :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs des fichiers {0} sont des valeurs simples, et une valeur qui ne correspond pas au schéma est une erreur de type :"
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

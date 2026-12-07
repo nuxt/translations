@@ -1,0 +1,14 @@
+{
+  "hash": "1428f3d8a09b9c51",
+  "source": "Called after modules are set up with the JSON Schema of the app config values {0}declared with a schema{/0}, before it is written to {1}.",
+  "text": "Wird aufgerufen, nachdem die Module eingerichtet wurden und bevor das JSON-Schema der App-Konfigurationswerte, die {0}mit einem Schema deklariert wurden{/0}, nach {1} geschrieben wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird aufgerufen, nachdem die Module eingerichtet wurden und bevor das JSON-Schema der App-Konfigurationswerte, die {0}mit einem Schema deklariert wurden{/0}, nach {1} geschrieben wird."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

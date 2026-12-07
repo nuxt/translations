@@ -1,0 +1,14 @@
+{
+  "hash": "17466d1395bce40e",
+  "source": "{0} Files Are Removed",
+  "text": "Les fichiers {0} sont supprimés",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers {0} sont supprimés"
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e9a2ca2ee962dac5",
+  "source": "The defaults in a {0} file only described your app config. The default of a schema in {1} is part of your app config at runtime, and your {2} values are merged with it. Check that your app config still has the values you expect: for example, an array default is combined with the array set in {3} rather than replaced by it.",
+  "text": "Les valeurs par défaut d'un fichier {0} ne faisaient que décrire votre app config. La valeur par défaut d'un schéma dans {1} fait partie de votre app config à l'exécution, et vos valeurs {2} sont fusionnées avec elle. Vérifiez que votre app config contient toujours les valeurs attendues : par exemple, une valeur par défaut de type tableau est combinée avec le tableau défini dans {3} au lieu d'être remplacée par celui-ci.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs par défaut d'un fichier {0} ne faisaient que décrire votre app config. La valeur par défaut d'un schéma dans {1} fait partie de votre app config à l'exécution, et vos valeurs {2} sont fusionnées avec elle. Vérifiez que votre app config contient toujours les valeurs attendues : par exemple, une valeur par défaut de type tableau est combinée avec le tableau défini dans {3} au lieu d'être remplacée par celui-ci."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e083df3b1f515e5e",
+  "source": "Values in {0} files are plain values, and a value that does not match the schema is a type error:",
+  "text": "Werte in {0}-Dateien sind einfache Werte, und ein Wert, der nicht zum Schema passt, ist ein Typfehler:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Werte in {0}-Dateien sind einfache Werte, und ein Wert, der nicht zum Schema passt, ist ein Typfehler:"
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}

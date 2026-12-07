@@ -1,0 +1,14 @@
+{
+  "hash": "34a49637d424e2ad",
+  "source": "{0} files and the global {1} are removed, along with {2} from {3}, the {4} option and the {5}, {6} and {7} hooks. A {8} file in your project or in a layer is skipped with a {9} warning.",
+  "text": "Les fichiers {0} et le {1} global sont supprimés, ainsi que {2} de {3}, l'option {4} et les hooks {5}, {6} et {7}. Un fichier {8} dans votre projet ou dans un layer (couche) est ignoré avec un avertissement {9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers {0} et le {1} global sont supprimés, ainsi que {2} de {3}, l'option {4} et les hooks {5}, {6} et {7}. Un fichier {8} dans votre projet ou dans un layer (couche) est ignoré avec un avertissement {9}."
+  },
+  "updatedAt": "2026-12-07T17:33:45.626Z"
+}
