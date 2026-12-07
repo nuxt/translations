@@ -1,0 +1,14 @@
+{
+  "hash": "61bcfe081b450ac8",
+  "source": "Public paths are resolved against {0} when the page renders, so a static public path works whether or not the file is processed by the build. The base URL itself is set when the app is built, unless {1} lets the server set it. This resolution only happens for literal paths the build tool can see.",
+  "text": "Öffentliche Pfade werden beim Rendern der Seite relativ zu {0} aufgelöst. Ein statischer öffentlicher Pfad funktioniert daher unabhängig davon, ob die Datei vom Build verarbeitet wird. Die Basis-URL selbst wird beim Erzeugen der App festgelegt, es sei denn, {1} lässt den Server sie festlegen. Diese Auflösung findet nur bei literalen Pfaden statt, die das Build-Tool erkennen kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Öffentliche Pfade werden beim Rendern der Seite relativ zu {0} aufgelöst. Ein statischer öffentlicher Pfad funktioniert daher unabhängig davon, ob die Datei vom Build verarbeitet wird. Die Basis-URL selbst wird beim Erzeugen der App festgelegt, es sei denn, {1} lässt den Server sie festlegen. Diese Auflösung findet nur bei literalen Pfaden statt, die das Build-Tool erkennen kann."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

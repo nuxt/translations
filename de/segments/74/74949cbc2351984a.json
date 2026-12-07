@@ -1,0 +1,14 @@
+{
+  "hash": "74949cbc2351984a",
+  "source": "By default, the {0} is set to {1}. It is applied when the app is built, so set it in {2} or build with the {3} environment variable.",
+  "text": "Standardmäßig ist {0} auf {1} gesetzt. Der Wert wird beim Erzeugen der App angewendet. Setze ihn daher in {2} oder erzeuge die App mit der Umgebungsvariable {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig ist {0} auf {1} gesetzt. Der Wert wird beim Erzeugen der App angewendet. Setze ihn daher in {2} oder erzeuge die App mit der Umgebungsvariable {3}."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "0b4a1da7c585a313",
+  "source": "**Build-time base URL**: {0} {1}is applied when the app is built{/1}, so setting {2} on a running server needs {3}",
+  "text": "**URL de base au moment du build** : {0} {1}est appliquée lors du build de l'application{/1}, donc définir {2} sur un serveur en cours d'exécution nécessite {3}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**URL de base au moment du build** : {0} {1}est appliquée lors du build de l'application{/1}, donc définir {2} sur un serveur en cours d'exécution nécessite {3}"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

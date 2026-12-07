@@ -1,0 +1,14 @@
+{
+  "hash": "d821b4ff6b764df3",
+  "source": "To set it on a running server instead, enable {0} and start the server with the environment variable:",
+  "text": "Pour le définir plutôt sur un serveur en cours d'exécution, activez {0} et démarrez le serveur avec la variable d'environnement :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour le définir plutôt sur un serveur en cours d'exécution, activez {0} et démarrez le serveur avec la variable d'environnement :"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

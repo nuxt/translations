@@ -1,0 +1,14 @@
+{
+  "hash": "43ed7312b5c83bc2",
+  "source": "The base URL is applied when the app is built. To serve the same build under a base URL set on the server instead, enable {0} and set the {1} environment variable.",
+  "text": "Die Basis-URL wird beim Erzeugen der App angewendet. Um denselben Build stattdessen unter einer auf dem Server festgelegten Basis-URL bereitzustellen, aktiviere {0} und setze die Umgebungsvariable {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Basis-URL wird beim Erzeugen der App angewendet. Um denselben Build stattdessen unter einer auf dem Server festgelegten Basis-URL bereitzustellen, aktiviere {0} und setze die Umgebungsvariable {1}."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

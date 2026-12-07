@@ -1,0 +1,14 @@
+{
+  "hash": "ab28c1b147e9553b",
+  "source": "{0} and {1} are also {2} in the runtime config type, so assigning them through {3} fails to compile rather than silently doing nothing.",
+  "text": "{0} und {1} sind im Typ der Laufzeitkonfiguration außerdem {2}. Eine Zuweisung über {3} schlägt daher beim Kompilieren fehl, statt stillschweigend nichts zu bewirken.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} sind im Typ der Laufzeitkonfiguration außerdem {2}. Eine Zuweisung über {3} schlägt daher beim Kompilieren fehl, statt stillschweigend nichts zu bewirken."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

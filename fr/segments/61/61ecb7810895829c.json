@@ -1,0 +1,14 @@
+{
+  "hash": "61ecb7810895829c",
+  "source": "A relative base URL ({0}) makes the asset URLs in generated documents relative to the document, and the app resolves every route from the root. Set it when building or generating, in either form:",
+  "text": "Une URL de base relative ({0}) rend relatives au document les URL des ressources dans les documents générés, et l'application résout chaque route depuis la racine. Définissez-la lors du build ou de la génération, sous l'une ou l'autre de ces formes :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une URL de base relative ({0}) rend relatives au document les URL des ressources dans les documents générés, et l'application résout chaque route depuis la racine. Définissez-la lors du build ou de la génération, sous l'une ou l'autre de ces formes :"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

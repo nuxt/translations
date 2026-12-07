@@ -1,0 +1,14 @@
+{
+  "hash": "777b3da7ee94d9f1",
+  "source": "{0} Is Set When the App Is Built",
+  "text": "{0} wird beim Erzeugen der App festgelegt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} wird beim Erzeugen der App festgelegt"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

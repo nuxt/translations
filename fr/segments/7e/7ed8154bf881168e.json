@@ -1,0 +1,15 @@
+{
+  "hash": "7ed8154bf881168e",
+  "source": "Static paths are rewritten: app.baseURL is applied when the page renders, and the bundled file is hashed.",
+  "text": "Les chemins statiques sont réécrits : app.baseURL est appliqué lors du rendu de la page, et le fichier du bundle reçoit un hash.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "91ef04084e75d1eb",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les chemins statiques sont réécrits : app.baseURL est appliqué lors du rendu de la page, et le fichier du bundle reçoit un hash."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

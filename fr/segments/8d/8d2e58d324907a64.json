@@ -1,0 +1,14 @@
+{
+  "hash": "8d2e58d324907a64",
+  "source": "Build the app for the base URL it is served under:",
+  "text": "Compilez l'application pour l'URL de base sous laquelle elle est servie :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Compilez l'application pour l'URL de base sous laquelle elle est servie :"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

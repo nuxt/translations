@@ -1,0 +1,14 @@
+{
+  "hash": "7c55f2ab377e5ab7",
+  "source": "Both options expect the path the app receives to include the base URL, so a proxy that strips the prefix has to stop stripping it. An app built for {0} answers a stripped {1} with a redirect to {2}, and a runtime base of {3} answers it with a 404.",
+  "text": "Les deux options attendent que le chemin reçu par l'application inclue l'URL de base ; un proxy qui retire le préfixe doit donc cesser de le faire. Une application compilée pour {0} répond à un {1} sans préfixe par une redirection vers {2}, et une base d'exécution de {3} y répond par une erreur 404.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les deux options attendent que le chemin reçu par l'application inclue l'URL de base ; un proxy qui retire le préfixe doit donc cesser de le faire. Une application compilée pour {0} répond à un {1} sans préfixe par une redirection vers {2}, et une base d'exécution de {3} y répond par une erreur 404."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

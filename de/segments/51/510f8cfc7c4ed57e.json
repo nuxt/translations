@@ -1,0 +1,14 @@
+{
+  "hash": "510f8cfc7c4ed57e",
+  "source": "To keep one build and choose the base URL when the server starts, enable {0} first:",
+  "text": "Wenn du ein einziges Build behalten und die Basis-URL erst beim Start des Servers wählen möchtest, aktiviere zuerst {0}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du ein einziges Build behalten und die Basis-URL erst beim Start des Servers wählen möchtest, aktiviere zuerst {0}:"
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

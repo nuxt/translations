@@ -1,0 +1,14 @@
+{
+  "hash": "d89c48a70e478377",
+  "source": "The variable only applies when {0} does not set {1}. Otherwise, set the base URL there.",
+  "text": "Die Variable greift nur, wenn {0} {1} nicht setzt. Andernfalls lege die Basis-URL dort fest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Variable greift nur, wenn {0} {1} nicht setzt. Andernfalls lege die Basis-URL dort fest."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

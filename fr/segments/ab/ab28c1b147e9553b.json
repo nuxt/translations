@@ -1,0 +1,14 @@
+{
+  "hash": "ab28c1b147e9553b",
+  "source": "{0} and {1} are also {2} in the runtime config type, so assigning them through {3} fails to compile rather than silently doing nothing.",
+  "text": "{0} et {1} sont également {2} dans le type de la runtime config, donc les affecter via {3} échoue à la compilation au lieu de ne rien faire silencieusement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} sont également {2} dans le type de la runtime config, donc les affecter via {3} échoue à la compilation au lieu de ne rien faire silencieusement."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "25afa306687a8317",
+  "source": "Nuxt uses {0} namespace in runtime-config with keys including {1} and {2}. {3} can be set at runtime with an environment variable, while {4} is applied when the app is built.",
+  "text": "Nuxt verwendet in der Laufzeitkonfiguration den Namensraum {0} mit den Schlüsseln {1} und {2}. {3} kann zur Laufzeit mit einer Umgebungsvariable gesetzt werden, während {4} beim Build der App angewendet wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "469f0b626d4a1628",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt verwendet in der Laufzeitkonfiguration den Namensraum {0} mit den Schlüsseln {1} und {2}. {3} kann zur Laufzeit mit einer Umgebungsvariable gesetzt werden, während {4} beim Build der App angewendet wird."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

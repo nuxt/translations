@@ -1,0 +1,14 @@
+{
+  "hash": "c27758bd2910a349",
+  "source": "For a normal subpath deployment, set {0} in {1}, or build with the {2} environment variable. To serve one build under a base URL chosen when the server starts, enable {3} first.",
+  "text": "Pour un déploiement classique dans un sous-chemin, définissez {0} dans {1}, ou effectuez le build avec la variable d'environnement {2}. Pour servir un même build sous une URL de base choisie au démarrage du serveur, activez d'abord {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour un déploiement classique dans un sous-chemin, définissez {0} dans {1}, ou effectuez le build avec la variable d'environnement {2}. Pour servir un même build sous une URL de base choisie au démarrage du serveur, activez d'abord {3}."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

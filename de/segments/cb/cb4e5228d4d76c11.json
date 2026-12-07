@@ -1,0 +1,14 @@
+{
+  "hash": "cb4e5228d4d76c11",
+  "source": "An {0} set with {1} when the server starts no longer reaches the app. The base URL is fixed when the app is built, like {2} and the id that payloads and the app manifest are requested with, and a {3} warning reports the ignored variable.",
+  "text": "Ein {0}, das beim Start des Servers mit {1} gesetzt wird, erreicht die App nicht mehr. Die Basis-URL steht fest, sobald die App erzeugt wird – wie {2} und die ID, mit der Payloads und das App-Manifest angefordert werden. Eine {3}-Warnung meldet die ignorierte Variable.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}, das beim Start des Servers mit {1} gesetzt wird, erreicht die App nicht mehr. Die Basis-URL steht fest, sobald die App erzeugt wird – wie {2} und die ID, mit der Payloads und das App-Manifest angefordert werden. Eine {3}-Warnung meldet die ignorierte Variable."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "75af009e43b51e4b",
+  "source": "This affects apps that set {0} at runtime rather than at build time. It includes a single-page app served behind a proxy that strips a path prefix, the setup where a base URL set at runtime used to work.",
+  "text": "Das betrifft Apps, die {0} zur Laufzeit statt zur Build-Zeit setzen. Dazu gehört auch eine Single-Page-App hinter einem Proxy, der ein Pfadpräfix entfernt – das Szenario, in dem eine zur Laufzeit gesetzte Basis-URL bisher funktionierte.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das betrifft Apps, die {0} zur Laufzeit statt zur Build-Zeit setzen. Dazu gehört auch eine Single-Page-App hinter einem Proxy, der ein Pfadpräfix entfernt – das Szenario, in dem eine zur Laufzeit gesetzte Basis-URL bisher funktionierte."
+  },
+  "updatedAt": "2026-12-07T09:58:33.704Z"
+}
