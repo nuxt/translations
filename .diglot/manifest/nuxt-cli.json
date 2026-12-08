@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-cli",
   "ref": "main",
-  "sha": "01f60acd2f0d6a8ce0c1055221a854486792ac29",
+  "sha": "1947afd22ee1810a47bac38f1ec9e5f3e13e9cb7",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -484,7 +484,7 @@
       {"hash":"384f7a2c79a488ae","kind":"paragraph","format":"markdown","words":76,"skeleton":"In the network view ({0}), select a request and press {1} to see where its time went. The trace draws everything the server did for that request on one timeline: route middleware, server route handlers, Nuxt plugins, hooks, data fetching, rendering, and requests your app made to other servers. Below the timeline, it lists how long Vite spent compiling modules for the request, broken down by Vite plugin and slowest module, followed by the logs the request produced.","placeholders":["code","code"]},
       {"hash":"727604a157d2fd9f","kind":"paragraph","format":"markdown","words":34,"skeleton":"The trace is built from the {0}tracing channels{/0} that Nuxt and Nitro publish, so how much it shows depends on your versions. {1} turns on the {2} option for you; set {3} in your {4} to opt out.","placeholders":["link","code","code","code","code"]},
       {"hash":"4ea68fce1e83293d","kind":"heading","format":"markdown","words":3,"skeleton":"Disabling the UI"},
-      {"hash":"3da99eb0d2c3419c","kind":"paragraph","format":"markdown","words":28,"skeleton":"Pass {0} or set {1} to stream logs instead. You can also force the UI *on* by passing {2} (though this doesn't do anything if the output is piped or redirected).","placeholders":["code","code","code"]},
+      {"hash":"7a8d2e8f9de5821e","kind":"paragraph","format":"markdown","words":57,"skeleton":"Pass {0} or set {1} to stream logs instead. If you run {2} alongside other tasks under a parallel runner that shares the terminal (such as {3} or {4}), set {5}, pass {6}, or enable labelled output (for example {7}) so stdout is piped. You can also force the UI *on* by passing {8} (though this doesn't do anything if the output is piped or redirected).","placeholders":["code","code","code","code","code","code","code","code","code"]},
       {"hash":"3d398f401e0fab24","kind":"image-alt","format":"plain","words":5,"skeleton":"nuxt dev with plain output"},
       {"hash":"a00644508de97e85","kind":"paragraph","format":"markdown","words":0,"skeleton":"{0}","placeholders":["image"]},
       {"hash":"63063e93760b441a","kind":"paragraph","format":"markdown","words":34,"skeleton":"The plain output offers a smaller set of shortcuts: {0} to restart, {1} to open, {2} to show the URLs, {3} for a QR code, {4} to copy the URL, {5} to clear the console, {6} for help and {7} to quit.","placeholders":["code","code","code","code","code","code","code","code"]},

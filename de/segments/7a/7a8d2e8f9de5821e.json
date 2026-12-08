@@ -1,0 +1,14 @@
+{
+  "hash": "7a8d2e8f9de5821e",
+  "source": "Pass {0} or set {1} to stream logs instead. If you run {2} alongside other tasks under a parallel runner that shares the terminal (such as {3} or {4}), set {5}, pass {6}, or enable labelled output (for example {7}) so stdout is piped. You can also force the UI *on* by passing {8} (though this doesn't do anything if the output is piped or redirected).",
+  "text": "Übergib {0} oder setze {1}, um stattdessen Protokolle zu streamen. Wenn du {2} zusammen mit anderen Aufgaben unter einem parallelen Runner ausführst, der sich das Terminal teilt (etwa {3} oder {4}), setze {5}, übergib {6} oder aktiviere die beschriftete Ausgabe (zum Beispiel {7}), damit stdout umgeleitet wird. Du kannst die Benutzeroberfläche auch mit {8} erzwingen, also *einschalten* (das bewirkt allerdings nichts, wenn die Ausgabe umgeleitet oder weitergeleitet wird).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Übergib {0} oder setze {1}, um stattdessen Protokolle zu streamen. Wenn du {2} zusammen mit anderen Aufgaben unter einem parallelen Runner ausführst, der sich das Terminal teilt (etwa {3} oder {4}), setze {5}, übergib {6} oder aktiviere die beschriftete Ausgabe (zum Beispiel {7}), damit stdout umgeleitet wird. Du kannst die Benutzeroberfläche auch mit {8} erzwingen, also *einschalten* (das bewirkt allerdings nichts, wenn die Ausgabe umgeleitet oder weitergeleitet wird)."
+  },
+  "updatedAt": "2026-12-08T10:18:03.339Z"
+}

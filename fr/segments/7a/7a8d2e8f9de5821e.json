@@ -1,0 +1,14 @@
+{
+  "hash": "7a8d2e8f9de5821e",
+  "source": "Pass {0} or set {1} to stream logs instead. If you run {2} alongside other tasks under a parallel runner that shares the terminal (such as {3} or {4}), set {5}, pass {6}, or enable labelled output (for example {7}) so stdout is piped. You can also force the UI *on* by passing {8} (though this doesn't do anything if the output is piped or redirected).",
+  "text": "Passez {0} ou définissez {1} pour diffuser les logs à la place. Si vous exécutez {2} en parallèle d'autres tâches avec un exécuteur parallèle qui partage le terminal (comme {3} ou {4}), définissez {5}, passez {6}, ou activez une sortie étiquetée (par exemple {7}) afin que stdout soit redirigé. Vous pouvez également forcer l'activation de l'interface en passant {8} (même si cela n'a aucun effet lorsque la sortie est redirigée).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Passez {0} ou définissez {1} pour diffuser les logs à la place. Si vous exécutez {2} en parallèle d'autres tâches avec un exécuteur parallèle qui partage le terminal (comme {3} ou {4}), définissez {5}, passez {6}, ou activez une sortie étiquetée (par exemple {7}) afin que stdout soit redirigé. Vous pouvez également forcer l'activation de l'interface en passant {8} (même si cela n'a aucun effet lorsque la sortie est redirigée)."
+  },
+  "updatedAt": "2026-12-08T10:18:03.339Z"
+}
