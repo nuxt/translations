@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "d2fce207cccba084859dcd0189e8a1d1338dada6",
+  "sha": "0034b18f7dba5029f321bd2f8adf927d72e670b5",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1505,6 +1505,7 @@
       {"hash":"f10f8bf12552d964","kind":"list-item","format":"markdown","words":28,"skeleton":"**Typed runtime config environment variables**: Environment variables are {0}converted to the type of the runtime config value{/0} they replace, and runtime config can be declared with a schema","placeholders":["link"]},
       {"hash":"0b4a1da7c585a313","kind":"list-item","format":"markdown","words":17,"skeleton":"**Build-time base URL**: {0} {1}is applied when the app is built{/1}, so setting {2} on a running server needs {3}","placeholders":["code","link","code","code"]},
       {"hash":"6ae04acf78fa73e2","kind":"list-item","format":"markdown","words":10,"skeleton":"**Top-level {0} only**: Files in {1}subdirectories of {2}{/1} are no longer auto-imported","placeholders":["code","link","code"]},
+      {"hash":"683d94669fc4ab74","kind":"list-item","format":"markdown","words":10,"skeleton":"**No {0} in {1}**: Types from {2}{3} files in {4}{/2} are no longer auto-imported","placeholders":["code","code","link","code","code"]},
       {"hash":"3bcde2bd9f0602db","kind":"list-item","format":"markdown","words":10,"skeleton":"**Parsed {0}**: {1} is forced on, so {2} reaches the error page unstringified","placeholders":["code","link","code"]},
       {"hash":"4dc66814d7fa7b94","kind":"list-item","format":"markdown","words":20,"skeleton":"**Error response format**: Page errors return the error page and server route errors return JSON, {0}regardless of the request headers{/0}","placeholders":["link"]},
       {"hash":"e9e856eca7f59716","kind":"list-item","format":"markdown","words":17,"skeleton":"**Builder file watcher**: Nuxt {0}reuses the builder's own watcher{/0} in development instead of starting a second one","placeholders":["link"]},
@@ -1851,6 +1852,9 @@
       {"hash":"289e9920047d2e8e","kind":"paragraph","format":"markdown","words":42,"skeleton":"Nitro v2 auto-imported the exports of every file under {0}, including files in subdirectories. Nuxt 5 only scans the files directly in {1}, as it does for {2} and {3}. If server code uses an export from a nested file without importing it, the build warns with {4}.","placeholders":["code","code","code","code","code"]},
       {"hash":"22fb8f84a2004224","kind":"paragraph","format":"markdown","words":17,"skeleton":"Re-export what you need from a file directly in {0}, or import it explicitly where it is used:","placeholders":["code"]},
       {"hash":"eb55b718314ce409","kind":"paragraph","format":"markdown","words":8,"skeleton":"To keep scanning subdirectories while you migrate, enable {0}.","placeholders":["link"]},
+      {"hash":"2efa648023b77052","kind":"heading","format":"markdown","words":8,"skeleton":"Types in {0} Files in {1} Are No Longer Auto-Imported","placeholders":["code","code"]},
+      {"hash":"037cdd0842739dc2","kind":"paragraph","format":"markdown","words":42,"skeleton":"Nitro v2 auto-imported the type exports of {0} files in {1}, which made them available in app and server code. Nuxt 5 scans {2} itself and skips {3} files, as it does in every directory it scans, so using such a type without importing it fails with {4}.","placeholders":["code","code","code","code","code"]},
+      {"hash":"eebf649b503ca5c7","kind":"paragraph","format":"markdown","words":9,"skeleton":"Rename the file to {0}, which keeps its types auto-imported:","placeholders":["code"]},
       {"hash":"0da4a85dcbc1ec6e","kind":"heading","format":"markdown","words":8,"skeleton":"{0} Is Deprecated in Server Code, in Favor of {1}","placeholders":["code","code"]},
       {"hash":"43ff9de04e51532d","kind":"paragraph","format":"markdown","words":5,"skeleton":"Server code should import from {0}:","placeholders":["code"]},
       {"hash":"a4c2cf58fd481c9b","kind":"paragraph","format":"markdown","words":28,"skeleton":"{0} still resolves when your server code runs, so an unmigrated project keeps working, but it is no longer typed: TypeScript reports it as unresolved until you move to {1}.","placeholders":["code","code"]},

@@ -1,0 +1,14 @@
+{
+  "hash": "683d94669fc4ab74",
+  "source": "**No {0} in {1}**: Types from {2}{3} files in {4}{/2} are no longer auto-imported",
+  "text": "**Pas de {0} dans {1}** : les types des fichiers {2}{3} dans {4}{/2} ne sont plus importés automatiquement",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Pas de {0} dans {1}** : les types des fichiers {2}{3} dans {4}{/2} ne sont plus importés automatiquement"
+  },
+  "updatedAt": "2026-12-09T15:04:00.289Z"
+}

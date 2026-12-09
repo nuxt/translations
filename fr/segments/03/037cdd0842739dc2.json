@@ -1,0 +1,14 @@
+{
+  "hash": "037cdd0842739dc2",
+  "source": "Nitro v2 auto-imported the type exports of {0} files in {1}, which made them available in app and server code. Nuxt 5 scans {2} itself and skips {3} files, as it does in every directory it scans, so using such a type without importing it fails with {4}.",
+  "text": "Nitro v2 importait automatiquement les types exportés des fichiers {0} dans {1}, ce qui les rendait disponibles dans le code de l'application et du serveur. Nuxt 5 analyse lui-même {2} et ignore les fichiers {3}, comme dans tous les répertoires qu'il analyse ; utiliser un tel type sans l'importer échoue donc avec {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro v2 importait automatiquement les types exportés des fichiers {0} dans {1}, ce qui les rendait disponibles dans le code de l'application et du serveur. Nuxt 5 analyse lui-même {2} et ignore les fichiers {3}, comme dans tous les répertoires qu'il analyse ; utiliser un tel type sans l'importer échoue donc avec {4}."
+  },
+  "updatedAt": "2026-12-09T15:04:00.289Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "eebf649b503ca5c7",
+  "source": "Rename the file to {0}, which keeps its types auto-imported:",
+  "text": "Renommez le fichier en {0}, ce qui conserve l'import automatique de ses types :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Renommez le fichier en {0}, ce qui conserve l'import automatique de ses types :"
+  },
+  "updatedAt": "2026-12-09T15:04:00.289Z"
+}
