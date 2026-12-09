@@ -1,0 +1,15 @@
+{
+  "hash": "a2eacc24cbc26494",
+  "source": "{0}: The default server builder for Nuxt, using {1}Nitro{/1} v2, published as {2}. It re-exports {3}.",
+  "text": "{0} : le server builder par défaut de Nuxt, qui utilise {1}Nitro{/1} v2, publié sous le nom {2}. Il réexporte {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "cc0e582c0889bd02",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : le server builder par défaut de Nuxt, qui utilise {1}Nitro{/1} v2, publié sous le nom {2}. Il réexporte {3}."
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

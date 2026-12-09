@@ -1,0 +1,15 @@
+{
+  "hash": "bf9f0ccfa62075a7",
+  "source": "By default, Nuxt uses {0}, which provides standalone Nitro integration. This architecture allows for different Nitro integration patterns, such as using Nitro as a Vite plugin (with the Vite Environment API). The same Nitro v2 builder is also published as {1}, which is its name in Nuxt 5.",
+  "text": "Standardmäßig verwendet Nuxt {0}, das eine eigenständige Nitro-Integration bietet. Diese Architektur ermöglicht unterschiedliche Nitro-Integrationsmuster, etwa die Verwendung von Nitro als Vite-Plugin (mit der Vite Environment API). Derselbe Nitro-v2-Builder wird auch als {1} veröffentlicht, so heißt er in Nuxt 5.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "36a51cc87d6753fc",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig verwendet Nuxt {0}, das eine eigenständige Nitro-Integration bietet. Diese Architektur ermöglicht unterschiedliche Nitro-Integrationsmuster, etwa die Verwendung von Nitro als Vite-Plugin (mit der Vite Environment API). Derselbe Nitro-v2-Builder wird auch als {1} veröffentlicht, so heißt er in Nuxt 5."
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

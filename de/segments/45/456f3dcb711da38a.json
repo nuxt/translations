@@ -1,0 +1,14 @@
+{
+  "hash": "456f3dcb711da38a",
+  "source": "From Nuxt 4.8, the Nitro v2 server builder is also published as {0}. On Nuxt 4 it is the same builder as {1}, with the same subpaths ({2}, {3} and {4}). {5} is still the default {6}, and {7} still resolves to it, so nothing in your project needs to change.",
+  "text": "Ab Nuxt 4.8 wird der Nitro-v2-Server-Builder auch als {0} veröffentlicht. In Nuxt 4 ist es derselbe Builder wie {1} mit denselben Subpfaden ({2}, {3} und {4}). {5} ist weiterhin der Standard-{6}, und {7} wird nach wie vor darauf aufgelöst, sodass sich in deinem Projekt nichts ändern muss.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ab Nuxt 4.8 wird der Nitro-v2-Server-Builder auch als {0} veröffentlicht. In Nuxt 4 ist es derselbe Builder wie {1} mit denselben Subpfaden ({2}, {3} und {4}). {5} ist weiterhin der Standard-{6}, und {7} wird nach wie vor darauf aufgelöst, sodass sich in deinem Projekt nichts ändern muss."
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a43e83a30ac87bd5",
+  "source": "{0}: The Nitro v2 server builder under the name it has in Nuxt 5, published as {1}.",
+  "text": "{0}: Der Server-Builder Nitro v2 unter dem Namen, den er in Nuxt 5 trägt, veröffentlicht als {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: Der Server-Builder Nitro v2 unter dem Namen, den er in Nuxt 5 trägt, veröffentlicht als {1}."
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

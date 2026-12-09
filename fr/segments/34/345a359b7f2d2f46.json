@@ -1,0 +1,14 @@
+{
+  "hash": "345a359b7f2d2f46",
+  "source": "The two names only differ in {0}Nuxt 5{/0}. There, {1} is the Nitro v3 builder and {2} is the Nitro v2 builder. If you plan to stay on Nitro v2 when you upgrade to Nuxt 5, you can add {3} to your dependencies and import from it now, so these imports keep pointing at the Nitro v2 builder after the upgrade:",
+  "text": "Les deux noms ne diffèrent que dans {0}Nuxt 5{/0}. Dans cette version, {1} est le builder Nitro v3 et {2} est le builder Nitro v2. Si vous prévoyez de rester sur Nitro v2 lors de votre passage à Nuxt 5, vous pouvez dès maintenant ajouter {3} à vos dépendances et importer depuis ce package, afin que ces imports continuent de pointer vers le builder Nitro v2 après la mise à niveau :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les deux noms ne diffèrent que dans {0}Nuxt 5{/0}. Dans cette version, {1} est le builder Nitro v3 et {2} est le builder Nitro v2. Si vous prévoyez de rester sur Nitro v2 lors de votre passage à Nuxt 5, vous pouvez dès maintenant ajouter {3} à vos dépendances et importer depuis ce package, afin que ces imports continuent de pointer vers le builder Nitro v2 après la mise à niveau :"
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

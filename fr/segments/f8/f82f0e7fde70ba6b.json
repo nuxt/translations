@@ -1,0 +1,14 @@
+{
+  "hash": "f82f0e7fde70ba6b",
+  "source": "The {0} Package",
+  "text": "Le package {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le package {0}"
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}

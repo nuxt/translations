@@ -1,0 +1,14 @@
+{
+  "hash": "044a042a5a0314a8",
+  "source": "On Nuxt 4 the Nitro major comes from your dependencies, as described in {0}Testing Nitro v3{/0}. Setting {1} to {2} builds with Nitro v2 even when your project lists {3}. A project that builds with Nitro v3 on Nuxt 4 keeps importing from {4}.",
+  "text": "Sur Nuxt 4, la version majeure de Nitro provient de vos dépendances, comme décrit dans {0}Testing Nitro v3{/0}. Définir {1} sur {2} compile avec Nitro v2, même si votre projet liste {3}. Un projet qui est compilé avec Nitro v3 sur Nuxt 4 continue d'importer depuis {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sur Nuxt 4, la version majeure de Nitro provient de vos dépendances, comme décrit dans {0}Testing Nitro v3{/0}. Définir {1} sur {2} compile avec Nitro v2, même si votre projet liste {3}. Un projet qui est compilé avec Nitro v3 sur Nuxt 4 continue d'importer depuis {4}."
+  },
+  "updatedAt": "2026-12-09T15:45:36.254Z"
+}
