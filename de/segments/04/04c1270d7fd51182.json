@@ -1,0 +1,15 @@
+{
+  "hash": "04c1270d7fd51182",
+  "source": "Route middleware runs within the Vue part of your Nuxt app. Despite the similar name, they are **completely different from server middleware**, which are run in the Nitro server part of your app. Use {0}server middleware{/0} to apply middleware to server requests.",
+  "text": "Routen-Middleware wird im Vue-Teil deiner Nuxt-App ausgeführt. Trotz des ähnlichen Namens **unterscheidet sie sich grundlegend von Server-Middleware**, die im Nitro-Server-Teil deiner App läuft. Verwende {0}Server-Middleware{/0}, um Middleware auf Server-Anfragen anzuwenden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2d4adea2a1fc170c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routen-Middleware wird im Vue-Teil deiner Nuxt-App ausgeführt. Trotz des ähnlichen Namens **unterscheidet sie sich grundlegend von Server-Middleware**, die im Nitro-Server-Teil deiner App läuft. Verwende {0}Server-Middleware{/0}, um Middleware auf Server-Anfragen anzuwenden."
+  },
+  "updatedAt": "2026-12-10T10:51:09.947Z"
+}

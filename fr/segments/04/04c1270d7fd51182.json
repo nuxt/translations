@@ -1,0 +1,15 @@
+{
+  "hash": "04c1270d7fd51182",
+  "source": "Route middleware runs within the Vue part of your Nuxt app. Despite the similar name, they are **completely different from server middleware**, which are run in the Nitro server part of your app. Use {0}server middleware{/0} to apply middleware to server requests.",
+  "text": "Les middleware de route s'exécutent dans la partie Vue de votre application Nuxt. Malgré la similitude des noms, ils sont **complètement différents des middleware serveur**, qui s'exécutent dans la partie serveur Nitro de votre application. Utilisez les {0}middleware serveur{/0} pour appliquer des middleware aux requêtes serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2d4adea2a1fc170c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les middleware de route s'exécutent dans la partie Vue de votre application Nuxt. Malgré la similitude des noms, ils sont **complètement différents des middleware serveur**, qui s'exécutent dans la partie serveur Nitro de votre application. Utilisez les {0}middleware serveur{/0} pour appliquer des middleware aux requêtes serveur."
+  },
+  "updatedAt": "2026-12-10T10:51:09.947Z"
+}

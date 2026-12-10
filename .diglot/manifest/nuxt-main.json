@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "72164ceb07f709664ad22c6cfc5ff5ccaae927e2",
+  "sha": "c0a832447c9e730b6d65321154da325ba2cfdf8a",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -514,8 +514,7 @@
       {"hash":"59897f9a106b87d0","kind":"code-comment","format":"plain","words":8,"skeleton":"When accessing /posts/1, route.params.id will be 1"},
       {"hash":"96250ea5ec486fb0","kind":"heading","format":"markdown","words":2,"skeleton":"Route Middleware"},
       {"hash":"9c2e2d7f8221dfed","kind":"paragraph","format":"markdown","words":28,"skeleton":"Nuxt provides a customizable route middleware framework you can use throughout your application, ideal for extracting code that you want to run before navigating to a particular route."},
-      {"hash":"2d4adea2a1fc170c","kind":"component-slot","format":"markdown","words":33,"skeleton":"Route middleware runs within the Vue part of your Nuxt app. Despite the similar name, they are completely different from server middleware, which are run in the Nitro server part of your app."},
-      {"hash":"8dc01b5c8276a31b","kind":"component-slot","format":"markdown","words":24,"skeleton":"Route middleware does **not** run for server routes (e.g. {0}) or other server requests. To apply middleware to these requests, use {1}server middleware{/1} instead.","placeholders":["code","link"]},
+      {"hash":"04c1270d7fd51182","kind":"component-slot","format":"markdown","words":42,"skeleton":"Route middleware runs within the Vue part of your Nuxt app. Despite the similar name, they are **completely different from server middleware**, which are run in the Nitro server part of your app. Use {0}server middleware{/0} to apply middleware to server requests.","placeholders":["link"]},
       {"hash":"05c3d45122fdfdcf","kind":"paragraph","format":"markdown","words":7,"skeleton":"There are three kinds of route middleware:"},
       {"hash":"ed18f2f148576764","kind":"list-item","format":"markdown","words":16,"skeleton":"Anonymous (or inline) route middleware, which are defined directly in the pages where they are used."},
       {"hash":"be22f80f01db3373","kind":"list-item","format":"markdown","words":33,"skeleton":"Named route middleware, which are placed in the {0} directory and will be automatically loaded via asynchronous import when used on a page. (**Note**: The route middleware name is normalized to kebab-case, so {1} becomes {2}.)","placeholders":["link","code","code"]},
