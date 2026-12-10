@@ -1,0 +1,15 @@
+{
+  "hash": "7b99da100642ff75",
+  "source": "Declare it in a {0} file your app compiles - {1} is visible to both app and server code - and the route is resolved at the call site. Augmenting {2} is optional: it provides editor completions for static paths and, with template literal keys such as {3}, enables response inference for dynamic segments known only at runtime.",
+  "text": "Déclarez-la dans un fichier {0} compilé par votre application ({1} est visible à la fois du code de l'application et du code serveur) : la route est alors résolue à l'endroit de l'appel. L'augmentation de {2} est facultative : elle fournit des suggestions dans l'éditeur pour les chemins statiques et, avec des clés de template literal telles que {3}, permet l'inférence de la réponse pour les segments dynamiques connus uniquement à l'exécution.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f477084c5c98daf5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Déclarez-la dans un fichier {0} compilé par votre application ({1} est visible à la fois du code de l'application et du code serveur) : la route est alors résolue à l'endroit de l'appel. L'augmentation de {2} est facultative : elle fournit des suggestions dans l'éditeur pour les chemins statiques et, avec des clés de template literal telles que {3}, permet l'inférence de la réponse pour les segments dynamiques connus uniquement à l'exécution."
+  },
+  "updatedAt": "2026-12-10T17:20:03.499Z"
+}

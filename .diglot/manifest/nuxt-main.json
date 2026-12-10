@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "6f2cf3d7c0e0e975fe0214624f66f85449890851",
+  "sha": "a3c3ad779d51e3630e7a7dff9e8fde736e93f496",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -835,7 +835,7 @@
       {"hash":"cfa5b1959cd79e7f","kind":"paragraph","format":"markdown","words":51,"skeleton":"A base Nuxt cannot read - a runtime value, a {0} or a getter - leaves the request typed as {1} rather than rejected, since there is nothing to resolve the path against. The same is true of a base pointing at another origin, so an external API is fetched the way it always was:","placeholders":["code","code"]},
       {"hash":"ea84bcce932436f6","kind":"heading","format":"markdown","words":3,"skeleton":"Declaring Route Types"},
       {"hash":"26b4a30825504fcb","kind":"paragraph","format":"markdown","words":33,"skeleton":"A route Nuxt does not learn about from your server builder - one a nitro plugin registers at runtime, or an external API you want typed the same way - can be declared by augmenting {0}:","placeholders":["code"]},
-      {"hash":"f477084c5c98daf5","kind":"paragraph","format":"markdown","words":33,"skeleton":"Declare it in a {0} file your app compiles - {1} is visible to both app and server code - and the route is resolved at the call site, though it does not appear in editor completions.","placeholders":["code","code"]},
+      {"hash":"7b99da100642ff75","kind":"paragraph","format":"markdown","words":52,"skeleton":"Declare it in a {0} file your app compiles - {1} is visible to both app and server code - and the route is resolved at the call site. Augmenting {2} is optional: it provides editor completions for static paths and, with template literal keys such as {3}, enables response inference for dynamic segments known only at runtime.","placeholders":["code","code","code","code"]},
       {"hash":"e667022526c1fd8d","kind":"component-slot","format":"markdown","words":22,"skeleton":"Modules that register handlers with {0} need no augmentation: those routes are reported by the server builder like any other, and typed automatically.","placeholders":["link"]},
       {"hash":"8a50197a8ad42ba9","kind":"heading","format":"markdown","words":4,"skeleton":"Writing Your Own Wrapper"},
       {"hash":"d48a287605a05ce6","kind":"paragraph","format":"markdown","words":13,"skeleton":"To build a {0} with different defaults, use {1}, which keeps the route typing intact:","placeholders":["code","link"]},

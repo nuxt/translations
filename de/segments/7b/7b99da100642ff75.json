@@ -1,0 +1,15 @@
+{
+  "hash": "7b99da100642ff75",
+  "source": "Declare it in a {0} file your app compiles - {1} is visible to both app and server code - and the route is resolved at the call site. Augmenting {2} is optional: it provides editor completions for static paths and, with template literal keys such as {3}, enables response inference for dynamic segments known only at runtime.",
+  "text": "Deklariere sie in einer {0}-Datei, die deine App kompiliert – {1} ist sowohl für App- als auch für Servercode sichtbar. Die Route wird dann an der Aufrufstelle aufgelöst. Die Erweiterung von {2} ist optional: Sie liefert Vervollständigungen im Editor für statische Pfade und ermöglicht mit Template-Literal-Schlüsseln wie {3} eine Ableitung der Antwort für dynamische Segmente, die erst zur Laufzeit bekannt sind.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f477084c5c98daf5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Deklariere sie in einer {0}-Datei, die deine App kompiliert – {1} ist sowohl für App- als auch für Servercode sichtbar. Die Route wird dann an der Aufrufstelle aufgelöst. Die Erweiterung von {2} ist optional: Sie liefert Vervollständigungen im Editor für statische Pfade und ermöglicht mit Template-Literal-Schlüsseln wie {3} eine Ableitung der Antwort für dynamische Segmente, die erst zur Laufzeit bekannt sind."
+  },
+  "updatedAt": "2026-12-10T17:20:03.499Z"
+}
