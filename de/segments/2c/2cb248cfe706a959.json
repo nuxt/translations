@@ -1,0 +1,14 @@
+{
+  "hash": "2cb248cfe706a959",
+  "source": "With the Vite builder, CSS sourcemaps during {0} are disabled from {1}, matching Vite's default, and Nuxt does not enable them for the SSR build. To enable them for the client:",
+  "text": "Mit dem Vite-Builder sind CSS-Sourcemaps während {0} ab {1} deaktiviert, entsprechend dem Standardverhalten von Vite, und Nuxt aktiviert sie nicht für den SSR-Build. So aktivierst du sie für den Client:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit dem Vite-Builder sind CSS-Sourcemaps während {0} ab {1} deaktiviert, entsprechend dem Standardverhalten von Vite, und Nuxt aktiviert sie nicht für den SSR-Build. So aktivierst du sie für den Client:"
+  },
+  "updatedAt": "2026-12-10T16:48:30.842Z"
+}

@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-4.x",
   "ref": "4.x",
-  "sha": "f76f4828493bd74a7acda77eccad2098c79631ab",
+  "sha": "800b5fa20de296a156327a7562340e6af1c89ef7",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1459,6 +1459,7 @@
       {"hash":"640d25d60489a059","kind":"list-item","format":"markdown","words":11,"skeleton":"**{0} for {1}**: windows opened with {2} get {3} by default ({4}), so they cannot access {5}","placeholders":["code","code","code","code","link","code"]},
       {"hash":"5c03b60937c2ef60","kind":"list-item","format":"markdown","words":23,"skeleton":"**Server-only head composables**: {0}, {1} and {2} are no longer auto-imported, {3} is ignored, Unhead's legacy plugins are no longer registered and Capo sorting is always on","placeholders":["code","code","code","code"]},
       {"hash":"f08899a82ace88e3","kind":"list-item","format":"markdown","words":13,"skeleton":"**PostCSS defaults off**: {0} and {1} are no longer configured unless you enable them in {2}","placeholders":["code","code","code"]},
+      {"hash":"567e2b65697a1e0d","kind":"list-item","format":"markdown","words":18,"skeleton":"**Dev CSS sourcemaps off**: with the Vite builder, CSS sourcemaps are no longer generated in {0}, matching {1}Vite's default{/1}","placeholders":["code","link"]},
       {"hash":"f3c5fff2cb17d117","kind":"list-item","format":"markdown","words":15,"skeleton":"**Keyed composables require {0}**: a {1} entry without a string {2} is no longer matched through its auto-import","placeholders":["code","link","code"]},
       {"hash":"db5aa4d27e50e175","kind":"list-item","format":"markdown","words":13,"skeleton":"**Comment node placeholders**: client-only components use {0}comment nodes instead of {1}{/0} as SSR placeholders","placeholders":["link","code"]},
       {"hash":"b2c6506006c41f20","kind":"list-item","format":"markdown","words":7,"skeleton":"**Typed pages**: {0} is enabled for type-checked routing","placeholders":["link"]},
@@ -5795,6 +5796,7 @@
       {"hash":"a01e310044672f8c","kind":"heading","format":"markdown","words":1,"skeleton":"Sourcemaps"},
       {"hash":"6d84fee9b90ff319","kind":"paragraph","format":"markdown","words":27,"skeleton":"Sourcemaps are enabled for your server build by default, and for the client build in dev mode, but you can enable them more specifically in your configuration."},
       {"hash":"a1bd8d01fae96c50","kind":"code-comment","format":"plain","words":3,"skeleton":"or sourcemap: true"},
+      {"hash":"2cb248cfe706a959","kind":"paragraph","format":"markdown","words":29,"skeleton":"With the Vite builder, CSS sourcemaps during {0} are disabled from {1}, matching Vite's default, and Nuxt does not enable them for the SSR build. To enable them for the client:","placeholders":["code","link"]},
       {"hash":"1eca9554dc7ec2fa","kind":"heading","format":"markdown","words":4,"skeleton":"Debugging with Node Inspector"},
       {"hash":"da2913b24b7c8161","kind":"paragraph","format":"markdown","words":9,"skeleton":"You can use {0}Node inspector{/0} to debug Nuxt server-side.","placeholders":["link"]},
       {"hash":"2c33a564d077171c","kind":"paragraph","format":"markdown","words":31,"skeleton":"This will start Nuxt in {0} mode with debugger active. If everything is working correctly a Node.js icon will appear on your Chrome DevTools and you can attach to the debugger.","placeholders":["code"]},
@@ -10966,6 +10968,7 @@
       {"hash":"8be764732d1ac2f4","kind":"list-item","format":"markdown","words":5,"skeleton":"{0}: does not generate any sourcemaps","placeholders":["code"]},
       {"hash":"d7a8ed5374e65da8","kind":"list-item","format":"markdown","words":11,"skeleton":"{0}: generates sourcemaps but does not include references in the final bundle","placeholders":["code"]},
       {"hash":"09bb6cd9c0e5f7df","kind":"list-item","format":"markdown","words":13,"skeleton":"{0}: generates sourcemaps without the original source code (only file names and line mappings)","placeholders":["code"]},
+      {"hash":"01d81d5a9898235f","kind":"paragraph","format":"markdown","words":27,"skeleton":"With the Vite builder, CSS sourcemaps during development are disabled from {0}, and Nuxt does not enable them for the SSR build. Enable them for the client with {1}.","placeholders":["link","link"]},
       {"hash":"332c963f865ed314","kind":"list-item","format":"markdown","words":1,"skeleton":"**Type**: {0}","placeholders":["code"]},
       {"hash":"268e03db958e3fe6","kind":"list-item","format":"markdown","words":1,"skeleton":"**Default**"},
       {"hash":"4b5c174e9d24219f","kind":"heading","format":"markdown","words":1,"skeleton":"spaLoadingTemplate"},

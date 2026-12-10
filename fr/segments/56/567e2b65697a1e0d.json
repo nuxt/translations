@@ -1,0 +1,14 @@
+{
+  "hash": "567e2b65697a1e0d",
+  "source": "**Dev CSS sourcemaps off**: with the Vite builder, CSS sourcemaps are no longer generated in {0}, matching {1}Vite's default{/1}",
+  "text": "**Sourcemaps CSS désactivées en développement** : avec le builder Vite, les sourcemaps CSS ne sont plus générées dans {0}, conformément à {1}la valeur par défaut de Vite{/1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Sourcemaps CSS désactivées en développement** : avec le builder Vite, les sourcemaps CSS ne sont plus générées dans {0}, conformément à {1}la valeur par défaut de Vite{/1}"
+  },
+  "updatedAt": "2026-12-10T16:48:30.842Z"
+}
