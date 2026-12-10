@@ -1,0 +1,14 @@
+{
+  "hash": "fe27a01420940130",
+  "source": "Do not put anything in the {0} or {1} of a fatal error that the client should not see.",
+  "text": "Schreibe nichts in {0} oder {1} eines schwerwiegenden Fehlers, das der Client nicht sehen soll.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Schreibe nichts in {0} oder {1} eines schwerwiegenden Fehlers, das der Client nicht sehen soll."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

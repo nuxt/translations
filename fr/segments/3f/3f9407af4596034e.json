@@ -1,0 +1,14 @@
+{
+  "hash": "3f9407af4596034e",
+  "source": "🚦 **Impact Level**: Moderate (only if you install {0})",
+  "text": "🚦 **Niveau d'impact** : modéré (uniquement si vous installez {0})",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "🚦 **Niveau d'impact** : modéré (uniquement si vous installez {0})"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

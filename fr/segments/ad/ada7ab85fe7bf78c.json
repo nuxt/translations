@@ -1,0 +1,14 @@
+{
+  "hash": "ada7ab85fe7bf78c",
+  "source": "{0} means the builder is installed and the runtime it needs is not. Run the install command it prints. Unless you named a different builder yourself, it also prints the command that installs the other Nitro major, so you can build with the other engine instead.",
+  "text": "{0} signifie que le builder est installé, mais pas le runtime dont il a besoin. Exécutez la commande d'installation qu'il affiche. Sauf si vous avez vous-même indiqué un autre builder, il affiche aussi la commande qui installe l'autre version majeure de Nitro, ce qui vous permet de faire le build avec l'autre moteur à la place.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} signifie que le builder est installé, mais pas le runtime dont il a besoin. Exécutez la commande d'installation qu'il affiche. Sauf si vous avez vous-même indiqué un autre builder, il affiche aussi la commande qui installe l'autre version majeure de Nitro, ce qui vous permet de faire le build avec l'autre moteur à la place."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

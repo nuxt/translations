@@ -1,0 +1,14 @@
+{
+  "hash": "767dc3c478a8ffcd",
+  "source": "**Server auto-imports.** The {0}server auto-import changes{/0} apply here too. Nitro v2 provides the utilities as auto-imports, and Nuxt 5 keeps them out of the layer unless {1} is set. Unlike the Nitro v3 builder, nothing names the files that use one without importing it, and the error appears when the server runs.",
+  "text": "**Automatische Server-Importe.** Die {0}Änderungen an automatischen Server-Importen{/0} gelten auch hier. Nitro v2 stellt die Utilities als automatische Importe bereit, und Nuxt 5 hält sie aus dem Layer heraus, sofern {1} nicht gesetzt ist. Anders als im Nitro-v3-Builder nennt nichts die Dateien, die einen solchen Import verwenden, ohne ihn zu importieren, und der Fehler tritt erst auf, wenn der Server läuft.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Automatische Server-Importe.** Die {0}Änderungen an automatischen Server-Importen{/0} gelten auch hier. Nitro v2 stellt die Utilities als automatische Importe bereit, und Nuxt 5 hält sie aus dem Layer heraus, sofern {1} nicht gesetzt ist. Anders als im Nitro-v3-Builder nennt nichts die Dateien, die einen solchen Import verwenden, ohne ihn zu importieren, und der Fehler tritt erst auf, wenn der Server läuft."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

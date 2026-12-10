@@ -1,0 +1,14 @@
+{
+  "hash": "191768dfe3fd8972",
+  "source": "It's possible to use different {0}server builders{/0} with Nuxt, either Nitro 3 ({1}), Nitro 2 ({2} with {3}), or Vite directly. Nuxt 5 builds with Nitro 3 by default, and the runtime your project installs selects the Nitro major (see {4}choosing the Nitro major{/4}).",
+  "text": "Mit Nuxt lassen sich verschiedene {0}Server-Builder{/0} verwenden: Nitro 3 ({1}), Nitro 2 ({2} mit {3}) oder Vite direkt. Nuxt 5 erzeugt standardmäßig mit Nitro 3, und die Laufzeitumgebung, die dein Projekt installiert, bestimmt die Nitro-Hauptversion (siehe {4}Auswahl der Nitro-Hauptversion{/4}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit Nuxt lassen sich verschiedene {0}Server-Builder{/0} verwenden: Nitro 3 ({1}), Nitro 2 ({2} mit {3}) oder Vite direkt. Nuxt 5 erzeugt standardmäßig mit Nitro 3, und die Laufzeitumgebung, die dein Projekt installiert, bestimmt die Nitro-Hauptversion (siehe {4}Auswahl der Nitro-Hauptversion{/4})."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

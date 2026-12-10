@@ -1,0 +1,14 @@
+{
+  "hash": "a81989114432faf5",
+  "source": "{0} warns with the same code and install command instead of stopping, generates the types it can, and exits {1}. It never prompts, so the offer to install moves to the next {2} or {3}, and a {4} script that runs it survives a fresh clone and a CI install. The types it generates leave out the server types until the runtime is installed. {5} warns in the same way, and the check that follows fails on those missing types, for example {6}.",
+  "text": "{0} gibt stattdessen eine Warnung mit demselben Code und demselben Installationsbefehl aus, statt abzubrechen, generiert die Typen, die es kann, und beendet sich mit {1}. Es fragt nie nach, daher verschiebt sich das Installationsangebot auf den nächsten {2} oder {3}, und ein {4}-Skript, das es ausführt, übersteht einen frischen Klon und eine CI-Installation. Die generierten Typen enthalten die Servertypen erst, wenn die Runtime installiert ist. {5} warnt auf dieselbe Weise, und die darauf folgende Prüfung schlägt an diesen fehlenden Typen fehl, zum Beispiel {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} gibt stattdessen eine Warnung mit demselben Code und demselben Installationsbefehl aus, statt abzubrechen, generiert die Typen, die es kann, und beendet sich mit {1}. Es fragt nie nach, daher verschiebt sich das Installationsangebot auf den nächsten {2} oder {3}, und ein {4}-Skript, das es ausführt, übersteht einen frischen Klon und eine CI-Installation. Die generierten Typen enthalten die Servertypen erst, wenn die Runtime installiert ist. {5} warnt auf dieselbe Weise, und die darauf folgende Prüfung schlägt an diesen fehlenden Typen fehl, zum Beispiel {6}."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

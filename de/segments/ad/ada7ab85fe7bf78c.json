@@ -1,0 +1,14 @@
+{
+  "hash": "ada7ab85fe7bf78c",
+  "source": "{0} means the builder is installed and the runtime it needs is not. Run the install command it prints. Unless you named a different builder yourself, it also prints the command that installs the other Nitro major, so you can build with the other engine instead.",
+  "text": "{0} bedeutet, dass der Builder installiert ist, die Runtime, die er benötigt, aber nicht. Führe den ausgegebenen Installationsbefehl aus. Sofern du nicht selbst einen anderen Builder festgelegt hast, gibt Nuxt außerdem den Befehl aus, der die andere Nitro-Hauptversion installiert, sodass du stattdessen mit der anderen Engine erzeugen kannst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} bedeutet, dass der Builder installiert ist, die Runtime, die er benötigt, aber nicht. Führe den ausgegebenen Installationsbefehl aus. Sofern du nicht selbst einen anderen Builder festgelegt hast, gibt Nuxt außerdem den Befehl aus, der die andere Nitro-Hauptversion installiert, sodass du stattdessen mit der anderen Engine erzeugen kannst."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "2fb1aaf552c8686d",
+  "source": "A runtime counts as installed when your project declares it in {0} and it resolves from there. The package that holds your project directory and the workspace root count too, so a runtime declared once at the workspace root serves every package in it. A copy that your package manager hoisted out of another package's dependencies does not count.",
+  "text": "Eine Runtime gilt als installiert, wenn dein Projekt sie in {0} deklariert und sie von dort aufgelöst wird. Das Paket, das dein Projektverzeichnis enthält, und das Workspace-Stammverzeichnis zählen ebenfalls. Eine einmal im Workspace-Stammverzeichnis deklarierte Runtime steht also allen Paketen darin zur Verfügung. Eine Kopie, die dein Paketmanager aus den Abhängigkeiten eines anderen Pakets hochgezogen hat, zählt nicht.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Runtime gilt als installiert, wenn dein Projekt sie in {0} deklariert und sie von dort aufgelöst wird. Das Paket, das dein Projektverzeichnis enthält, und das Workspace-Stammverzeichnis zählen ebenfalls. Eine einmal im Workspace-Stammverzeichnis deklarierte Runtime steht also allen Paketen darin zur Verfügung. Eine Kopie, die dein Paketmanager aus den Abhängigkeiten eines anderen Pakets hochgezogen hat, zählt nicht."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

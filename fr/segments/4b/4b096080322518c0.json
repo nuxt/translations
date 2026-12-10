@@ -1,0 +1,14 @@
+{
+  "hash": "4b096080322518c0",
+  "source": "{0}, which you install",
+  "text": "{0}, que vous installez",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, que vous installez"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

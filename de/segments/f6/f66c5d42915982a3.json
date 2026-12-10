@@ -1,0 +1,14 @@
+{
+  "hash": "f66c5d42915982a3",
+  "source": "**Nitro version**: {0}{1} and {2} are optional peers{/0} that your project installs, and the one you install selects the Nitro major",
+  "text": "**Nitro-Version**: {0}{1} und {2} sind optionale Peer-Abhängigkeiten{/0}, die dein Projekt installiert. Die Version, die du installierst, bestimmt die Nitro-Hauptversion",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Nitro-Version**: {0}{1} und {2} sind optionale Peer-Abhängigkeiten{/0}, die dein Projekt installiert. Die Version, die du installierst, bestimmt die Nitro-Hauptversion"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "7eb4c605c553531c",
+  "source": "{0} is still exported from {1}, so a module that also supports Nuxt 3 or 4 can keep calling it there, but it is deprecated. On Nuxt 5 a call to it registers nothing and reports a {2} warning.",
+  "text": "{0} est toujours exporté depuis {1}, de sorte qu'un module qui prend aussi en charge Nuxt 3 ou 4 peut continuer à l'y appeler, mais il est déprécié. Sur Nuxt 5, un appel ne enregistre rien et émet un avertissement {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est toujours exporté depuis {1}, de sorte qu'un module qui prend aussi en charge Nuxt 3 ou 4 peut continuer à l'y appeler, mais il est déprécié. Sur Nuxt 5, un appel ne enregistre rien et émet un avertissement {2}."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

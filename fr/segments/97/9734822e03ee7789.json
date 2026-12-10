@@ -1,0 +1,14 @@
+{
+  "hash": "9734822e03ee7789",
+  "source": "Nuxt 5 builds with Nitro v3 by default. In Nuxt 4 the server builder that ships with {0} depended on {1}, so Nitro came with the framework. In Nuxt 5, {2} and {3} are optional peer dependencies that your project installs, and the one you install selects the server engine:",
+  "text": "Nuxt 5 effectue le build avec Nitro v3 par défaut. Dans Nuxt 4, le builder de serveur fourni avec {0} dépendait de {1}, de sorte que Nitro venait avec le framework. Dans Nuxt 5, {2} et {3} sont des dépendances peer optionnelles que votre projet installe, et celle que vous installez détermine le moteur du serveur :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt 5 effectue le build avec Nitro v3 par défaut. Dans Nuxt 4, le builder de serveur fourni avec {0} dépendait de {1}, de sorte que Nitro venait avec le framework. Dans Nuxt 5, {2} et {3} sont des dépendances peer optionnelles que votre projet installe, et celle que vous installez détermine le moteur du serveur :"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

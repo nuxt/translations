@@ -1,0 +1,15 @@
+{
+  "hash": "480f39f55f9b9273",
+  "source": "A **server builder** turns the app build into a deployable server: it initializes an SSR renderer, resolves the modules the renderer imports, and describes what it produced to deploy targets. {0}, backed by {1}Nitro{/1} v3, is the default server builder, and {2} is a second experimental one which ties into the {3}Vite Environment API{/3}. {4} is a third, which runs Nitro v2 and is selected when the project installs {5} rather than {6}.",
+  "text": "Ein **Server-Builder** macht aus dem App-Build einen bereitstellbaren Server: Er initialisiert einen SSR-Renderer, löst die Module auf, die der Renderer importiert, und beschreibt den Bereitstellungszielen, was er erzeugt hat. {0}, auf Basis von {1}Nitro{/1} v3, ist der Standard-Server-Builder, und {2} ist ein zweiter, experimenteller Server-Builder, der an die {3}Vite Environment API{/3} anknüpft. {4} ist ein dritter, der Nitro v2 ausführt und ausgewählt wird, wenn das Projekt {5} statt {6} installiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "20635f8e1a2b1ce7",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein **Server-Builder** macht aus dem App-Build einen bereitstellbaren Server: Er initialisiert einen SSR-Renderer, löst die Module auf, die der Renderer importiert, und beschreibt den Bereitstellungszielen, was er erzeugt hat. {0}, auf Basis von {1}Nitro{/1} v3, ist der Standard-Server-Builder, und {2} ist ein zweiter, experimenteller Server-Builder, der an die {3}Vite Environment API{/3} anknüpft. {4} ist ein dritter, der Nitro v2 ausführt und ausgewählt wird, wenn das Projekt {5} statt {6} installiert."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

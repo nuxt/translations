@@ -1,0 +1,14 @@
+{
+  "hash": "5234a51d0cfc98f6",
+  "source": "A module that still uses {0}, such as {1}, keeps working, but its app config is not typed until it moves to {2}. A module that calls {3} keeps working on Nuxt 3 and 4, and on Nuxt 5 the call warns instead of registering the schema.",
+  "text": "Un module qui utilise encore {0}, comme {1}, continue de fonctionner, mais son app config n'est pas typé tant qu'il n'est pas passé à {2}. Un module qui appelle {3} continue de fonctionner sur Nuxt 3 et 4, et sur Nuxt 5 l'appel émet un avertissement au lieu d'enregistrer le schéma.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un module qui utilise encore {0}, comme {1}, continue de fonctionner, mais son app config n'est pas typé tant qu'il n'est pas passé à {2}. Un module qui appelle {3} continue de fonctionner sur Nuxt 3 et 4, et sur Nuxt 5 l'appel émet un avertissement au lieu d'enregistrer le schéma."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

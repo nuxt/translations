@@ -1,0 +1,14 @@
+{
+  "hash": "637f378247e30493",
+  "source": "{0}, which ships with {1}",
+  "text": "{0}, das mit {1} geliefert wird",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, das mit {1} geliefert wird"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

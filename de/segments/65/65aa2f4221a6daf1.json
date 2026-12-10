@@ -1,0 +1,14 @@
+{
+  "hash": "65aa2f4221a6daf1",
+  "source": "By default, Nuxt uses the builder of the Nitro major the project installs: {0}, which ships with {1}, when {2} is installed, {3} when {4} is installed without {5}, and {6} when neither is. With both installed, {7} wins. {8} runs Nitro v2 and has to be installed alongside {9}. This architecture allows for different Nitro integration patterns, such as using Nitro as a Vite plugin (with the Vite Environment API).",
+  "text": "Standardmäßig verwendet Nuxt den Builder der Nitro-Hauptversion, die das Projekt installiert: {0}, das zusammen mit {1} ausgeliefert wird, wenn {2} installiert ist, {3}, wenn {4} ohne {5} installiert ist, und {6}, wenn keines von beiden installiert ist. Sind beide installiert, hat {7} Vorrang. {8} nutzt Nitro v2 und muss zusammen mit {9} installiert werden. Diese Architektur ermöglicht unterschiedliche Integrationsmuster für Nitro, etwa die Verwendung von Nitro als Vite-Plugin (mit der Vite Environment API).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig verwendet Nuxt den Builder der Nitro-Hauptversion, die das Projekt installiert: {0}, das zusammen mit {1} ausgeliefert wird, wenn {2} installiert ist, {3}, wenn {4} ohne {5} installiert ist, und {6}, wenn keines von beiden installiert ist. Sind beide installiert, hat {7} Vorrang. {8} nutzt Nitro v2 und muss zusammen mit {9} installiert werden. Diese Architektur ermöglicht unterschiedliche Integrationsmuster für Nitro, etwa die Verwendung von Nitro als Vite-Plugin (mit der Vite Environment API)."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

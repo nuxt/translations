@@ -1,0 +1,14 @@
+{
+  "hash": "1af8c61213c78e0f",
+  "source": "The Nitro v2 builder runs Nitro v2 with the same Nuxt 5 server runtime as the Nitro v3 builder, so the rest of this guide applies to it. These are the differences from the Nitro v3 builder, and what to write so that a later move to v3 still works.",
+  "text": "Der Nitro-v2-Builder führt Nitro v2 mit derselben Nuxt-5-Server-Runtime aus wie der Nitro-v3-Builder, daher gilt der Rest dieser Anleitung auch für ihn. Hier siehst du die Unterschiede zum Nitro-v3-Builder und was du schreiben solltest, damit ein späterer Wechsel auf v3 weiterhin funktioniert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Nitro-v2-Builder führt Nitro v2 mit derselben Nuxt-5-Server-Runtime aus wie der Nitro-v3-Builder, daher gilt der Rest dieser Anleitung auch für ihn. Hier siehst du die Unterschiede zum Nitro-v3-Builder und was du schreiben solltest, damit ein späterer Wechsel auf v3 weiterhin funktioniert."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

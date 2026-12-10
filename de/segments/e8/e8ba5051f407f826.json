@@ -1,0 +1,14 @@
+{
+  "hash": "e8ba5051f407f826",
+  "source": "To build with Nitro v2, install {0} and the server builder that runs it:",
+  "text": "Um mit Nitro v2 zu erzeugen, installiere {0} und den Server-Builder, der es ausführt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um mit Nitro v2 zu erzeugen, installiere {0} und den Server-Builder, der es ausführt:"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

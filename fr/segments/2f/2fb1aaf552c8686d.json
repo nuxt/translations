@@ -1,0 +1,14 @@
+{
+  "hash": "2fb1aaf552c8686d",
+  "source": "A runtime counts as installed when your project declares it in {0} and it resolves from there. The package that holds your project directory and the workspace root count too, so a runtime declared once at the workspace root serves every package in it. A copy that your package manager hoisted out of another package's dependencies does not count.",
+  "text": "Un runtime est considéré comme installé lorsque votre projet le déclare dans {0} et qu'il est résolu à partir de là. Le package qui contient le répertoire de votre projet et la racine du workspace comptent aussi, de sorte qu'un runtime déclaré une seule fois à la racine du workspace sert tous les packages qu'il contient. Une copie que votre gestionnaire de packages a remontée (hoisting) depuis les dépendances d'un autre package ne compte pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un runtime est considéré comme installé lorsque votre projet le déclare dans {0} et qu'il est résolu à partir de là. Le package qui contient le répertoire de votre projet et la racine du workspace comptent aussi, de sorte qu'un runtime déclaré une seule fois à la racine du workspace sert tous les packages qu'il contient. Une copie que votre gestionnaire de packages a remontée (hoisting) depuis les dépendances d'un autre package ne compte pas."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

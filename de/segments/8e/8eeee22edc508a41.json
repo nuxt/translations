@@ -1,0 +1,14 @@
+{
+  "hash": "8eeee22edc508a41",
+  "source": "**{0}.** The toggle does different things on the two builders. Here the h3 v1 helpers are native, and the only thing the toggle changes is {1} in render hooks, on {2} and in {3} handlers, where a member the web response lacks, such as {4}, goes to the Node response. That makes {5} work. On the Nitro v3 builder the toggle resolves {6} to the bundled h3 v1 helpers and {7} stays h3's web-shaped response, so the same line fails. A project that turns the toggle on to stay on Nitro v2, and later moves to Nitro v3, keeps the toggle and loses that behavior with no diagnostic.",
+  "text": "**{0}.** Der Schalter bewirkt in den beiden Builders unterschiedliche Dinge. Hier sind die h3-v1-Hilfsfunktionen nativ, und der Schalter ändert nur {1} in Render-Hooks, auf {2} und in {3}-Handlern: Ein Member, das der Web-Antwort fehlt, etwa {4}, geht dann an die Node-Antwort. Dadurch funktioniert {5}. Im Nitro-v3-Builder löst der Schalter {6} zu den gebündelten h3-v1-Hilfsfunktionen auf, und {7} bleibt die Web-ähnliche Antwort von h3, sodass dieselbe Zeile fehlschlägt. Ein Projekt, das den Schalter aktiviert, um bei Nitro v2 zu bleiben, und später auf Nitro v3 wechselt, behält den Schalter und verliert dieses Verhalten ohne Diagnosemeldung.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}.** Der Schalter bewirkt in den beiden Builders unterschiedliche Dinge. Hier sind die h3-v1-Hilfsfunktionen nativ, und der Schalter ändert nur {1} in Render-Hooks, auf {2} und in {3}-Handlern: Ein Member, das der Web-Antwort fehlt, etwa {4}, geht dann an die Node-Antwort. Dadurch funktioniert {5}. Im Nitro-v3-Builder löst der Schalter {6} zu den gebündelten h3-v1-Hilfsfunktionen auf, und {7} bleibt die Web-ähnliche Antwort von h3, sodass dieselbe Zeile fehlschlägt. Ein Projekt, das den Schalter aktiviert, um bei Nitro v2 zu bleiben, und später auf Nitro v3 wechselt, behält den Schalter und verliert dieses Verhalten ohne Diagnosemeldung."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

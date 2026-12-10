@@ -1,0 +1,15 @@
+{
+  "hash": "94787eda32278591",
+  "source": "{0} ships from Nuxt 4.6, so one file can serve Nuxt 4.6 running {1} v2, Nuxt 5 running either Nitro major, and anything a future builder brings.",
+  "text": "{0} wird ab Nuxt 4.6 mitgeliefert. Dadurch kann eine einzelne Datei Nuxt 4.6 mit {1} v2, Nuxt 5 mit einer der beiden Nitro-Major-Versionen und alles bedienen, was ein zukünftiger Builder mitbringt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "668786714ad80445",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} wird ab Nuxt 4.6 mitgeliefert. Dadurch kann eine einzelne Datei Nuxt 4.6 mit {1} v2, Nuxt 5 mit einer der beiden Nitro-Major-Versionen und alles bedienen, was ein zukünftiger Builder mitbringt."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

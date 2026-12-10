@@ -1,0 +1,14 @@
+{
+  "hash": "64ddd7751e06ae07",
+  "source": "If both runtimes end up in your dependencies, set {0} to say which one you mean:",
+  "text": "Wenn beide Runtimes in deinen Abhängigkeiten landen, lege mit {0} fest, welche du meinst:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn beide Runtimes in deinen Abhängigkeiten landen, lege mit {0} fest, welche du meinst:"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

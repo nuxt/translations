@@ -1,0 +1,14 @@
+{
+  "hash": "14fa3f7d76669d70",
+  "source": "On Nuxt 4 with Nitro v2, {0} was the Node request and {1} the Node response, so code that reads {2} or treats {3} as a path changes meaning without an error. For code that no longer needs the compatibility layer, {4} and {5} set the response on both builders. Node-style writes belong on {6}, which on the Nitro v3 builder is bridged to the response only while the compatibility layer is active.",
+  "text": "Sur Nuxt 4 avec Nitro v2, {0} était la requête Node et {1} la réponse Node ; le code qui lit {2} ou traite {3} comme un chemin change donc de sens sans produire d'erreur. Pour le code qui n'a plus besoin de la couche de compatibilité, {4} et {5} définissent la réponse sur les deux builders. Les écritures de style Node relèvent de {6}, qui, sur le builder Nitro v3, n'est relié à la réponse que lorsque la couche de compatibilité est active.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sur Nuxt 4 avec Nitro v2, {0} était la requête Node et {1} la réponse Node ; le code qui lit {2} ou traite {3} comme un chemin change donc de sens sans produire d'erreur. Pour le code qui n'a plus besoin de la couche de compatibilité, {4} et {5} définissent la réponse sur les deux builders. Les écritures de style Node relèvent de {6}, qui, sur le builder Nitro v3, n'est relié à la réponse que lorsque la couche de compatibilité est active."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

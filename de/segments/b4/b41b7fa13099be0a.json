@@ -1,0 +1,14 @@
+{
+  "hash": "b41b7fa13099be0a",
+  "source": "**JSON error responses.** These keep nitropack's {0}, as an absolute URL with the base removed, and {1} and {2} next to the {3} and {4} that Nuxt adds.",
+  "text": "**JSON-Fehlerantworten.** Diese behalten das {0} von nitropack als absolute URL ohne Basis sowie {1} und {2} neben den von Nuxt hinzugefügten Werten {3} und {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**JSON-Fehlerantworten.** Diese behalten das {0} von nitropack als absolute URL ohne Basis sowie {1} und {2} neben den von Nuxt hinzugefügten Werten {3} und {4}."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

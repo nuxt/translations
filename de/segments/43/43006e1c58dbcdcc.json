@@ -1,0 +1,14 @@
+{
+  "hash": "43006e1c58dbcdcc",
+  "source": "**The request event.** In render hooks such as {0} and {1}, on {2}, and in {3} handlers, {4} is a web {5} and {6} is a web-shaped response whose headers, {7} and {8} write to the response Nitro sends. Nitro v2's own hooks and handlers still receive the h3 v1 event.",
+  "text": "**Das Anfrage-Event.** In Render-Hooks wie {0} und {1}, auf {2} und in {3}-Handlern ist {4} eine Web-{5} und {6} eine Web-ähnliche Antwort, deren Header, {7} und {8} in die Antwort schreiben, die Nitro sendet. Die eigenen Hooks und Handler von Nitro v2 erhalten weiterhin das h3-v1-Event.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Das Anfrage-Event.** In Render-Hooks wie {0} und {1}, auf {2} und in {3}-Handlern ist {4} eine Web-{5} und {6} eine Web-ähnliche Antwort, deren Header, {7} und {8} in die Antwort schreiben, die Nitro sendet. Die eigenen Hooks und Handler von Nitro v2 erhalten weiterhin das h3-v1-Event."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

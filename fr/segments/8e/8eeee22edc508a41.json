@@ -1,0 +1,14 @@
+{
+  "hash": "8eeee22edc508a41",
+  "source": "**{0}.** The toggle does different things on the two builders. Here the h3 v1 helpers are native, and the only thing the toggle changes is {1} in render hooks, on {2} and in {3} handlers, where a member the web response lacks, such as {4}, goes to the Node response. That makes {5} work. On the Nitro v3 builder the toggle resolves {6} to the bundled h3 v1 helpers and {7} stays h3's web-shaped response, so the same line fails. A project that turns the toggle on to stay on Nitro v2, and later moves to Nitro v3, keeps the toggle and loses that behavior with no diagnostic.",
+  "text": "**{0}.** Cette option se comporte différemment sur les deux builders. Ici, les helpers h3 v1 sont natifs, et la seule chose que l'option change est {1} dans les hooks de rendu, sur {2} et dans les handlers {3} : un membre que la réponse web n'a pas, comme {4}, est dirigé vers la réponse Node. Cela fait fonctionner {5}. Sur le builder Nitro v3, l'option fait résoudre {6} vers les helpers h3 v1 embarqués et {7} reste la réponse de forme web de h3, si bien que la même ligne échoue. Un projet qui active l'option pour rester sur Nitro v2, puis passe plus tard à Nitro v3, conserve l'option et perd ce comportement sans aucun diagnostic.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}.** Cette option se comporte différemment sur les deux builders. Ici, les helpers h3 v1 sont natifs, et la seule chose que l'option change est {1} dans les hooks de rendu, sur {2} et dans les handlers {3} : un membre que la réponse web n'a pas, comme {4}, est dirigé vers la réponse Node. Cela fait fonctionner {5}. Sur le builder Nitro v3, l'option fait résoudre {6} vers les helpers h3 v1 embarqués et {7} reste la réponse de forme web de h3, si bien que la même ligne échoue. Un projet qui active l'option pour rester sur Nitro v2, puis passe plus tard à Nitro v3, conserve l'option et perd ce comportement sans aucun diagnostic."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

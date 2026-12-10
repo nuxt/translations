@@ -1,0 +1,14 @@
+{
+  "hash": "62107529c30d9b5b",
+  "source": "**Fatal error messages**: An error created with {0} {1}keeps its {2} and {3}{/1} in a JSON error response",
+  "text": "**Fehlermeldungen bei schwerwiegenden Fehlern**: Ein Fehler, der mit {0} erstellt wurde, {1}behält seine Werte {2} und {3}{/1} in einer JSON-Fehlerantwort",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Fehlermeldungen bei schwerwiegenden Fehlern**: Ein Fehler, der mit {0} erstellt wurde, {1}behält seine Werte {2} und {3}{/1} in einer JSON-Fehlerantwort"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "fe683e019e37c430",
+  "source": "When both are installed, {0} wins. A {1} you set wins over both.",
+  "text": "Sind beide installiert, hat {0} Vorrang. Ein von dir gesetztes {1} hat vor beiden Vorrang.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sind beide installiert, hat {0} Vorrang. Ein von dir gesetztes {1} hat vor beiden Vorrang."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

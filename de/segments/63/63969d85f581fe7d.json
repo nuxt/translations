@@ -1,0 +1,14 @@
+{
+  "hash": "63969d85f581fe7d",
+  "source": "A JSON error response keeps the {0} and {1} of an error created with {2}. On Nuxt 4 with Nitro v2 they were replaced with {3}. Unhandled errors are still masked.",
+  "text": "Eine JSON-Fehlerantwort behält {0} und {1} eines mit {2} erstellten Fehlers. In Nuxt 4 mit Nitro v2 wurden sie durch {3} ersetzt. Unbehandelte Fehler werden weiterhin maskiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine JSON-Fehlerantwort behält {0} und {1} eines mit {2} erstellten Fehlers. In Nuxt 4 mit Nitro v2 wurden sie durch {3} ersetzt. Unbehandelte Fehler werden weiterhin maskiert."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

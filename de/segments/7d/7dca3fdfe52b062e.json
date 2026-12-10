@@ -1,0 +1,14 @@
+{
+  "hash": "7dca3fdfe52b062e",
+  "source": "**{0} keys.** Here a key is a path prefix, so a key of {1} proxies every path below {2}. On the Nitro v3 builder a key is a route pattern, so {3} proxies {4} alone and a subtree needs {5}.",
+  "text": "**{0}-Schlüssel.** Hier ist ein Schlüssel ein Pfadpräfix, sodass ein Schlüssel {1} jeden Pfad unterhalb von {2} weiterleitet. Im Nitro-v3-Builder ist ein Schlüssel ein Routenmuster, sodass {3} nur {4} selbst weiterleitet und ein Teilbaum {5} benötigt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}-Schlüssel.** Hier ist ein Schlüssel ein Pfadpräfix, sodass ein Schlüssel {1} jeden Pfad unterhalb von {2} weiterleitet. Im Nitro-v3-Builder ist ein Schlüssel ein Routenmuster, sodass {3} nur {4} selbst weiterleitet und ein Teilbaum {5} benötigt."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

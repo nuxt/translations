@@ -1,0 +1,14 @@
+{
+  "hash": "071ecb2a79afbb11",
+  "source": "Errors Created With {0} Keep Their Message",
+  "text": "Les erreurs créées avec {0} conservent leur message",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les erreurs créées avec {0} conservent leur message"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

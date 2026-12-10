@@ -1,0 +1,15 @@
+{
+  "hash": "e5aeddd5326337b6",
+  "source": "**{0} files removed**: App config schemas are {1}declared in {2} in {3}{/1} with a Standard Schema, and modules pass them to {4}. {5} is {6}deprecated and registers nothing{/6}",
+  "text": "**{0}-Dateien entfernt**: App-Konfigurations-Schemas werden {1}in {2} in {3} deklariert{/1}, und zwar mit einem Standard Schema. Module übergeben sie an {4}. {5} wird {6}nicht mehr empfohlen und registriert nichts{/6}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "1556b79cd78548c8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}-Dateien entfernt**: App-Konfigurations-Schemas werden {1}in {2} in {3} deklariert{/1}, und zwar mit einem Standard Schema. Module übergeben sie an {4}. {5} wird {6}nicht mehr empfohlen und registriert nichts{/6}"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

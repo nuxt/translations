@@ -1,0 +1,14 @@
+{
+  "hash": "a81989114432faf5",
+  "source": "{0} warns with the same code and install command instead of stopping, generates the types it can, and exits {1}. It never prompts, so the offer to install moves to the next {2} or {3}, and a {4} script that runs it survives a fresh clone and a CI install. The types it generates leave out the server types until the runtime is installed. {5} warns in the same way, and the check that follows fails on those missing types, for example {6}.",
+  "text": "{0} affiche un avertissement avec le même code et la même commande d'installation au lieu de s'arrêter, génère les types qu'il peut et se termine avec {1}. Il ne pose jamais de question, donc la proposition d'installation est reportée au prochain {2} ou {3}, et un script {4} qui l'exécute survit à un clone neuf et à une installation en CI. Les types qu'il génère omettent les types du serveur tant que le runtime n'est pas installé. {5} affiche un avertissement de la même manière, et la vérification qui suit échoue à cause de ces types manquants, par exemple {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} affiche un avertissement avec le même code et la même commande d'installation au lieu de s'arrêter, génère les types qu'il peut et se termine avec {1}. Il ne pose jamais de question, donc la proposition d'installation est reportée au prochain {2} ou {3}, et un script {4} qui l'exécute survit à un clone neuf et à une installation en CI. Les types qu'il génère omettent les types du serveur tant que le runtime n'est pas installé. {5} affiche un avertissement de la même manière, et la vérification qui suit échoue à cause de ces types manquants, par exemple {6}."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

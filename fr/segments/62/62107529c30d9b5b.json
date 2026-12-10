@@ -1,0 +1,14 @@
+{
+  "hash": "62107529c30d9b5b",
+  "source": "**Fatal error messages**: An error created with {0} {1}keeps its {2} and {3}{/1} in a JSON error response",
+  "text": "**Messages d'erreur fatale** : une erreur créée avec {0} {1}conserve son {2} et son {3}{/1} dans une réponse d'erreur JSON",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Messages d'erreur fatale** : une erreur créée avec {0} {1}conserve son {2} et son {3}{/1} dans une réponse d'erreur JSON"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

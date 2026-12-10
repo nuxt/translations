@@ -1,0 +1,14 @@
+{
+  "hash": "b5bfb0c984c1e237",
+  "source": "Nuxt checks for the runtime when it loads. {0}, {1} and {2} need it: in an interactive terminal Nuxt asks whether to install the missing package, runs your package manager, and carries on if the install worked. In CI, in a non-interactive terminal, if you decline, or if the install fails, they stop with one of two errors:",
+  "text": "Nuxt prüft beim Laden, ob die Runtime vorhanden ist. {0}, {1} und {2} benötigen sie: In einem interaktiven Terminal fragt Nuxt, ob das fehlende Paket installiert werden soll, führt deinen Paketmanager aus und macht weiter, wenn die Installation erfolgreich war. In CI, in einem nicht interaktiven Terminal, wenn du ablehnst oder wenn die Installation fehlschlägt, brechen sie mit einem von zwei Fehlern ab:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt prüft beim Laden, ob die Runtime vorhanden ist. {0}, {1} und {2} benötigen sie: In einem interaktiven Terminal fragt Nuxt, ob das fehlende Paket installiert werden soll, führt deinen Paketmanager aus und macht weiter, wenn die Installation erfolgreich war. In CI, in einem nicht interaktiven Terminal, wenn du ablehnst oder wenn die Installation fehlschlägt, brechen sie mit einem von zwei Fehlern ab:"
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}

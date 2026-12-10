@@ -1,0 +1,14 @@
+{
+  "hash": "144fca135e9a8eef",
+  "source": "Nuxt also reports {0} when the runtime you installed is outside the version range it supports.",
+  "text": "Nuxt signale également {0} lorsque le runtime que vous avez installé est en dehors de la plage de versions prise en charge.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt signale également {0} lorsque le runtime que vous avez installé est en dehors de la plage de versions prise en charge."
+  },
+  "updatedAt": "2026-12-10T12:27:06.108Z"
+}
