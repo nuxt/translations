@@ -1,0 +1,15 @@
+{
+  "hash": "2e7810a31aaec9d6",
+  "source": "{0}, {1}, {2}, the {3} modules, and the renderer helpers and {4} in {5} are experimental, and will change without a major release while a second server builder is being built out.",
+  "text": "{0}, {1}, {2}, les modules {3}, ainsi que les helpers de renderer et {4} dans {5} sont expérimentaux et changeront sans version majeure tant qu'un second server builder est en cours de développement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "5b1736cf459d402c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1}, {2}, les modules {3}, ainsi que les helpers de renderer et {4} dans {5} sont expérimentaux et changeront sans version majeure tant qu'un second server builder est en cours de développement."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}

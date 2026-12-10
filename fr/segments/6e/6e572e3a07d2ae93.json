@@ -1,0 +1,14 @@
+{
+  "hash": "6e572e3a07d2ae93",
+  "source": "{0} brings no server runtime beyond this. It does not serve server middleware, handlers registered without a {1} variant, or the {2} directory, and warns about each one a project uses. Server plugins and route rules that need an HTTP layer ({3}, {4}, {5}, {6} and {7}) are not supported either, {8} throws, and the {9} and {10} hooks never run.",
+  "text": "{0} n'apporte aucun runtime serveur en plus de cela. Il ne sert pas les middleware serveur, les handlers enregistrés sans variante {1}, ni le répertoire {2}, et il émet un avertissement pour chacun de ceux qu'un projet utilise. Les plugins serveur et les règles de route qui nécessitent une couche HTTP ({3}, {4}, {5}, {6} et {7}) ne sont pas non plus pris en charge, {8} lève une erreur, et les hooks {9} et {10} ne s'exécutent jamais.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} n'apporte aucun runtime serveur en plus de cela. Il ne sert pas les middleware serveur, les handlers enregistrés sans variante {1}, ni le répertoire {2}, et il émet un avertissement pour chacun de ceux qu'un projet utilise. Les plugins serveur et les règles de route qui nécessitent une couche HTTP ({3}, {4}, {5}, {6} et {7}) ne sont pas non plus pris en charge, {8} lève une erreur, et les hooks {9} et {10} ne s'exécutent jamais."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}

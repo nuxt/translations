@@ -1,0 +1,14 @@
+{
+  "hash": "366961562f488083",
+  "source": "A builder that declares {0} therefore receives handlers written with {1}: modules whose default export takes the {2} and returns a {3}, or a value to send as the body. Read {4} when you generate your server entry, once every module has run.",
+  "text": "Ein Builder, der {0} deklariert, erhält daher Handler, die mit {1} geschrieben wurden: Module, deren Default-Export die {2} entgegennimmt und eine {3} oder einen als Body zu sendenden Wert zurückgibt. Lies {4}, wenn du deinen Server-Entry generierst, nachdem alle Module ausgeführt wurden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Builder, der {0} deklariert, erhält daher Handler, die mit {1} geschrieben wurden: Module, deren Default-Export die {2} entgegennimmt und eine {3} oder einen als Body zu sendenden Wert zurückgibt. Lies {4}, wenn du deinen Server-Entry generierst, nachdem alle Module ausgeführt wurden."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}

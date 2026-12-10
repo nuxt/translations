@@ -1,0 +1,14 @@
+{
+  "hash": "ac8a30871ab5ce4e",
+  "source": "Modules add server routes with {0}. Nuxt resolves each registration for the first of your {1} it has a variant for, and adds that variant to {2}. The entry records the server API it was resolved for under the {3} symbol from {4}. A registration with a plain path records none, and is taken to be written for Nitro.",
+  "text": "Module fügen Server-Routen mit {0} hinzu. Nuxt löst jede Registrierung für den ersten deiner {1} auf, für den eine Variante vorhanden ist, und fügt diese Variante zu {2} hinzu. Der Eintrag hält die Server-API, für die er aufgelöst wurde, unter dem Symbol {3} aus {4} fest. Eine Registrierung mit einem einfachen Pfad hält keine fest und gilt als für Nitro geschrieben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Module fügen Server-Routen mit {0} hinzu. Nuxt löst jede Registrierung für den ersten deiner {1} auf, für den eine Variante vorhanden ist, und fügt diese Variante zu {2} hinzu. Der Eintrag hält die Server-API, für die er aufgelöst wurde, unter dem Symbol {3} aus {4} fest. Eine Registrierung mit einem einfachen Pfad hält keine fest und gilt als für Nitro geschrieben."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4fda1b8d3cc7f7b7",
+  "source": "{0} serves the {1} handlers in front of the renderer, in development, from the built server and while prerendering. It passes a request no handler matches to the renderer, as well as one that every handler registered for {2} leaves unanswered by returning nothing or a 404 response.",
+  "text": "{0} sert les handlers {1} en amont du moteur de rendu, en développement, depuis le serveur compilé et pendant le prérendu. Il transmet au moteur de rendu une requête qu'aucun handler ne traite, ainsi que celle que tous les handlers enregistrés pour {2} laissent sans réponse en ne retournant rien ou une réponse 404.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} sert les handlers {1} en amont du moteur de rendu, en développement, depuis le serveur compilé et pendant le prérendu. Il transmet au moteur de rendu une requête qu'aucun handler ne traite, ainsi que celle que tous les handlers enregistrés pour {2} laissent sans réponse en ne retournant rien ou une réponse 404."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}

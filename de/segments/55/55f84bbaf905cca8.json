@@ -1,0 +1,15 @@
+{
+  "hash": "55f84bbaf905cca8",
+  "source": "{0} and {1} are shorthands for {2} and {3}. The latter is experimental and implemented with Vite alone: with {4} it produces a static SPA, and with SSR enabled it builds a server from the Nuxt SSR renderer whose entry exports a web-standard {5} ({6} serves the static output in front of it, and {7} runs it). Every dependency is bundled into that output, so it deploys without {8}. {9} crawls that server at the end of the build and writes a static {10}. With SSR enabled, it serves the server handlers modules register for the {11} server API in front of the renderer. It ships no server runtime, so server middleware, server plugins, the {12} directory, route rules that need an HTTP layer ({13}, {14}, {15}, {16} and {17}), inlined styles and server components are unavailable, and modules that need more of a server will not work.",
+  "text": "{0} und {1} sind Kurzformen für {2} und {3}. Letzteres ist experimentell und allein mit Vite umgesetzt: Mit {4} erzeugt es eine statische SPA, und bei aktiviertem SSR erzeugt es aus dem Nuxt-SSR-Renderer einen Server, dessen Einstiegspunkt ein webstandardkonformes {5} exportiert ({6} liefert davor die statische Ausgabe aus, und {7} führt ihn aus). Alle Abhängigkeiten werden in diese Ausgabe gebündelt, sodass sie ohne {8} bereitgestellt werden kann. {9} durchsucht diesen Server am Ende des Builds und schreibt eine statische {10}. Bei aktiviertem SSR liefert es vor dem Renderer die Server-Handler aus, die Module für die {11}-Server-API registrieren. Es wird keine Server-Laufzeitumgebung mitgeliefert, daher sind Server-Middleware, Server-Plugins, das Verzeichnis {12}, Routenregeln, die eine HTTP-Schicht benötigen ({13}, {14}, {15}, {16} und {17}), eingebundene Styles und Server-Komponenten nicht verfügbar, und Module, die mehr von einem Server benötigen, funktionieren nicht.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d25b39184086f567",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} sind Kurzformen für {2} und {3}. Letzteres ist experimentell und allein mit Vite umgesetzt: Mit {4} erzeugt es eine statische SPA, und bei aktiviertem SSR erzeugt es aus dem Nuxt-SSR-Renderer einen Server, dessen Einstiegspunkt ein webstandardkonformes {5} exportiert ({6} liefert davor die statische Ausgabe aus, und {7} führt ihn aus). Alle Abhängigkeiten werden in diese Ausgabe gebündelt, sodass sie ohne {8} bereitgestellt werden kann. {9} durchsucht diesen Server am Ende des Builds und schreibt eine statische {10}. Bei aktiviertem SSR liefert es vor dem Renderer die Server-Handler aus, die Module für die {11}-Server-API registrieren. Es wird keine Server-Laufzeitumgebung mitgeliefert, daher sind Server-Middleware, Server-Plugins, das Verzeichnis {12}, Routenregeln, die eine HTTP-Schicht benötigen ({13}, {14}, {15}, {16} und {17}), eingebundene Styles und Server-Komponenten nicht verfügbar, und Module, die mehr von einem Server benötigen, funktionieren nicht."
+  },
+  "updatedAt": "2026-12-10T11:10:32.379Z"
+}
