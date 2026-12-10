@@ -1,0 +1,14 @@
+{
+  "hash": "6fcef20137372601",
+  "source": "With the Vite builder, CSS sourcemaps in development are disabled by default for performance and can be enabled via {0}.",
+  "text": "Avec le builder Vite, les sourcemaps CSS en développement sont désactivées par défaut pour des raisons de performance et peuvent être activées via {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec le builder Vite, les sourcemaps CSS en développement sont désactivées par défaut pour des raisons de performance et peuvent être activées via {0}."
+  },
+  "updatedAt": "2026-12-10T14:00:25.827Z"
+}

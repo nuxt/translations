@@ -1,0 +1,14 @@
+{
+  "hash": "b4f0f14fe14f8686",
+  "source": "With {0}, CSS sourcemaps are no longer enabled automatically in {1}, matching Vite's default. Production build sourcemaps still follow {2} and {3}, and Vite keeps {4} enabled in development while leaving {5} off to avoid the overhead of generating and inlining CSS sourcemaps during development.",
+  "text": "Mit {0} sind CSS-Sourcemaps in {1} nicht mehr automatisch aktiviert, entsprechend dem Standardverhalten von Vite. Sourcemaps für Produktions-Builds folgen weiterhin {2} und {3}. Vite lässt {4} in der Entwicklung aktiviert, während {5} deaktiviert bleibt, um den Mehraufwand beim Erzeugen und Einbetten von CSS-Sourcemaps während der Entwicklung zu vermeiden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} sind CSS-Sourcemaps in {1} nicht mehr automatisch aktiviert, entsprechend dem Standardverhalten von Vite. Sourcemaps für Produktions-Builds folgen weiterhin {2} und {3}. Vite lässt {4} in der Entwicklung aktiviert, während {5} deaktiviert bleibt, um den Mehraufwand beim Erzeugen und Einbetten von CSS-Sourcemaps während der Entwicklung zu vermeiden."
+  },
+  "updatedAt": "2026-12-10T14:00:25.827Z"
+}

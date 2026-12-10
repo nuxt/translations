@@ -1,0 +1,14 @@
+{
+  "hash": "0ab816fc6f326d98",
+  "source": "**Dev CSS sourcemaps**: With Vite, {0}CSS sourcemaps are off by default{/0} during {1}",
+  "text": "**Sourcemaps CSS en développement** : avec Vite, {0}les sourcemaps CSS sont désactivées par défaut{/0} pendant {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Sourcemaps CSS en développement** : avec Vite, {0}les sourcemaps CSS sont désactivées par défaut{/0} pendant {1}"
+  },
+  "updatedAt": "2026-12-10T14:00:25.827Z"
+}
