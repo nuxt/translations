@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "c8b90672be2744d76211768100453a4f8b79dc4e",
+  "sha": "81c6f23ff5d67c14681828000ad55da318b60483",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -6077,7 +6077,7 @@
       {"hash":"797602c6d2c507a9","kind":"paragraph","format":"markdown","words":4,"skeleton":"Use the {0} helper from {1}:","placeholders":["link","code"]},
       {"hash":"25b196db8595450d","kind":"paragraph","format":"markdown","words":19,"skeleton":"{0} writes to {1}, resolving the {2} instance through {3}. Inside a bundler plugin that already holds the instance, you can assign {4} directly.","placeholders":["code","code","code","link","code"]},
       {"hash":"0c6a89b11d2fde27","kind":"paragraph","format":"markdown","words":42,"skeleton":"A provider can be asynchronous, and Nuxt reads it lazily, when the server build resolves the module it backs. That lets your builder register a provider early, before the client build has finished, and return the finalized value once the data exists."},
-      {"hash":"f61795e6baaa4483","kind":"component-slot","format":"markdown","words":55,"skeleton":"An app builder that runs inside Nitro's Vite environment, as {0} does, has {1}, {2}, {3} and {4} read after the server bundle is emitted, and spliced into it. Those bodies must take the form {5}, optionally followed by {6} lines; a re-export such as {7} is rejected. An app builder that builds separately, as the example below does, isn't subject to this.","placeholders":["code","code","code","code","code","code","code","code"]},
+      {"hash":"44af689a168a88e2","kind":"component-slot","format":"markdown","words":76,"skeleton":"An app builder that runs inside Nitro's Vite environment, as {0} does, has {1}, {2}, {3} and {4} read after the server bundle is emitted, and spliced into it. The same applies to {5} when its provider returns a promise. Those bodies must take the form {6}, optionally followed by {7} lines (the default export may be omitted when there are named exports); a re-export such as {8} is rejected. An app builder that builds separately, as the example below does, isn't subject to this.","placeholders":["code","code","code","code","code","code","code","code","code"]},
       {"hash":"ab67e0f686c753e0","kind":"heading","format":"markdown","words":3,"skeleton":"A Minimal Example"},
       {"hash":"acbba5c80f85c8f8","kind":"paragraph","format":"markdown","words":15,"skeleton":"Here's the skeleton of an app builder that fulfills the contract for a production build:"},
       {"hash":"6a58360a3b0ba51a","kind":"code-comment","format":"plain","words":11,"skeleton":"...run your client and server bundles here, writing artifacts to disk..."},

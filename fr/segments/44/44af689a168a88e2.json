@@ -1,0 +1,15 @@
+{
+  "hash": "44af689a168a88e2",
+  "source": "An app builder that runs inside Nitro's Vite environment, as {0} does, has {1}, {2}, {3} and {4} read after the server bundle is emitted, and spliced into it. The same applies to {5} when its provider returns a promise. Those bodies must take the form {6}, optionally followed by {7} lines (the default export may be omitted when there are named exports); a re-export such as {8} is rejected. An app builder that builds separately, as the example below does, isn't subject to this.",
+  "text": "Un builder d'application qui s'exécute dans l'environnement Vite de Nitro, comme le fait {0}, voit {1}, {2}, {3} et {4} lus après l'émission du bundle serveur, puis insérés dedans. Il en va de même pour {5} lorsque son fournisseur renvoie une promesse. Ces corps doivent avoir la forme {6}, éventuellement suivie de lignes {7} (l'export par défaut peut être omis lorsqu'il y a des exports nommés) ; une réexportation telle que {8} est rejetée. Un builder d'application qui compile séparément, comme dans l'exemple ci-dessous, n'est pas concerné.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f61795e6baaa4483",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un builder d'application qui s'exécute dans l'environnement Vite de Nitro, comme le fait {0}, voit {1}, {2}, {3} et {4} lus après l'émission du bundle serveur, puis insérés dedans. Il en va de même pour {5} lorsque son fournisseur renvoie une promesse. Ces corps doivent avoir la forme {6}, éventuellement suivie de lignes {7} (l'export par défaut peut être omis lorsqu'il y a des exports nommés) ; une réexportation telle que {8} est rejetée. Un builder d'application qui compile séparément, comme dans l'exemple ci-dessous, n'est pas concerné."
+  },
+  "updatedAt": "2026-12-11T13:05:22.844Z"
+}
