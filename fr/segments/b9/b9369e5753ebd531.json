@@ -1,0 +1,15 @@
+{
+  "hash": "b9369e5753ebd531",
+  "source": "A pattern can contain only one {0} or {1}, so a key such as {2} fails the build. Replace all but one of them with named parameters, for example {3}. A {4} can also only end a pattern, so a key such as {5} fails the build too. Use {6} instead.",
+  "text": "Un motif ne peut contenir qu'un seul {0} ou {1} ; une clé telle que {2} fait donc échouer le build. Remplacez tous ces éléments sauf un par des paramètres nommés, par exemple {3}. Un {4} ne peut en outre se trouver qu'à la fin d'un motif ; une clé telle que {5} fait donc aussi échouer le build. Utilisez plutôt {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "6391f48ae78fba5d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un motif ne peut contenir qu'un seul {0} ou {1} ; une clé telle que {2} fait donc échouer le build. Remplacez tous ces éléments sauf un par des paramètres nommés, par exemple {3}. Un {4} ne peut en outre se trouver qu'à la fin d'un motif ; une clé telle que {5} fait donc aussi échouer le build. Utilisez plutôt {6}."
+  },
+  "updatedAt": "2026-12-11T20:28:17.169Z"
+}

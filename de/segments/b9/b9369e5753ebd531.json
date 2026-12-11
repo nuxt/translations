@@ -1,0 +1,15 @@
+{
+  "hash": "b9369e5753ebd531",
+  "source": "A pattern can contain only one {0} or {1}, so a key such as {2} fails the build. Replace all but one of them with named parameters, for example {3}. A {4} can also only end a pattern, so a key such as {5} fails the build too. Use {6} instead.",
+  "text": "Ein Muster darf nur ein {0} oder {1} enthalten, sodass ein Schlüssel wie {2} den Build fehlschlagen lässt. Ersetze alle bis auf eines durch benannte Parameter, zum Beispiel {3}. Ein {4} darf außerdem nur am Ende eines Musters stehen, sodass ein Schlüssel wie {5} den Build ebenfalls fehlschlagen lässt. Verwende stattdessen {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "6391f48ae78fba5d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Muster darf nur ein {0} oder {1} enthalten, sodass ein Schlüssel wie {2} den Build fehlschlagen lässt. Ersetze alle bis auf eines durch benannte Parameter, zum Beispiel {3}. Ein {4} darf außerdem nur am Ende eines Musters stehen, sodass ein Schlüssel wie {5} den Build ebenfalls fehlschlagen lässt. Verwende stattdessen {6}."
+  },
+  "updatedAt": "2026-12-11T20:28:17.169Z"
+}

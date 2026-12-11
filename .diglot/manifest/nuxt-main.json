@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "1e5159b24a6a404ff563b679d41f6a1a61057c3d",
+  "sha": "a6ffe6cf738369ecd62e4cae948a3dbf696267cf",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1950,7 +1950,7 @@
       {"hash":"d30bc488479a74ff","kind":"paragraph","format":"markdown","words":32,"skeleton":"Set {0} where serving a stale entry is acceptable, or set it for every cached handler and function with {1}. With {2} on, handlers and functions written for Nitro v2 keep the Nitro v2 default.","placeholders":["code","code","link"]},
       {"hash":"2fcd676a792722d9","kind":"heading","format":"markdown","words":5,"skeleton":"Route Rules: {0} Matches Nested Paths","placeholders":["code"]},
       {"hash":"8ae0528589130666","kind":"paragraph","format":"markdown","words":34,"skeleton":"Route rule patterns now follow the {0}URLPattern{/0} syntax. A {1} matches any number of segments rather than exactly one, so a rule keyed {2} also applies to {3}. To match a single segment, use a named parameter:","placeholders":["link","code","code","code"]},
-      {"hash":"6391f48ae78fba5d","kind":"paragraph","format":"markdown","words":26,"skeleton":"A pattern can contain only one {0} or {1}, so a key such as {2} fails the build. Replace all but one of them with named parameters, for example {3}.","placeholders":["code","code","code","code"]},
+      {"hash":"b9369e5753ebd531","kind":"paragraph","format":"markdown","words":44,"skeleton":"A pattern can contain only one {0} or {1}, so a key such as {2} fails the build. Replace all but one of them with named parameters, for example {3}. A {4} can also only end a pattern, so a key such as {5} fails the build too. Use {6} instead.","placeholders":["code","code","code","code","code","code","code"]},
       {"hash":"b44e0e762fd96caf","kind":"component-slot","format":"markdown","words":11,"skeleton":"See the rou3 migration guide for the other pattern syntax changes."},
       {"hash":"ca8a97321bfa81b5","kind":"heading","format":"markdown","words":8,"skeleton":"Route Rules: Regex Constraints Can't Match Encoded Characters"},
       {"hash":"2ced989b52978789","kind":"paragraph","format":"markdown","words":68,"skeleton":"Regex constraints in route rule patterns, such as {0}, are matched against the percent-encoded path. The build fails if a constraint can match {1} or a character that is percent-encoded in a path, such as {2}, a space, {3}, {4} or a negated class like {5}, or if it uses a word boundary ({6} or {7}). List the characters a constraint allows instead, or use a parameter without a constraint (such as {8}) to match any value.","placeholders":["code","code","code","code","code","code","code","code","code"]},
