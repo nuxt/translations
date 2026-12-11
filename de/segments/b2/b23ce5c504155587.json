@@ -1,0 +1,15 @@
+{
+  "hash": "b23ce5c504155587",
+  "source": "If you want to transpile specific dependencies with your Nuxt builder, you can add them here. Each item in {0} can be a package name, a string or regular expression matching the dependency's file name, or a function.",
+  "text": "Wenn du bestimmte Abhängigkeiten mit deinem Nuxt-Builder transpilieren möchtest, kannst du sie hier hinzufügen. Jedes Element in {0} kann ein Paketname, ein String oder ein regulärer Ausdruck sein, der zum Dateinamen der Abhängigkeit passt, oder eine Funktion.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ce13037668407394",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du bestimmte Abhängigkeiten mit deinem Nuxt-Builder transpilieren möchtest, kannst du sie hier hinzufügen. Jedes Element in {0} kann ein Paketname, ein String oder ein regulärer Ausdruck sein, der zum Dateinamen der Abhängigkeit passt, oder eine Funktion."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cecff976f509a99e",
+  "source": "From Nuxt 3 onwards, the {0} layout is {1}replaced{/1} with an {2} page in the project root.",
+  "text": "Ab Nuxt 3 wird das {0}-Layout durch eine {2}-Seite im Projektstammverzeichnis {1}ersetzt{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ab Nuxt 3 wird das {0}-Layout durch eine {2}-Seite im Projektstammverzeichnis {1}ersetzt{/1}."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "3d9775bbead94f9e",
+  "source": "From Nuxt 3 onwards, Nuxt is an ESM native framework. Although {0} provides semi compatibility when loading {1} file, avoid any usage of {2} and {3} in this file.",
+  "text": "Ab Nuxt 3 ist Nuxt ein nativ auf ESM basierendes Framework. Auch wenn {0} beim Laden der {1}-Datei eine teilweise Kompatibilität bietet, solltest du {2} und {3} in dieser Datei nicht verwenden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "cc9af894733a9da5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ab Nuxt 3 ist Nuxt ein nativ auf ESM basierendes Framework. Auch wenn {0} beim Laden der {1}-Datei eine teilweise Kompatibilität bietet, solltest du {2} und {3} in dieser Datei nicht verwenden."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

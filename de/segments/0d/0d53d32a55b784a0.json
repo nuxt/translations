@@ -1,0 +1,14 @@
+{
+  "hash": "0d53d32a55b784a0",
+  "source": "Nuxt uses native ES Modules. If a third-party dependency ships ESM syntax without declaring {0} or using a {1} extension (or otherwise fails to load in Node.js's ESM context), add it to {2}. In some cases you may also need to add its sub-dependencies or {3}alias{/3} the package to its CommonJS entry.",
+  "text": "Nuxt verwendet native ES-Module. Wenn eine Drittanbieter-Abhängigkeit ESM-Syntax ausliefert, ohne {0} zu deklarieren oder eine {1}-Endung zu verwenden (oder sich anderweitig nicht im ESM-Kontext von Node.js laden lässt), füge sie zu {2} hinzu. In manchen Fällen musst du außerdem ihre Unterabhängigkeiten hinzufügen oder für das Paket einen {3}Alias{/3} auf seinen CommonJS-Einstiegspunkt festlegen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt verwendet native ES-Module. Wenn eine Drittanbieter-Abhängigkeit ESM-Syntax ausliefert, ohne {0} zu deklarieren oder eine {1}-Endung zu verwenden (oder sich anderweitig nicht im ESM-Kontext von Node.js laden lässt), füge sie zu {2} hinzu. In manchen Fällen musst du außerdem ihre Unterabhängigkeiten hinzufügen oder für das Paket einen {3}Alias{/3} auf seinen CommonJS-Einstiegspunkt festlegen."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

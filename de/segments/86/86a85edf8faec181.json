@@ -1,0 +1,15 @@
+{
+  "hash": "86a85edf8faec181",
+  "source": "Both Vue 3 and Nuxt are written in TypeScript. A fully typed codebase prevents mistakes and documents APIs usage. This doesn’t mean that you have to write your application in TypeScript to take advantage of it. With Nuxt, you can opt-in by renaming your file from {0} to {1}, or add {2} in a component.",
+  "text": "Sowohl Vue 3 als auch Nuxt sind in TypeScript geschrieben. Eine vollständig typisierte Codebasis verhindert Fehler und dokumentiert die Verwendung von APIs. Das heißt nicht, dass du deine Anwendung in TypeScript schreiben musst, um davon zu profitieren. Mit Nuxt kannst du TypeScript aktivieren, indem du deine Datei von {0} in {1} umbenennst oder {2} in einer Komponente hinzufügst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e2b5f7bfe6584f92",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sowohl Vue 3 als auch Nuxt sind in TypeScript geschrieben. Eine vollständig typisierte Codebasis verhindert Fehler und dokumentiert die Verwendung von APIs. Das heißt nicht, dass du deine Anwendung in TypeScript schreiben musst, um davon zu profitieren. Mit Nuxt kannst du TypeScript aktivieren, indem du deine Datei von {0} in {1} umbenennst oder {2} in einer Komponente hinzufügst."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

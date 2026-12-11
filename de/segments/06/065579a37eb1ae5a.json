@@ -1,0 +1,14 @@
+{
+  "hash": "065579a37eb1ae5a",
+  "source": "Nuxt and its ecosystem use native ES Modules. Set {0} in {1}, use {2}/{3} syntax, and avoid CommonJS-specific globals such as {4} and {5}.",
+  "text": "Nuxt und sein Ökosystem verwenden native ES-Module. Setze {0} in {1}, nutze die Syntax {2}/{3} und vermeide CommonJS-spezifische globale Variablen wie {4} und {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt und sein Ökosystem verwenden native ES-Module. Setze {0} in {1}, nutze die Syntax {2}/{3} und vermeide CommonJS-spezifische globale Variablen wie {4} und {5}."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

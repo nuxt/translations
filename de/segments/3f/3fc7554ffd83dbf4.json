@@ -1,0 +1,14 @@
+{
+  "hash": "3fc7554ffd83dbf4",
+  "source": "If you have explicit imports in server code, update utilities covered by {0} to import from {1}, and anything Nitro-specific to import from {2}:",
+  "text": "Wenn du in Servercode explizite Imports verwendest, aktualisiere die von {0} abgedeckten Utilities so, dass sie aus {1} importiert werden, und alles Nitro-spezifische so, dass es aus {2} importiert wird:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du in Servercode explizite Imports verwendest, aktualisiere die von {0} abgedeckten Utilities so, dass sie aus {1} importiert werden, und alles Nitro-spezifische so, dass es aus {2} importiert wird:"
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "74bb558bbcd119c5",
+  "source": "Used with the {0} keyword in the {1} definition, here is the above component rewritten with Composition API and Nuxt’s auto-imported Reactivity APIs:",
+  "text": "En utilisant le mot-clé {0} dans la définition de {1}, voici le composant ci-dessus réécrit avec la Composition API et les API de réactivité importées automatiquement de Nuxt :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "640eeaecb8d8d656",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "En utilisant le mot-clé {0} dans la définition de {1}, voici le composant ci-dessus réécrit avec la Composition API et les API de réactivité importées automatiquement de Nuxt :"
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

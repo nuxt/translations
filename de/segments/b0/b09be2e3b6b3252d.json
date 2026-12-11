@@ -1,0 +1,15 @@
+{
+  "hash": "b09be2e3b6b3252d",
+  "source": "Nuxt Kit utilities can be used across Nuxt versions. To make sure your module is compatible with the versions you target, you can use the {0}, {1} and {2} functions. They will check if the current Nuxt version meets the constraints you provide. You can also use {3} and {4} for more granular checks.",
+  "text": "Die Hilfsfunktionen von Nuxt Kit lassen sich versionsübergreifend in Nuxt verwenden. Damit dein Modul mit den Versionen kompatibel ist, auf die du abzielst, kannst du die Funktionen {0}, {1} und {2} nutzen. Sie prüfen, ob die aktuelle Nuxt-Version die von dir angegebenen Einschränkungen erfüllt. Für detailliertere Prüfungen kannst du außerdem {3} und {4} verwenden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f1698c2dc8a31192",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Hilfsfunktionen von Nuxt Kit lassen sich versionsübergreifend in Nuxt verwenden. Damit dein Modul mit den Versionen kompatibel ist, auf die du abzielst, kannst du die Funktionen {0}, {1} und {2} nutzen. Sie prüfen, ob die aktuelle Nuxt-Version die von dir angegebenen Einschränkungen erfüllt. Für detailliertere Prüfungen kannst du außerdem {3} und {4} verwenden."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

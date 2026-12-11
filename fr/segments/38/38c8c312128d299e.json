@@ -1,0 +1,15 @@
+{
+  "hash": "38c8c312128d299e",
+  "source": "{0} (for Nitro-specific server utilities)",
+  "text": "{0} (pour les utilitaires serveur spécifiques à Nitro)",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c0d170ce8375665e",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (pour les utilitaires serveur spécifiques à Nitro)"
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

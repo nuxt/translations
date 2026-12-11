@@ -1,0 +1,14 @@
+{
+  "hash": "1b3c2c57766efa2f",
+  "source": "Nuxt relies on native ES Modules. Author and publish modules as ESM ({0} in {1} or {2} files), prefer named exports, and use {3}, {4} and {5} instead of CommonJS globals such as {6} and {7}.",
+  "text": "Nuxt setzt auf native ES-Module. Schreibe und veröffentliche Module als ESM ({0} in {1}- oder {2}-Dateien), bevorzuge benannte Exporte und verwende {3}, {4} und {5} anstelle von CommonJS-Globals wie {6} und {7}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt setzt auf native ES-Module. Schreibe und veröffentliche Module als ESM ({0} in {1}- oder {2}-Dateien), bevorzuge benannte Exporte und verwende {3}, {4} und {5} anstelle von CommonJS-Globals wie {6} und {7}."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

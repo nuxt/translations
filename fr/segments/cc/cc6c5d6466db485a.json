@@ -1,0 +1,14 @@
+{
+  "hash": "cc6c5d6466db485a",
+  "source": "From Nuxt 3 onwards, Nuxt natively supports TypeScript and native ES Modules. Replace {0} / {1} with {2} / {3} and set {4} in {5} (or use {6} files).",
+  "text": "À partir de Nuxt 3, Nuxt prend en charge nativement TypeScript et les modules ES natifs. Remplacez {0} / {1} par {2} / {3} et définissez {4} dans {5} (ou utilisez des fichiers {6}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "À partir de Nuxt 3, Nuxt prend en charge nativement TypeScript et les modules ES natifs. Remplacez {0} / {1} par {2} / {3} et définissez {4} dans {5} (ou utilisez des fichiers {6})."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

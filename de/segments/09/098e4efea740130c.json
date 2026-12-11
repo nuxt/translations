@@ -1,0 +1,14 @@
+{
+  "hash": "098e4efea740130c",
+  "source": "Nuxt Kit is an ESM-only package. Use static {0} in ESM files, or dynamic {1} when loading it from a CommonJS context:",
+  "text": "Nuxt Kit ist ein reines ESM-Paket. Verwende in ESM-Dateien statisches {0} oder dynamisches {1}, wenn du es aus einem CommonJS-Kontext lädst:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt Kit ist ein reines ESM-Paket. Verwende in ESM-Dateien statisches {0} oder dynamisches {1}, wenn du es aus einem CommonJS-Kontext lädst:"
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

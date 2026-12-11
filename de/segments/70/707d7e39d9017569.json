@@ -1,0 +1,15 @@
+{
+  "hash": "707d7e39d9017569",
+  "source": "Nuxt's server is {0}Nitro{/0}. Originally created for Nuxt, it is now an independent project open for other frameworks and can even be used on its own.",
+  "text": "Der Server von Nuxt ist {0}Nitro{/0}. Ursprünglich für Nuxt entwickelt, ist er inzwischen ein eigenständiges Projekt, offen für andere Frameworks – und kann sogar eigenständig verwendet werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a339aeff2c712586",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Server von Nuxt ist {0}Nitro{/0}. Ursprünglich für Nuxt entwickelt, ist er inzwischen ein eigenständiges Projekt, offen für andere Frameworks – und kann sogar eigenständig verwendet werden."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

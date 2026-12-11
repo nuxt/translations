@@ -1,0 +1,15 @@
+{
+  "hash": "f343cf80a3f543ea",
+  "source": "That works for any h3 helper that only reads the request ({0}), such as {1}, {2}, {3} and {4}.",
+  "text": "Cela fonctionne pour tout helper h3 qui se contente de lire la requête ({0}), comme {1}, {2}, {3} et {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "3a23e65e3fb1485e",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cela fonctionne pour tout helper h3 qui se contente de lire la requête ({0}), comme {1}, {2}, {3} et {4}."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

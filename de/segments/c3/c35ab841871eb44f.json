@@ -1,0 +1,15 @@
+{
+  "hash": "c35ab841871eb44f",
+  "source": "You can use {0} and {1} from {2} to read and set cookies in server API routes.",
+  "text": "Du kannst {0} und {1} aus {2} verwenden, um Cookies in Server-API-Routen zu lesen und zu setzen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "3c04a77cd130850c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst {0} und {1} aus {2} verwenden, um Cookies in Server-API-Routen zu lesen und zu setzen."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

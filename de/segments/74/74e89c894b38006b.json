@@ -1,0 +1,15 @@
+{
+  "hash": "74e89c894b38006b",
+  "source": "{0}nuxt/{/0} - core repositories for the Nuxt framework itself. {1}**nuxt/nuxt**{/1} contains the Nuxt framework.",
+  "text": "{0}nuxt/{/0} – zentrale Repositorys für das Nuxt-Framework selbst. {1}**nuxt/nuxt**{/1} enthält das Nuxt-Framework.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e602ac63fe699351",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}nuxt/{/0} – zentrale Repositorys für das Nuxt-Framework selbst. {1}**nuxt/nuxt**{/1} enthält das Nuxt-Framework."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

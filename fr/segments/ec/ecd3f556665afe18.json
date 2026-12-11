@@ -1,0 +1,15 @@
+{
+  "hash": "ecd3f556665afe18",
+  "source": "This results in faster first rendering (component creation) and updates, and less memory usage. In Nuxt, it enables faster server-side rendering as well.",
+  "text": "Le premier rendu (création des composants) et les mises à jour sont ainsi plus rapides, et la consommation de mémoire est réduite. Dans Nuxt, le rendu côté serveur est lui aussi plus rapide.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c2076973aeb2e770",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le premier rendu (création des composants) et les mises à jour sont ainsi plus rapides, et la consommation de mémoire est réduite. Dans Nuxt, le rendu côté serveur est lui aussi plus rapide."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

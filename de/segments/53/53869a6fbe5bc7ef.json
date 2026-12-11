@@ -1,0 +1,15 @@
+{
+  "hash": "53869a6fbe5bc7ef",
+  "source": "You can also use a function to conditionally transpile. The function receives an object ({0}).",
+  "text": "Du kannst auch eine Funktion verwenden, um bedingt zu transpilieren. Die Funktion erhält ein Objekt ({0}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e59e2cee91a14eb9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst auch eine Funktion verwenden, um bedingt zu transpilieren. Die Funktion erhält ein Objekt ({0})."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}

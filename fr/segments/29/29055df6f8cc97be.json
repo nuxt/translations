@@ -1,0 +1,14 @@
+{
+  "hash": "29055df6f8cc97be",
+  "source": "We recommend reaching for the platform before reaching for a package. Web standards and Node.js built-ins such as {0}, {1}, {2}, {3} and {4} cover most of what a module needs, and every dependency added to the tree costs install time, bundle size and maintenance.",
+  "text": "Nous vous recommandons de vous tourner d'abord vers la plateforme avant de recourir à un package. Les standards du web et les API intégrées de Node.js, comme {0}, {1}, {2}, {3} et {4}, couvrent l'essentiel des besoins d'un module, et chaque dépendance ajoutée à l'arbre coûte en temps d'installation, en taille de bundle et en maintenance.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nous vous recommandons de vous tourner d'abord vers la plateforme avant de recourir à un package. Les standards du web et les API intégrées de Node.js, comme {0}, {1}, {2}, {3} et {4}, couvrent l'essentiel des besoins d'un module, et chaque dépendance ajoutée à l'arbre coûte en temps d'installation, en taille de bundle et en maintenance."
+  },
+  "updatedAt": "2026-12-11T14:03:01.012Z"
+}
