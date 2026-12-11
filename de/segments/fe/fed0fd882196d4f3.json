@@ -1,0 +1,14 @@
+{
+  "hash": "fed0fd882196d4f3",
+  "source": "To migrate, move the logic into a {0}Nuxt module{/0} in {1}. Change the Nitro config in the {2} hook, and reach the Nitro instance in the {3} hook:",
+  "text": "Verschiebe die Logik für die Migration in ein {0}Nuxt-Modul{/0} in {1}. Ändere die Nitro-Konfiguration im {2}-hook und greife im {3}-hook auf die Nitro-Instanz zu:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verschiebe die Logik für die Migration in ein {0}Nuxt-Modul{/0} in {1}. Ändere die Nitro-Konfiguration im {2}-hook und greife im {3}-hook auf die Nitro-Instanz zu:"
+  },
+  "updatedAt": "2026-12-11T21:42:12.432Z"
+}

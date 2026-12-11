@@ -1,0 +1,14 @@
+{
+  "hash": "55e5bba1433c944a",
+  "source": "Nitro loads the files in a {0} directory of the folders it scans as Nitro modules, so {1} and {2} in your project and its layers used to be installed into Nitro automatically. Nuxt now excludes this directory from the Nitro scan, so these files are skipped, and the build warns with {3} and lists them.",
+  "text": "Nitro charge comme modules Nitro les fichiers d'un répertoire {0} situé dans les dossiers qu'il analyse. Ainsi, {1} et {2} dans votre projet et dans ses layers (couches) étaient auparavant installés automatiquement dans Nitro. Nuxt exclut désormais ce répertoire de l'analyse de Nitro : ces fichiers sont donc ignorés, et le build émet un avertissement avec {3} et les liste.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro charge comme modules Nitro les fichiers d'un répertoire {0} situé dans les dossiers qu'il analyse. Ainsi, {1} et {2} dans votre projet et dans ses layers (couches) étaient auparavant installés automatiquement dans Nitro. Nuxt exclut désormais ce répertoire de l'analyse de Nitro : ces fichiers sont donc ignorés, et le build émet un avertissement avec {3} et les liste."
+  },
+  "updatedAt": "2026-12-11T21:42:12.432Z"
+}

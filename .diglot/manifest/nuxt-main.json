@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "a6ffe6cf738369ecd62e4cae948a3dbf696267cf",
+  "sha": "c613d80ab11c2b0cb42559ffc1d3ffb1cc71ffae",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1962,6 +1962,10 @@
       {"hash":"e679fee10fe46923","kind":"heading","format":"markdown","words":7,"skeleton":"Server File Names Can't Contain Unknown Suffixes"},
       {"hash":"5b952e206e0ef3d3","kind":"paragraph","format":"markdown","words":50,"skeleton":"Nitro reserves dotted suffixes in the names of files it scans in {0}, such as the {1} in {2}. A file such as {3} fails the build (and is skipped with an error in development) unless the suffix is a known file extension, such as {4} in {5}. Rename the file, or add the suffix to {6}:","placeholders":["code","code","code","code","code","code","code"]},
       {"hash":"957ced6a9d6ccc5f","kind":"paragraph","format":"markdown","words":34,"skeleton":"The build warns with {0} and lists the suffixes to add. Nitro v2 kept these suffixes as part of the name, so with {1} on, Nuxt adds them to {2} for you and lists the files with {3}.","placeholders":["code","link","code","code"]},
+      {"hash":"8c2c6007a45df1ed","kind":"heading","format":"markdown","words":4,"skeleton":"{0} Is No Longer Scanned","placeholders":["code"]},
+      {"hash":"55e5bba1433c944a","kind":"paragraph","format":"markdown","words":52,"skeleton":"Nitro loads the files in a {0} directory of the folders it scans as Nitro modules, so {1} and {2} in your project and its layers used to be installed into Nitro automatically. Nuxt now excludes this directory from the Nitro scan, so these files are skipped, and the build warns with {3} and lists them.","placeholders":["code","code","code","code"]},
+      {"hash":"fed0fd882196d4f3","kind":"paragraph","format":"markdown","words":25,"skeleton":"To migrate, move the logic into a {0}Nuxt module{/0} in {1}. Change the Nitro config in the {2} hook, and reach the Nitro instance in the {3} hook:","placeholders":["link","code","code","code"]},
+      {"hash":"1740146357d8116b","kind":"paragraph","format":"markdown","words":17,"skeleton":"To keep a file as a Nitro module, list it in {0}. Paths resolve from the project root:","placeholders":["code"]},
       {"hash":"3e0c6f33a2641840","kind":"heading","format":"markdown","words":5,"skeleton":"Route Rule Types Move to {0}","placeholders":["code"]},
       {"hash":"5f026e8d784ea4f3","kind":"paragraph","format":"markdown","words":38,"skeleton":"Nitro v3 builds route rules on h3, so custom route rules are declared there rather than on {0}. {1} and {2} are still exported as deprecated aliases, but they are now type aliases rather than interfaces, so augmenting them fails with {3}.","placeholders":["code","code","code","code"]},
       {"hash":"665a70fc66fbdcb2","kind":"paragraph","format":"markdown","words":29,"skeleton":"There are two interfaces to declare, and they are separate on purpose. {0} is what a rule looks like in {1}, and {2} is what a matched rule looks like at runtime:","placeholders":["code","code","code"]},

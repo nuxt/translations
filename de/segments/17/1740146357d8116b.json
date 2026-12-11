@@ -1,0 +1,14 @@
+{
+  "hash": "1740146357d8116b",
+  "source": "To keep a file as a Nitro module, list it in {0}. Paths resolve from the project root:",
+  "text": "Um eine Datei als Nitro-Modul beizubehalten, führe sie in {0} auf. Pfade werden ausgehend vom Projektstammverzeichnis aufgelöst:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um eine Datei als Nitro-Modul beizubehalten, führe sie in {0} auf. Pfade werden ausgehend vom Projektstammverzeichnis aufgelöst:"
+  },
+  "updatedAt": "2026-12-11T21:42:12.432Z"
+}
