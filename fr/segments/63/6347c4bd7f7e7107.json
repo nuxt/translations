@@ -1,0 +1,14 @@
+{
+  "hash": "6347c4bd7f7e7107",
+  "source": "Called when the Vite server is created. **The {0} argument is deprecated in Nuxt 5+.** Nuxt 5 creates a single Vite server, so {1} and {2} are both always {3}.",
+  "text": "Appelé lors de la création du serveur Vite. **L'argument {0} est déprécié dans Nuxt 5+.** Nuxt 5 crée un seul serveur Vite, donc {1} et {2} valent toujours {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelé lors de la création du serveur Vite. **L'argument {0} est déprécié dans Nuxt 5+.** Nuxt 5 crée un seul serveur Vite, donc {1} et {2} valent toujours {3}."
+  },
+  "updatedAt": "2026-12-12T11:42:26.870Z"
+}

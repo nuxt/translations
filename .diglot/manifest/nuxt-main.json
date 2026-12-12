@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "25a8392c5bc57978f80b4da17ed902e72b61286f",
+  "sha": "5f6b0510b271213bce49907db860a4540051d695",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -10622,7 +10622,7 @@
       {"hash":"3d5f772af6013631","kind":"table-cell","format":"markdown","words":23,"skeleton":"Allows reading the resolved Vite config. **Deprecated in Nuxt 5+.** In Nuxt 5, this operates on a shared configuration rather than separate client/server configs."},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
-      {"hash":"76a89a196773d75f","kind":"table-cell","format":"markdown","words":7,"skeleton":"Called when the Vite server is created."},
+      {"hash":"6347c4bd7f7e7107","kind":"table-cell","format":"markdown","words":24,"skeleton":"Called when the Vite server is created. **The {0} argument is deprecated in Nuxt 5+.** Nuxt 5 creates a single Vite server, so {1} and {2} are both always {3}.","placeholders":["code","code","code","code"]},
       {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
       {"hash":"0dacd8512ba5c35b","kind":"table-cell","format":"markdown","words":0,"skeleton":"\\-"},
       {"hash":"1defef87411631e0","kind":"table-cell","format":"markdown","words":6,"skeleton":"Called after Vite server is compiled."},
