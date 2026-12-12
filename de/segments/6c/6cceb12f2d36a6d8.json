@@ -1,0 +1,14 @@
+{
+  "hash": "6cceb12f2d36a6d8",
+  "source": "If you disabled {0} because something relies on a component's filename as its name, such as an {1} list for {2}, either use the new name there or give the component an explicit name, which takes precedence:",
+  "text": "Wenn du {0} deaktiviert hast, weil etwas den Dateinamen einer Komponente als ihren Namen voraussetzt, etwa eine {1}-Liste für {2}, verwende dort entweder den neuen Namen oder gib der Komponente einen expliziten Namen, der Vorrang hat:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du {0} deaktiviert hast, weil etwas den Dateinamen einer Komponente als ihren Namen voraussetzt, etwa eine {1}-Liste für {2}, verwende dort entweder den neuen Namen oder gib der Komponente einen expliziten Namen, der Vorrang hat:"
+  },
+  "updatedAt": "2026-12-12T11:48:50.439Z"
+}

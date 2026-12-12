@@ -1,0 +1,15 @@
+{
+  "hash": "3f6f5f39817a3ea3",
+  "source": "Four experimental options are removed, because the behavior they controlled is now unconditional in Nuxt 5:",
+  "text": "Vier experimentelle Optionen wurden entfernt, weil das von ihnen gesteuerte Verhalten in Nuxt 5 nun bedingungslos gilt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d3bfb616ba8d9be6",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vier experimentelle Optionen wurden entfernt, weil das von ihnen gesteuerte Verhalten in Nuxt 5 nun bedingungslos gilt:"
+  },
+  "updatedAt": "2026-12-12T11:48:50.439Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "57982c1f50b70261",
+  "source": "{0}. Auto-imported components always take their auto-import name as their component name, which is the name {1} and Vue DevTools see. For example, {2} is named {3} rather than {4}. This was already the default in Nuxt 4.",
+  "text": "{0}. Automatisch importierte Komponenten übernehmen immer ihren Namen für den automatischen Import als Komponentennamen. Diesen Namen sehen {1} und Vue DevTools. {2} heißt beispielsweise {3} statt {4}. Das war in Nuxt 4 bereits die Standardeinstellung.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}. Automatisch importierte Komponenten übernehmen immer ihren Namen für den automatischen Import als Komponentennamen. Diesen Namen sehen {1} und Vue DevTools. {2} heißt beispielsweise {3} statt {4}. Das war in Nuxt 4 bereits die Standardeinstellung."
+  },
+  "updatedAt": "2026-12-12T11:48:50.439Z"
+}
