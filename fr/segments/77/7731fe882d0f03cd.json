@@ -1,0 +1,14 @@
+{
+  "hash": "7731fe882d0f03cd",
+  "source": "Nuxt warns when a value in the {0} of a {1} does not match its schema. In development, Nuxt also checks the app config merged from your {2} files when the server starts or reloads, and warns about values of the wrong type, values outside an enum or union, and missing values that the schema requires. Refinements, such as a minimum length or a URL format, are only checked for values in {3}. The schemas are not included in your app bundle, and the app config is not validated in production. Nuxt adds the JSON Schema of each declared value to {4} of the schema passed to the {5} hook and written to {6}. For a top-level key of {7} that is declared with a schema, the schema takes precedence over any description of that key from a {8} file or the {9} hook.",
+  "text": "Nuxt affiche un avertissement lorsqu'une valeur dans {0} d'un {1} ne correspond pas à son schéma. En développement, Nuxt vérifie également l'app config fusionné à partir de vos fichiers {2} au démarrage ou au rechargement du serveur, et signale les valeurs du mauvais type, les valeurs en dehors d'un enum ou d'une union, ainsi que les valeurs manquantes requises par le schéma. Les raffinements, tels qu'une longueur minimale ou un format d'URL, ne sont vérifiés que pour les valeurs dans {3}. Les schémas ne sont pas inclus dans votre bundle d'application, et l'app config n'est pas validé en production. Nuxt ajoute le JSON Schema de chaque valeur déclarée à {4} du schéma transmis au hook {5} et écrit dans {6}. Pour une clé de premier niveau de {7} déclarée avec un schéma, le schéma prévaut sur toute description de cette clé provenant d'un fichier {8} ou du hook {9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt affiche un avertissement lorsqu'une valeur dans {0} d'un {1} ne correspond pas à son schéma. En développement, Nuxt vérifie également l'app config fusionné à partir de vos fichiers {2} au démarrage ou au rechargement du serveur, et signale les valeurs du mauvais type, les valeurs en dehors d'un enum ou d'une union, ainsi que les valeurs manquantes requises par le schéma. Les raffinements, tels qu'une longueur minimale ou un format d'URL, ne sont vérifiés que pour les valeurs dans {3}. Les schémas ne sont pas inclus dans votre bundle d'application, et l'app config n'est pas validé en production. Nuxt ajoute le JSON Schema de chaque valeur déclarée à {4} du schéma transmis au hook {5} et écrit dans {6}. Pour une clé de premier niveau de {7} déclarée avec un schéma, le schéma prévaut sur toute description de cette clé provenant d'un fichier {8} ou du hook {9}."
+  },
+  "updatedAt": "2026-12-12T01:44:03.546Z"
+}

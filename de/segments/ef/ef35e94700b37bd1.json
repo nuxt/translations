@@ -1,0 +1,14 @@
+{
+  "hash": "ef35e94700b37bd1",
+  "source": "Allows extending resolved schema. It includes the JSON Schema of the app config values {0}declared with a schema{/0} in {1}.",
+  "text": "Ermöglicht das Erweitern des aufgelösten Schemas. Es enthält das JSON Schema der Werte der App-Konfiguration, die {0}mit einem Schema deklariert{/0} wurden, in {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ermöglicht das Erweitern des aufgelösten Schemas. Es enthält das JSON Schema der Werte der App-Konfiguration, die {0}mit einem Schema deklariert{/0} wurden, in {1}."
+  },
+  "updatedAt": "2026-12-12T01:44:03.546Z"
+}

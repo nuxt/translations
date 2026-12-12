@@ -1,0 +1,14 @@
+{
+  "hash": "ef35e94700b37bd1",
+  "source": "Allows extending resolved schema. It includes the JSON Schema of the app config values {0}declared with a schema{/0} in {1}.",
+  "text": "Permet d'étendre le schéma résolu. Il inclut le JSON Schema des valeurs d'app config {0}déclarées avec un schéma{/0} dans {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Permet d'étendre le schéma résolu. Il inclut le JSON Schema des valeurs d'app config {0}déclarées avec un schéma{/0} dans {1}."
+  },
+  "updatedAt": "2026-12-12T01:44:03.546Z"
+}

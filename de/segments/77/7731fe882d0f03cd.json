@@ -1,0 +1,14 @@
+{
+  "hash": "7731fe882d0f03cd",
+  "source": "Nuxt warns when a value in the {0} of a {1} does not match its schema. In development, Nuxt also checks the app config merged from your {2} files when the server starts or reloads, and warns about values of the wrong type, values outside an enum or union, and missing values that the schema requires. Refinements, such as a minimum length or a URL format, are only checked for values in {3}. The schemas are not included in your app bundle, and the app config is not validated in production. Nuxt adds the JSON Schema of each declared value to {4} of the schema passed to the {5} hook and written to {6}. For a top-level key of {7} that is declared with a schema, the schema takes precedence over any description of that key from a {8} file or the {9} hook.",
+  "text": "Nuxt warnt, wenn ein Wert in {0} einer {1} nicht zu seinem Schema passt. In der Entwicklung prüft Nuxt außerdem die App-Konfiguration, die aus deinen {2}-Dateien zusammengeführt wurde, beim Start oder Neuladen des Servers und warnt bei Werten mit falschem Typ, bei Werten außerhalb eines Enums oder einer Union sowie bei fehlenden Werten, die das Schema verlangt. Verfeinerungen, etwa eine Mindestlänge oder ein URL-Format, werden nur für Werte in {3} geprüft. Die Schemas sind nicht Teil deines App-Bundles, und die App-Konfiguration wird in der Produktion nicht validiert. Nuxt fügt das JSON Schema jedes deklarierten Werts zu {4} des Schemas hinzu, das an den {5}-Hook übergeben und in {6} geschrieben wird. Für einen Schlüssel auf oberster Ebene von {7}, der mit einem Schema deklariert ist, hat das Schema Vorrang vor jeder Beschreibung dieses Schlüssels aus einer {8}-Datei oder dem {9}-Hook.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt warnt, wenn ein Wert in {0} einer {1} nicht zu seinem Schema passt. In der Entwicklung prüft Nuxt außerdem die App-Konfiguration, die aus deinen {2}-Dateien zusammengeführt wurde, beim Start oder Neuladen des Servers und warnt bei Werten mit falschem Typ, bei Werten außerhalb eines Enums oder einer Union sowie bei fehlenden Werten, die das Schema verlangt. Verfeinerungen, etwa eine Mindestlänge oder ein URL-Format, werden nur für Werte in {3} geprüft. Die Schemas sind nicht Teil deines App-Bundles, und die App-Konfiguration wird in der Produktion nicht validiert. Nuxt fügt das JSON Schema jedes deklarierten Werts zu {4} des Schemas hinzu, das an den {5}-Hook übergeben und in {6} geschrieben wird. Für einen Schlüssel auf oberster Ebene von {7}, der mit einem Schema deklariert ist, hat das Schema Vorrang vor jeder Beschreibung dieses Schlüssels aus einer {8}-Datei oder dem {9}-Hook."
+  },
+  "updatedAt": "2026-12-12T01:44:03.546Z"
+}
