@@ -1,0 +1,14 @@
+{
+  "hash": "8576d81bc68ff2a4",
+  "source": "a {0} that shares a segment with other characters, such as {1}. Use {2} for one segment, or {3} for any number.",
+  "text": "un {0} qui partage un segment avec d'autres caractères, comme {1}. Utilisez {2} pour un segment, ou {3} pour un nombre quelconque de segments.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "un {0} qui partage un segment avec d'autres caractères, comme {1}. Utilisez {2} pour un segment, ou {3} pour un nombre quelconque de segments."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

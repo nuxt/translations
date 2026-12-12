@@ -1,0 +1,14 @@
+{
+  "hash": "93e78b4ec2a2c079",
+  "source": "From Nuxt 4.8, with either Nitro major, the build fails for a {0}route rule{/0} pattern that has:",
+  "text": "À partir de Nuxt 4.8, avec l'une ou l'autre version majeure de Nitro, le build échoue pour un motif de {0}règle de route{/0} qui contient :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "À partir de Nuxt 4.8, avec l'une ou l'autre version majeure de Nitro, le build échoue pour un motif de {0}règle de route{/0} qui contient :"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

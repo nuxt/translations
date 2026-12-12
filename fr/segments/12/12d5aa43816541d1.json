@@ -1,0 +1,15 @@
+{
+  "hash": "12d5aa43816541d1",
+  "source": "The build reports {0} for each rule key that uses one of the first two patterns. The warning names the key, which may come from a module rather than from your {1}.",
+  "text": "Le build signale {0} pour chaque clé de règle qui utilise l'un des deux premiers motifs. L'avertissement indique la clé, qui peut provenir d'un module plutôt que de votre {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "85aa57e5666a84de",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le build signale {0} pour chaque clé de règle qui utilise l'un des deux premiers motifs. L'avertissement indique la clé, qui peut provenir d'un module plutôt que de votre {1}."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

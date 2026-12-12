@@ -1,0 +1,14 @@
+{
+  "hash": "d4e3ad33b453c490",
+  "source": "A trailing optional parameter, such as {0}, is still supported. To match {1}, {2}, {3} or {4} literally, escape it with {5}, such as {6}, rather than percent-encoding it. Characters outside ASCII, a space and {7} itself can stay percent-encoded.",
+  "text": "Ein abschließender optionaler Parameter, etwa {0}, wird weiterhin unterstützt. Um {1}, {2}, {3} oder {4} wörtlich zu verwenden, maskiere das Zeichen mit {5}, etwa {6}, anstatt es prozentzukodieren. Zeichen außerhalb von ASCII, ein Leerzeichen und {7} selbst dürfen prozentkodiert bleiben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein abschließender optionaler Parameter, etwa {0}, wird weiterhin unterstützt. Um {1}, {2}, {3} oder {4} wörtlich zu verwenden, maskiere das Zeichen mit {5}, etwa {6}, anstatt es prozentzukodieren. Zeichen außerhalb von ASCII, ein Leerzeichen und {7} selbst dürfen prozentkodiert bleiben."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

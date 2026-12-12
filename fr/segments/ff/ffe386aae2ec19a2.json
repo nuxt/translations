@@ -1,0 +1,14 @@
+{
+  "hash": "ffe386aae2ec19a2",
+  "source": "a regex constraint with a capturing group, an anchor, or a look-around.",
+  "text": "une contrainte regex avec un groupe capturant, une ancre ou un look-around.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "une contrainte regex avec un groupe capturant, une ancre ou un look-around."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

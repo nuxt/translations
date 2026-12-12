@@ -1,0 +1,14 @@
+{
+  "hash": "c192b5a5e54617eb",
+  "source": "a parameter with the constraint {0}, such as {1}. Write {2} instead, which matches the same paths, including {3}.",
+  "text": "un paramètre avec la contrainte {0}, comme {1}. Écrivez plutôt {2}, qui correspond aux mêmes chemins, y compris {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "un paramètre avec la contrainte {0}, comme {1}. Écrivez plutôt {2}, qui correspond aux mêmes chemins, y compris {3}."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

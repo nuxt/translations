@@ -1,0 +1,14 @@
+{
+  "hash": "ec6d7c65e35cd74c",
+  "source": "more than one {0}, {1}, {2}, or {3}, such as {4}. Replace all but one of them with named parameters, for example {5}.",
+  "text": "mehr als ein {0}, {1}, {2} oder {3}, etwa {4}. Ersetze alle bis auf eines davon durch benannte Parameter, zum Beispiel {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "mehr als ein {0}, {1}, {2} oder {3}, etwa {4}. Ersetze alle bis auf eines davon durch benannte Parameter, zum Beispiel {5}."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

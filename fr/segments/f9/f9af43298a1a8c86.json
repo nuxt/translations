@@ -1,0 +1,14 @@
+{
+  "hash": "f9af43298a1a8c86",
+  "source": "This includes rules that layers and modules add and rules set in a {0} hook. The error names the key. Write a rule for each path shape instead:",
+  "text": "Cela inclut les règles ajoutées par les layers (couches) et les modules, ainsi que celles définies dans un hook {0}. L'erreur indique la clé. Écrivez plutôt une règle pour chaque forme de chemin :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cela inclut les règles ajoutées par les layers (couches) et les modules, ainsi que celles définies dans un hook {0}. L'erreur indique la clé. Écrivez plutôt une règle pour chaque forme de chemin :"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

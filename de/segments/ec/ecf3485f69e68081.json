@@ -1,0 +1,14 @@
+{
+  "hash": "ecf3485f69e68081",
+  "source": "a group, such as {0} or {1}, or a regex constraint without a parameter name, such as {2}",
+  "text": "eine Gruppe, etwa {0} oder {1}, oder eine Regex-Einschränkung ohne Parameternamen, etwa {2}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "eine Gruppe, etwa {0} oder {1}, oder eine Regex-Einschränkung ohne Parameternamen, etwa {2}"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

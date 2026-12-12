@@ -1,0 +1,14 @@
+{
+  "hash": "14661c807f297bc8",
+  "source": "a {0} before the end of the pattern, such as {1}. Use {2} instead.",
+  "text": "un {0} avant la fin du motif, comme {1}. Utilisez plutôt {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "un {0} avant la fin du motif, comme {1}. Utilisez plutôt {2}."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

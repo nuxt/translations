@@ -1,0 +1,14 @@
+{
+  "hash": "f9af43298a1a8c86",
+  "source": "This includes rules that layers and modules add and rules set in a {0} hook. The error names the key. Write a rule for each path shape instead:",
+  "text": "Das betrifft auch Regeln, die Layer und Module hinzufügen, sowie Regeln, die in einem {0}-hook gesetzt werden. Der Fehler nennt den Schlüssel. Schreibe stattdessen für jede Pfadform eine eigene Regel:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das betrifft auch Regeln, die Layer und Module hinzufügen, sowie Regeln, die in einem {0}-hook gesetzt werden. Der Fehler nennt den Schlüssel. Schreibe stattdessen für jede Pfadform eine eigene Regel:"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8a601cf425c22c4c",
+  "source": "a percent-encoded reserved or pattern character, such as {0} or {1}",
+  "text": "ein prozentkodiertes reserviertes Zeichen oder Musterzeichen, etwa {0} oder {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "ein prozentkodiertes reserviertes Zeichen oder Musterzeichen, etwa {0} oder {1}"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

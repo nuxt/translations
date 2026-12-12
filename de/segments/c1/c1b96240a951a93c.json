@@ -1,0 +1,14 @@
+{
+  "hash": "c1b96240a951a93c",
+  "source": "With Nitro v3, these patterns fail the build, in addition to the ones listed in {0}Route Rule Patterns That Fail the Build{/0}:",
+  "text": "Mit Nitro v3 schlagen zusätzlich zu den unter {0}Routenregel-Muster, die den Build fehlschlagen lassen{/0} aufgeführten Mustern auch die folgenden Muster beim Build fehl:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit Nitro v3 schlagen zusätzlich zu den unter {0}Routenregel-Muster, die den Build fehlschlagen lassen{/0} aufgeführten Mustern auch die folgenden Muster beim Build fehl:"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

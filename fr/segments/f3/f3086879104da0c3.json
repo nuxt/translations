@@ -1,0 +1,15 @@
+{
+  "hash": "f3086879104da0c3",
+  "source": "**A single {0}** matches any number of segments rather than exactly one, so {1} also applies to {2}. To match a single segment, use a named parameter: {3} matches {4}, and {5} also matches {6}.",
+  "text": "**Un seul {0}** correspond à un nombre quelconque de segments plutôt qu'à un seul, donc {1} s'applique aussi à {2}. Pour correspondre à un seul segment, utilisez un paramètre nommé : {3} correspond à {4}, et {5} correspond aussi à {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9e608bf52ce5527d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Un seul {0}** correspond à un nombre quelconque de segments plutôt qu'à un seul, donc {1} s'applique aussi à {2}. Pour correspondre à un seul segment, utilisez un paramètre nommé : {3} correspond à {4}, et {5} correspond aussi à {6}."
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1ee458efd4b14b8f",
+  "source": "a catch-all before the last segment, such as {0} or {1}",
+  "text": "einen Catch-all vor dem letzten Segment, etwa {0} oder {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "einen Catch-all vor dem letzten Segment, etwa {0} oder {1}"
+  },
+  "updatedAt": "2026-12-12T22:38:52.460Z"
+}
