@@ -3,12 +3,16 @@
   "source": "Responsive Images",
   "text": "Responsive Bilder",
   "origin": "mt",
-  "review": "none",
+  "review": "verified",
   "derived": "fresh",
   "mt": {
     "model": "anthropic/claude-sonnet-5.5",
     "promptVersion": "1",
     "candidate": "Responsive Bilder"
   },
-  "updatedAt": "2026-11-11T00:32:04.040Z"
+  "verifiedBy": {
+    "by": "OrbisK",
+    "at": "2026-12-13T14:53:21.339Z"
+  },
+  "updatedAt": "2026-12-13T14:53:21.339Z"
 }
