@@ -1,0 +1,14 @@
+{
+  "hash": "9a59eb343400b541",
+  "source": "{0} Is No Longer Exported From {1}",
+  "text": "{0} n'est plus exporté depuis {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} n'est plus exporté depuis {1}"
+  },
+  "updatedAt": "2026-12-13T21:48:42.264Z"
+}

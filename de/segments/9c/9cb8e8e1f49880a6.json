@@ -1,0 +1,14 @@
+{
+  "hash": "9cb8e8e1f49880a6",
+  "source": "**{0} re-export removed**: {1} is {2}no longer exported from {3}{/2}. Import it from {4}, or keep using the auto-import",
+  "text": "**Re-Export von {0} entfernt**: {1} wird {2}nicht mehr aus {3} exportiert{/2}. Importiere es aus {4} oder nutze weiterhin den automatischen Import",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Re-Export von {0} entfernt**: {1} wird {2}nicht mehr aus {3} exportiert{/2}. Importiere es aus {4} oder nutze weiterhin den automatischen Import"
+  },
+  "updatedAt": "2026-12-13T21:48:42.264Z"
+}

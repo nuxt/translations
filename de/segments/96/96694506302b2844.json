@@ -1,0 +1,14 @@
+{
+  "hash": "96694506302b2844",
+  "source": "Nuxt re-exported Vue's {0} from {1} (and {2}). That re-export was deprecated in Nuxt 4 and is removed. The auto-imported {3} already comes from {4}, so code that relies on the auto-import is unaffected.",
+  "text": "Nuxt hat {0} von Vue aus {1} (und {2}) erneut exportiert. Dieser Re-Export wurde in Nuxt 4 nicht mehr empfohlen und ist nun entfernt. Das automatisch importierte {3} stammt bereits aus {4}, sodass Code, der sich auf den automatischen Import verlässt, nicht betroffen ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt hat {0} von Vue aus {1} (und {2}) erneut exportiert. Dieser Re-Export wurde in Nuxt 4 nicht mehr empfohlen und ist nun entfernt. Das automatisch importierte {3} stammt bereits aus {4}, sodass Code, der sich auf den automatischen Import verlässt, nicht betroffen ist."
+  },
+  "updatedAt": "2026-12-13T21:48:42.264Z"
+}
