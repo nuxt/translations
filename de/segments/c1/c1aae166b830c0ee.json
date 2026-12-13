@@ -3,12 +3,16 @@
   "source": "**Faster page loads:** Load images only when they enter the viewport with native lazy loading, and show placeholders while they load.",
   "text": "**Schnellere Ladezeiten:** Lade Bilder mit nativem verzögertem Laden erst, wenn sie in den Viewport gelangen, und zeige Platzhalter an, während sie laden.",
   "origin": "mt",
-  "review": "none",
+  "review": "verified",
   "derived": "fresh",
   "mt": {
     "model": "anthropic/claude-sonnet-5.5",
     "promptVersion": "1",
     "candidate": "**Schnellere Ladezeiten:** Lade Bilder mit nativem verzögertem Laden erst, wenn sie in den Viewport gelangen, und zeige Platzhalter an, während sie laden."
   },
-  "updatedAt": "2026-11-11T00:32:04.040Z"
+  "verifiedBy": {
+    "by": "OrbisK",
+    "at": "2026-12-13T12:59:47.643Z"
+  },
+  "updatedAt": "2026-12-13T12:59:47.643Z"
 }
