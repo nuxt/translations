@@ -1,14 +1,15 @@
 {
   "hash": "0674183d4790d90d",
   "source": "Nuxt has a core module ({0}) to resize, transform and serve optimized images in your application:",
-  "text": "Nuxt hat ein zentrales Modul ({0}), mit dem du optimierte Bilder in deiner Anwendung skalieren, transformieren und ausliefern kannst:",
-  "origin": "mt",
-  "review": "none",
+  "text": "Nuxt hat ein Kern-Modul ({0}), mit dem du optimierte Bilder in deiner Anwendung skalieren, transformieren und ausliefern kannst:",
+  "origin": "human",
+  "review": "edited",
   "derived": "fresh",
   "mt": {
     "model": "anthropic/claude-sonnet-5.5",
     "promptVersion": "1",
     "candidate": "Nuxt hat ein zentrales Modul ({0}), mit dem du optimierte Bilder in deiner Anwendung skalieren, transformieren und ausliefern kannst:"
   },
-  "updatedAt": "2026-11-11T00:32:04.040Z"
+  "by": "OrbisK",
+  "updatedAt": "2026-12-13T12:57:35.305Z"
 }
