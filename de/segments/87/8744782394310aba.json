@@ -3,12 +3,16 @@
   "source": "Scoped Styles",
   "text": "Bereichsbezogene Styles",
   "origin": "mt",
-  "review": "none",
+  "review": "verified",
   "derived": "fresh",
   "mt": {
     "model": "anthropic/claude-sonnet-5.5",
     "promptVersion": "1",
     "candidate": "Bereichsbezogene Styles"
   },
-  "updatedAt": "2026-11-09T17:24:55.822Z"
+  "verifiedBy": {
+    "by": "OrbisK",
+    "at": "2026-12-13T12:55:45.265Z"
+  },
+  "updatedAt": "2026-12-13T12:55:45.265Z"
 }
