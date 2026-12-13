@@ -3,7 +3,7 @@
   "source": "Open online",
   "text": "Online öffnen",
   "origin": "mt",
-  "review": "none",
+  "review": "verified",
   "derived": "update",
   "prev": "655fad1abff230a6",
   "mt": {
@@ -11,5 +11,9 @@
     "promptVersion": "1",
     "candidate": "Online öffnen"
   },
-  "updatedAt": "2026-12-07T11:33:10.359Z"
+  "verifiedBy": {
+    "by": "OrbisK",
+    "at": "2026-12-13T12:54:38.559Z"
+  },
+  "updatedAt": "2026-12-13T12:54:38.559Z"
 }
