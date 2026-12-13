@@ -1,0 +1,15 @@
+{
+  "hash": "c45cd7abc8211d45",
+  "source": "A pattern can contain only one {0} or {1}, so a key such as {2} fails the build. Replace all but one of them with named parameters, for example {3}. A {4} can also only end a pattern, so a key such as {5} fails the build too. Use {6} instead. A {7} must also be a segment of its own, so a key such as {8} fails the build. Use {9} for one segment, or {10} for any number.",
+  "text": "Ein Muster darf nur ein {0} oder {1} enthalten, sodass ein Schlüssel wie {2} den Build fehlschlagen lässt. Ersetze alle bis auf eines durch benannte Parameter, zum Beispiel {3}. Ein {4} darf außerdem nur am Ende eines Musters stehen, sodass ein Schlüssel wie {5} den Build ebenfalls fehlschlagen lässt. Verwende stattdessen {6}. Ein {7} muss außerdem ein eigenes Segment bilden, sodass ein Schlüssel wie {8} den Build fehlschlagen lässt. Verwende {9} für ein Segment oder {10} für beliebig viele.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b9369e5753ebd531",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Muster darf nur ein {0} oder {1} enthalten, sodass ein Schlüssel wie {2} den Build fehlschlagen lässt. Ersetze alle bis auf eines durch benannte Parameter, zum Beispiel {3}. Ein {4} darf außerdem nur am Ende eines Musters stehen, sodass ein Schlüssel wie {5} den Build ebenfalls fehlschlagen lässt. Verwende stattdessen {6}. Ein {7} muss außerdem ein eigenes Segment bilden, sodass ein Schlüssel wie {8} den Build fehlschlagen lässt. Verwende {9} für ein Segment oder {10} für beliebig viele."
+  },
+  "updatedAt": "2026-12-13T04:34:03.687Z"
+}

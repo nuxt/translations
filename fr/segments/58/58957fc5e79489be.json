@@ -1,0 +1,14 @@
+{
+  "hash": "58957fc5e79489be",
+  "source": "With Nitro v3, a parameter with the constraint {0}, such as {1}, also fails the build. Write {2} instead, which matches the same paths, including {3}.",
+  "text": "Avec Nitro v3, un paramètre avec la contrainte {0}, tel que {1}, fait également échouer le build. Écrivez plutôt {2}, qui correspond aux mêmes chemins, y compris {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v3, un paramètre avec la contrainte {0}, tel que {1}, fait également échouer le build. Écrivez plutôt {2}, qui correspond aux mêmes chemins, y compris {3}."
+  },
+  "updatedAt": "2026-12-13T04:34:03.687Z"
+}

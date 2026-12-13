@@ -1,0 +1,14 @@
+{
+  "hash": "f32a63bdc0bca7d6",
+  "source": "With either Nitro major, the build fails for a route rule pattern that has:",
+  "text": "Mit beiden Nitro-Major-Versionen schlägt der Build fehl, wenn ein Route-Rule-Muster Folgendes enthält:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit beiden Nitro-Major-Versionen schlägt der Build fehl, wenn ein Route-Rule-Muster Folgendes enthält:"
+  },
+  "updatedAt": "2026-12-13T04:34:03.687Z"
+}
