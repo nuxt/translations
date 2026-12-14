@@ -1,0 +1,15 @@
+{
+  "hash": "2ed7a181950a2398",
+  "source": "The {0} nightly release channel is tracking the Nuxt v5 branch, meaning that it is particularly likely to have breaking changes right now — be careful! You can opt in to the 4.x branch nightly releases with {1}.",
+  "text": "Le canal de versions nightly {0} suit la branche Nuxt v5, ce qui signifie qu'il est particulièrement susceptible de contenir des changements majeurs en ce moment — soyez prudent ! Vous pouvez opter pour les versions nightly de la branche 4.x avec {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "10d0dfe530087d6e",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le canal de versions nightly {0} suit la branche Nuxt v5, ce qui signifie qu'il est particulièrement susceptible de contenir des changements majeurs en ce moment — soyez prudent ! Vous pouvez opter pour les versions nightly de la branche 4.x avec {1}."
+  },
+  "updatedAt": "2026-12-14T22:07:41.922Z"
+}

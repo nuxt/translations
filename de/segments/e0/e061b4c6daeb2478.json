@@ -1,0 +1,14 @@
+{
+  "hash": "e061b4c6daeb2478",
+  "source": "Once the pages module has run, {0} still returns whether pages are enabled. This is deprecated and will be removed in a future major version, so use the same check instead.",
+  "text": "Sobald das Seitenmodul ausgeführt wurde, gibt {0} weiterhin zurück, ob Seiten aktiviert sind. Das wird nicht mehr empfohlen und in einer zukünftigen Major-Version entfernt. Verwende stattdessen dieselbe Prüfung.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sobald das Seitenmodul ausgeführt wurde, gibt {0} weiterhin zurück, ob Seiten aktiviert sind. Das wird nicht mehr empfohlen und in einer zukünftigen Major-Version entfernt. Verwende stattdessen dieselbe Prüfung."
+  },
+  "updatedAt": "2026-12-14T22:07:41.922Z"
+}

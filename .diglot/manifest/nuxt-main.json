@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "7d5d3d3dcf4547deee45d8cb14d13ce611fcb622",
+  "sha": "54ad17b6d412df8aaf198b0481be71977d0de0d8",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -2345,6 +2345,7 @@
       {"hash":"d33abb12d1bd61f6","kind":"paragraph","format":"markdown","words":27,"skeleton":"The defaults used to be split between config loading and each module's own {0}, so a module reading {1} or {2} saw a different value from the one Nuxt used.","placeholders":["code","code","code"]},
       {"hash":"08d1284a2cd89690","kind":"heading","format":"markdown","words":2,"skeleton":"Migration Steps"},
       {"hash":"9c8e57eb6eadeb22","kind":"paragraph","format":"markdown","words":15,"skeleton":"If your module checks {0} against a boolean, read {1} instead. This works in Nuxt 4 and Nuxt 5:","placeholders":["code","code"]},
+      {"hash":"e061b4c6daeb2478","kind":"paragraph","format":"markdown","words":30,"skeleton":"Once the pages module has run, {0} still returns whether pages are enabled. This is deprecated and will be removed in a future major version, so use the same check instead.","placeholders":["code"]},
       {"hash":"74844201b630b67e","kind":"paragraph","format":"markdown","words":12,"skeleton":"Assigning a boolean to {0} still works, but no longer type-checks. Set {1} instead:","placeholders":["code","code"]},
       {"hash":"7c9373b30debd3ac","kind":"paragraph","format":"markdown","words":35,"skeleton":"If you read {0}, it is an array. When the config doesn't set it, it is {1} until the pages module has run and set the default, so a module that reads it earlier needs to handle {2}.","placeholders":["code","code","code"]},
       {"hash":"b17074888bf00d90","kind":"heading","format":"markdown","words":3,"skeleton":"Normalized {0}, {1} and {2} Options","placeholders":["code","code","code"]},
@@ -6017,7 +6018,7 @@
       {"hash":"a7d9074ec87a6915","kind":"paragraph","format":"markdown","words":13,"skeleton":"You can use these 'nightly' releases to beta test new features and changes."},
       {"hash":"aa5cf3677a8e50a1","kind":"paragraph","format":"markdown","words":62,"skeleton":"The build and publishing method and quality of these 'nightly' releases are the same as stable ones. The only difference is that you should often check the GitHub repository for updates. There is a slight chance of regressions not being caught during the review process and by the automated tests. Therefore, we internally use this channel to double-check everything before each release."},
       {"hash":"e605816a4899a1f6","kind":"component-slot","format":"markdown","words":18,"skeleton":"Features that are only available on the nightly release channel are marked with an alert in the documentation."},
-      {"hash":"10d0dfe530087d6e","kind":"component-slot","format":"markdown","words":36,"skeleton":"The {0} nightly release channel is currently tracking the Nuxt v4 branch, meaning that it is particularly likely to have breaking changes right now — be careful! You can opt in to the 3.x branch nightly releases with {1}.","placeholders":["code","code"]},
+      {"hash":"2ed7a181950a2398","kind":"component-slot","format":"markdown","words":35,"skeleton":"The {0} nightly release channel is tracking the Nuxt v5 branch, meaning that it is particularly likely to have breaking changes right now — be careful! You can opt in to the 4.x branch nightly releases with {1}.","placeholders":["code","code"]},
       {"hash":"c4a99a0aad679040","kind":"heading","format":"markdown","words":2,"skeleton":"Opting In"},
       {"hash":"e3a72c4181c041ff","kind":"paragraph","format":"markdown","words":3,"skeleton":"Update {0} dependency inside {1}:","placeholders":["code","code"]},
       {"hash":"8383ebb2f267fbf2","kind":"paragraph","format":"markdown","words":6,"skeleton":"Remove lockfile ({0}, {1}, {2}, {3} or {4}) and reinstall dependencies.","placeholders":["code","code","code","code","code"]},
