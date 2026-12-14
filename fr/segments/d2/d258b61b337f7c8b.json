@@ -1,0 +1,14 @@
+{
+  "hash": "d258b61b337f7c8b",
+  "source": "{0} throws {1} when {2} is an external URL (such as {3} or {4}) and {5} is not set, as navigating to it without {6} does. Opening a path in your app is unaffected.",
+  "text": "{0} lève {1} lorsque {2} est une URL externe (comme {3} ou {4}) et que {5} n'est pas défini, tout comme la navigation vers celle-ci sans {6}. L'ouverture d'un chemin dans votre application n'est pas affectée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} lève {1} lorsque {2} est une URL externe (comme {3} ou {4}) et que {5} n'est pas défini, tout comme la navigation vers celle-ci sans {6}. L'ouverture d'un chemin dans votre application n'est pas affectée."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cec6be8c161f1d06",
+  "source": "The error is thrown when {0} is called, so it surfaces at runtime rather than at build time.",
+  "text": "L'erreur est levée lors de l'appel de {0}, elle apparaît donc à l'exécution plutôt qu'au moment du build.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'erreur est levée lors de l'appel de {0}, elle apparaît donc à l'exécution plutôt qu'au moment du build."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

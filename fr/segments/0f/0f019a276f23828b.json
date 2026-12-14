@@ -1,0 +1,14 @@
+{
+  "hash": "0f019a276f23828b",
+  "source": "{0} Route Rule Removed",
+  "text": "Suppression de la règle de route {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Suppression de la règle de route {0}"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

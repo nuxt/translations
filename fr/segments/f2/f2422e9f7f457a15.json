@@ -1,0 +1,14 @@
+{
+  "hash": "f2422e9f7f457a15",
+  "source": "Add {0} wherever you open an external URL:",
+  "text": "Ajoutez {0} partout où vous ouvrez une URL externe :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ajoutez {0} partout où vous ouvrez une URL externe :"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cec6be8c161f1d06",
+  "source": "The error is thrown when {0} is called, so it surfaces at runtime rather than at build time.",
+  "text": "Der Fehler wird beim Aufruf von {0} geworfen und tritt daher zur Laufzeit auf, nicht zur Build-Zeit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Fehler wird beim Aufruf von {0} geworfen und tritt daher zur Laufzeit auf, nicht zur Build-Zeit."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

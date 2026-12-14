@@ -1,0 +1,14 @@
+{
+  "hash": "c7372c2ccffa6195",
+  "source": "{0}. Server code can always read the app config with {1}.",
+  "text": "{0}. Serverseitiger Code kann die App-Konfiguration immer mit {1} lesen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}. Serverseitiger Code kann die App-Konfiguration immer mit {1} lesen."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "f2422e9f7f457a15",
+  "source": "Add {0} wherever you open an external URL:",
+  "text": "Füge {0} überall hinzu, wo du eine externe URL öffnest:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Füge {0} überall hinzu, wo du eine externe URL öffnest:"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

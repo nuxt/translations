@@ -1,0 +1,14 @@
+{
+  "hash": "2d0bc6c84b6b74c3",
+  "source": "The {0} route rule, deprecated in Nuxt 4 in favor of {1}, is removed from the route rule types. Nuxt 4 already ignored it at runtime, so a rule that still sets it can now cause a type error instead of silently having no effect.",
+  "text": "Die Route-Regel {0}, die in Nuxt 4 zugunsten von {1} nicht mehr empfohlen wurde, wurde aus den Typen der Route-Regeln entfernt. Nuxt 4 hat sie zur Laufzeit bereits ignoriert, daher kann eine Regel, die sie noch setzt, jetzt einen Typfehler verursachen, anstatt stillschweigend keine Wirkung zu haben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Route-Regel {0}, die in Nuxt 4 zugunsten von {1} nicht mehr empfohlen wurde, wurde aus den Typen der Route-Regeln entfernt. Nuxt 4 hat sie zur Laufzeit bereits ignoriert, daher kann eine Regel, die sie noch setzt, jetzt einen Typfehler verursachen, anstatt stillschweigend keine Wirkung zu haben."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

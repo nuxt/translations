@@ -1,0 +1,14 @@
+{
+  "hash": "7fe79d831bb36b6f",
+  "source": "**{0} {1} requires {2}**: Opening an external URL with {3} {4}needs {5}{/4}, as navigating to it does",
+  "text": "**{0} {1} nécessite {2}** : l'ouverture d'une URL externe avec {3} {4}nécessite {5}{/4}, tout comme la navigation vers celle-ci",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0} {1} nécessite {2}** : l'ouverture d'une URL externe avec {3} {4}nécessite {5}{/4}, tout comme la navigation vers celle-ci"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

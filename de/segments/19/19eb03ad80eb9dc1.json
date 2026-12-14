@@ -1,0 +1,14 @@
+{
+  "hash": "19eb03ad80eb9dc1",
+  "source": "To render a route without client-side scripts, opt in with the {0} rule. Pages on that route are no longer interactive:",
+  "text": "Um eine Route ohne clientseitige Skripte zu rendern, aktiviere sie mit der Regel {0}. Seiten auf dieser Route sind dann nicht mehr interaktiv:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um eine Route ohne clientseitige Skripte zu rendern, aktiviere sie mit der Regel {0}. Seiten auf dieser Route sind dann nicht mehr interaktiv:"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

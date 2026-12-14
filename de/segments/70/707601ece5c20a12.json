@@ -1,0 +1,14 @@
+{
+  "hash": "707601ece5c20a12",
+  "source": "{0} Requires {1} to Open an External URL",
+  "text": "{0} erfordert {1}, um eine externe URL zu öffnen",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} erfordert {1}, um eine externe URL zu öffnen"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4fe32ebaf001f5e7",
+  "source": "Remove the rule. Nuxt 4 already ignored it, so removing it keeps the current behavior:",
+  "text": "Supprimez la règle. Nuxt 4 l'ignorait déjà, donc la supprimer conserve le comportement actuel :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Supprimez la règle. Nuxt 4 l'ignorait déjà, donc la supprimer conserve le comportement actuel :"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

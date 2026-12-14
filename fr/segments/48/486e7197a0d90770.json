@@ -1,0 +1,14 @@
+{
+  "hash": "486e7197a0d90770",
+  "source": "A {0}{1} route rule{/0} covering the path advertises its {2} as {3} on GET/HEAD misses too, letting a CDN absorb repeat requests for unknown paths. A {4} header set by server middleware or by the error page takes precedence. Nothing is advertised when the rule sets {5}, {6}, {7} or {8}, for {9} requests, or with {10} disabled.",
+  "text": "Une {0}règle de route {1}{/0} couvrant le chemin annonce son {2} comme {3} également lors des échecs GET/HEAD, ce qui permet à un CDN d'absorber les requêtes répétées vers des chemins inconnus. Un en-tête {4} défini par un middleware serveur ou par la page d'erreur est prioritaire. Rien n'est annoncé lorsque la règle définit {5}, {6}, {7} ou {8}, pour les requêtes {9}, ou lorsque {10} est désactivé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une {0}règle de route {1}{/0} couvrant le chemin annonce son {2} comme {3} également lors des échecs GET/HEAD, ce qui permet à un CDN d'absorber les requêtes répétées vers des chemins inconnus. Un en-tête {4} défini par un middleware serveur ou par la page d'erreur est prioritaire. Rien n'est annoncé lorsque la règle définit {5}, {6}, {7} ou {8}, pour les requêtes {9}, ou lorsque {10} est désactivé."
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}

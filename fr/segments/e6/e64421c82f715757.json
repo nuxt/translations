@@ -1,0 +1,14 @@
+{
+  "hash": "e64421c82f715757",
+  "source": "**{0} route rule removed**: It already had no effect in Nuxt 4, so {1}remove it{/1}, and opt in to {2} only for routes that should render without scripts",
+  "text": "**Suppression de la règle de route {0}** : elle n'avait déjà aucun effet dans Nuxt 4, donc {1}supprimez-la{/1}, et activez {2} uniquement pour les routes qui doivent être rendues sans scripts",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Suppression de la règle de route {0}** : elle n'avait déjà aucun effet dans Nuxt 4, donc {1}supprimez-la{/1}, et activez {2} uniquement pour les routes qui doivent être rendues sans scripts"
+  },
+  "updatedAt": "2026-12-14T19:54:50.746Z"
+}
