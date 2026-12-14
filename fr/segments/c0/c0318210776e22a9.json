@@ -1,0 +1,14 @@
+{
+  "hash": "c0318210776e22a9",
+  "source": "{0} Requires the Request Event",
+  "text": "{0} exige l'événement de requête",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} exige l'événement de requête"
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

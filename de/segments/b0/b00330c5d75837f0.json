@@ -1,0 +1,14 @@
+{
+  "hash": "b00330c5d75837f0",
+  "source": "Pass the event from {0}:",
+  "text": "Übergib das Event von {0}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Übergib das Event von {0}:"
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

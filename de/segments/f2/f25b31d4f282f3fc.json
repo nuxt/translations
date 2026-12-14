@@ -1,0 +1,14 @@
+{
+  "hash": "f25b31d4f282f3fc",
+  "source": "The {0} overload of the app composable, deprecated in Nuxt 4, is removed. {1} accepts an object with a {2}, or a request event.",
+  "text": "Die {0}-Überladung des App-Composables, die in Nuxt 4 nicht mehr empfohlen wurde, ist entfernt. {1} akzeptiert ein Objekt mit {2} oder ein Anfrage-Event.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0}-Überladung des App-Composables, die in Nuxt 4 nicht mehr empfohlen wurde, ist entfernt. {1} akzeptiert ein Objekt mit {2} oder ein Anfrage-Event."
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

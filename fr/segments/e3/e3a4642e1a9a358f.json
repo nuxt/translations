@@ -1,0 +1,14 @@
+{
+  "hash": "e3a4642e1a9a358f",
+  "source": "**{0} path string**: The app composable {1}no longer accepts a path string{/1}; pass {2} instead",
+  "text": "**Chaîne de chemin {0}** : le composable de l'application {1}n'accepte plus de chaîne de chemin{/1} ; passez plutôt {2}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Chaîne de chemin {0}** : le composable de l'application {1}n'accepte plus de chaîne de chemin{/1} ; passez plutôt {2}"
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

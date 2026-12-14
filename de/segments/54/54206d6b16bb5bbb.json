@@ -1,0 +1,14 @@
+{
+  "hash": "54206d6b16bb5bbb",
+  "source": "{0} No Longer Accepts a Path String",
+  "text": "{0} akzeptiert keinen Pfadstring mehr",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} akzeptiert keinen Pfadstring mehr"
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

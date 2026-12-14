@@ -1,0 +1,14 @@
+{
+  "hash": "f25b31d4f282f3fc",
+  "source": "The {0} overload of the app composable, deprecated in Nuxt 4, is removed. {1} accepts an object with a {2}, or a request event.",
+  "text": "La surcharge {0} du composable de l'application, dépréciée dans Nuxt 4, est supprimée. {1} accepte un objet avec un {2}, ou un événement de requête.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La surcharge {0} du composable de l'application, dépréciée dans Nuxt 4, est supprimée. {1} accepte un objet avec un {2}, ou un événement de requête."
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}

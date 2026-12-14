@@ -1,0 +1,14 @@
+{
+  "hash": "be6c39813f17deec",
+  "source": "**{0} event argument**: The app composable {1}requires the request event{/1} as its first argument",
+  "text": "**Argument d'événement {0}** : le composable de l'application {1}exige l'événement de requête{/1} comme premier argument",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Argument d'événement {0}** : le composable de l'application {1}exige l'événement de requête{/1} comme premier argument"
+  },
+  "updatedAt": "2026-12-14T09:11:42.077Z"
+}
