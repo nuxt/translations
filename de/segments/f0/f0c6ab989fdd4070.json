@@ -1,0 +1,14 @@
+{
+  "hash": "f0c6ab989fdd4070",
+  "source": "**Deprecated head component props removed**: Head components such as {0} and {1} {2}no longer accept {3}, {4}, {5}, {6} or {7}{/2}",
+  "text": "**Nicht mehr empfohlene Props von Head-Komponenten entfernt**: Head-Komponenten wie {0} und {1} {2}akzeptieren {3}, {4}, {5}, {6} oder {7} nicht mehr{/2}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Nicht mehr empfohlene Props von Head-Komponenten entfernt**: Head-Komponenten wie {0} und {1} {2}akzeptieren {3}, {4}, {5}, {6} oder {7} nicht mehr{/2}"
+  },
+  "updatedAt": "2026-12-14T18:25:11.399Z"
+}

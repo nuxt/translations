@@ -1,0 +1,14 @@
+{
+  "hash": "b4d49c6a40d6228a",
+  "source": "{0} and {1} on {2}, and {3} on {4}: obsolete HTML attributes with no replacement",
+  "text": "{0} et {1} sur {2}, et {3} sur {4} : attributs HTML obsolètes sans remplacement",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} sur {2}, et {3} sur {4} : attributs HTML obsolètes sans remplacement"
+  },
+  "updatedAt": "2026-12-14T18:25:11.399Z"
+}

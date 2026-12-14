@@ -1,0 +1,14 @@
+{
+  "hash": "5107281eb096c9bf",
+  "source": "{0}, {1} and {2} were deprecated in Nuxt 4 and are removed. They are no longer auto-imported or exported from {3}, and a build that still calls one of them logs a warning.",
+  "text": "{0}, {1} et {2} étaient obsolètes dans Nuxt 4 et ont été supprimés. Ils ne sont plus importés automatiquement ni exportés depuis {3}, et un build qui appelle encore l'un d'eux affiche un avertissement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} et {2} étaient obsolètes dans Nuxt 4 et ont été supprimés. Ils ne sont plus importés automatiquement ni exportés depuis {3}, et un build qui appelle encore l'un d'eux affiche un avertissement."
+  },
+  "updatedAt": "2026-12-14T18:25:11.399Z"
+}

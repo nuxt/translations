@@ -1,0 +1,14 @@
+{
+  "hash": "b859fa642e07ddf1",
+  "source": "The head components no longer accept these props, which were deprecated in Nuxt 4:",
+  "text": "Les composants head n'acceptent plus ces props, qui étaient obsolètes dans Nuxt 4 :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les composants head n'acceptent plus ces props, qui étaient obsolètes dans Nuxt 4 :"
+  },
+  "updatedAt": "2026-12-14T18:25:11.399Z"
+}

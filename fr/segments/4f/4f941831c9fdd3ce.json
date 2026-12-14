@@ -1,0 +1,15 @@
+{
+  "hash": "4f941831c9fdd3ce",
+  "source": "**Server-only head composables**: {0}, {1} and {2} {3}are removed{/3}, and {4} is ignored",
+  "text": "**Composables de head côté serveur uniquement** : {0}, {1} et {2} {3}sont supprimés{/3}, et {4} est ignoré",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "6e9d6366a2d6fa2d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Composables de head côté serveur uniquement** : {0}, {1} et {2} {3}sont supprimés{/3}, et {4} est ignoré"
+  },
+  "updatedAt": "2026-12-14T18:25:11.399Z"
+}
