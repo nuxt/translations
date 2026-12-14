@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "d002da5364f76583d647504f63bf5753ec24067c",
+  "sha": "7e93a89dcb0b0d9bdde19a0ec607c9298340645f",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -10495,7 +10495,25 @@
       {"hash":"d029f87e3d80f8fd","kind":"heading","format":"markdown","words":1,"skeleton":"Example"},
       {"hash":"20ee474ad70207d5","kind":"paragraph","format":"markdown","words":24,"skeleton":"You can use {0} to add a directory to be scanned by Nitro. This is useful when you want to add a custom server directory.","placeholders":["code"]},
       {"hash":"b9524c7ef05b61ca","kind":"paragraph","format":"markdown","words":10,"skeleton":"You can then use the {0} function in your server code.","placeholders":["code"]},
-      {"hash":"bdeaf97e3235081b","kind":"code-comment","format":"plain","words":4,"skeleton":"Hello from server utils!"}
+      {"hash":"bdeaf97e3235081b","kind":"code-comment","format":"plain","words":4,"skeleton":"Hello from server utils!"},
+      {"hash":"a00644508de97e85","kind":"heading","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
+      {"hash":"02fcfcd7f7b4270b","kind":"paragraph","format":"markdown","words":32,"skeleton":"Update the route rules the application serves, keyed by route pattern. A key a rule sets replaces the key the pattern already had, and leaves the pattern's other keys as they are."},
+      {"hash":"ab88e72988d4165f","kind":"paragraph","format":"markdown","words":9,"skeleton":"What the call does depends on when it happens:"},
+      {"hash":"711901de40e599a5","kind":"list-item","format":"markdown","words":14,"skeleton":"During a module's setup, the rules join the configuration, and the build compiles them."},
+      {"hash":"6f68c19dd65db76c","kind":"list-item","format":"markdown","words":26,"skeleton":"Once Nitro has started, the rules are applied to the running server, which re-resolves the routes that match them. The promise resolves once that has happened."},
+      {"hash":"941deed2db4f43ec","kind":"list-item","format":"markdown","words":17,"skeleton":"Under a server builder that does not use Nitro, the rules join the configuration, as during setup."},
+      {"hash":"dae4206b7ff68c62","kind":"paragraph","format":"markdown","words":14,"skeleton":"Where the application supplies rules for the same pattern through {0}, the application's keys win.","placeholders":["link"]},
+      {"hash":"8d59829c1e15afe1","kind":"heading","format":"markdown","words":1,"skeleton":"Usage"},
+      {"hash":"baaddf70fb5d432b","kind":"heading","format":"markdown","words":1,"skeleton":"Type"},
+      {"hash":"e68b36b17cbd9908","kind":"heading","format":"markdown","words":1,"skeleton":"Parameters"},
+      {"hash":"40040cb181f7f0ee","kind":"table-cell","format":"markdown","words":1,"skeleton":"Property"},
+      {"hash":"baaddf70fb5d432b","kind":"table-cell","format":"markdown","words":1,"skeleton":"Type"},
+      {"hash":"4850b174b713d88c","kind":"table-cell","format":"markdown","words":1,"skeleton":"Required"},
+      {"hash":"526e0087cc3f254d","kind":"table-cell","format":"markdown","words":1,"skeleton":"Description"},
+      {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
+      {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
+      {"hash":"a00644508de97e85","kind":"table-cell","format":"markdown","words":0,"skeleton":"{0}","placeholders":["code"]},
+      {"hash":"6756d2e4dd540790","kind":"table-cell","format":"markdown","words":12,"skeleton":"The rules to set, keyed by the route pattern they apply to."}
     ],
     "docs/4.api/5.kit/13.resolving.md": [
       {"hash":"8ff8aac9c073a8bd","kind":"frontmatter","format":"plain","words":1,"skeleton":"Resolving"},

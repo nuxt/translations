@@ -1,0 +1,14 @@
+{
+  "hash": "02fcfcd7f7b4270b",
+  "source": "Update the route rules the application serves, keyed by route pattern. A key a rule sets replaces the key the pattern already had, and leaves the pattern's other keys as they are.",
+  "text": "Aktualisiere die Route-Rules, die die Anwendung ausliefert, geordnet nach Routenmuster. Ein Schlüssel, den eine Regel setzt, ersetzt den Schlüssel, den das Muster bereits hatte, und lässt die übrigen Schlüssel des Musters unverändert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Aktualisiere die Route-Rules, die die Anwendung ausliefert, geordnet nach Routenmuster. Ein Schlüssel, den eine Regel setzt, ersetzt den Schlüssel, den das Muster bereits hatte, und lässt die übrigen Schlüssel des Musters unverändert."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

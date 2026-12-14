@@ -1,0 +1,14 @@
+{
+  "hash": "dae4206b7ff68c62",
+  "source": "Where the application supplies rules for the same pattern through {0}, the application's keys win.",
+  "text": "Lorsque l'application fournit des règles pour le même motif via {0}, les clés de l'application l'emportent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque l'application fournit des règles pour le même motif via {0}, les clés de l'application l'emportent."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

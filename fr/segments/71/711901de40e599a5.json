@@ -1,0 +1,14 @@
+{
+  "hash": "711901de40e599a5",
+  "source": "During a module's setup, the rules join the configuration, and the build compiles them.",
+  "text": "Pendant le setup d'un module, les règles sont ajoutées à la configuration, puis le build les compile.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pendant le setup d'un module, les règles sont ajoutées à la configuration, puis le build les compile."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

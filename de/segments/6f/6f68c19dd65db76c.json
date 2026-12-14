@@ -1,0 +1,14 @@
+{
+  "hash": "6f68c19dd65db76c",
+  "source": "Once Nitro has started, the rules are applied to the running server, which re-resolves the routes that match them. The promise resolves once that has happened.",
+  "text": "Sobald Nitro gestartet ist, werden die Regeln auf den laufenden Server angewendet, der die Routen, die zu ihnen passen, neu auflöst. Das Promise wird aufgelöst, sobald das geschehen ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sobald Nitro gestartet ist, werden die Regeln auf den laufenden Server angewendet, der die Routen, die zu ihnen passen, neu auflöst. Das Promise wird aufgelöst, sobald das geschehen ist."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

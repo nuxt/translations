@@ -1,0 +1,14 @@
+{
+  "hash": "941deed2db4f43ec",
+  "source": "Under a server builder that does not use Nitro, the rules join the configuration, as during setup.",
+  "text": "Bei einem Server-Builder, der Nitro nicht verwendet, werden die Regeln wie beim Setup Teil der Konfiguration.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bei einem Server-Builder, der Nitro nicht verwendet, werden die Regeln wie beim Setup Teil der Konfiguration."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

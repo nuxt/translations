@@ -1,0 +1,14 @@
+{
+  "hash": "dae4206b7ff68c62",
+  "source": "Where the application supplies rules for the same pattern through {0}, the application's keys win.",
+  "text": "Legt die Anwendung über {0} Regeln für dasselbe Muster fest, haben die Schlüssel der Anwendung Vorrang.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Legt die Anwendung über {0} Regeln für dasselbe Muster fest, haben die Schlüssel der Anwendung Vorrang."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}

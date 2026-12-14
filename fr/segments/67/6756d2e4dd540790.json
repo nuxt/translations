@@ -1,0 +1,14 @@
+{
+  "hash": "6756d2e4dd540790",
+  "source": "The rules to set, keyed by the route pattern they apply to.",
+  "text": "Les règles à définir, indexées par le motif de route auquel elles s'appliquent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les règles à définir, indexées par le motif de route auquel elles s'appliquent."
+  },
+  "updatedAt": "2026-12-14T16:17:39.405Z"
+}
