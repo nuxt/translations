@@ -1,0 +1,14 @@
+{
+  "hash": "925da9ec849ab885",
+  "source": "Ask the user a question. Prefer {0}, which works with the {1} terminal UI.",
+  "text": "Pose une question à l'utilisateur. Préférez {0}, qui fonctionne avec l'interface de terminal {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pose une question à l'utilisateur. Préférez {0}, qui fonctionne avec l'interface de terminal {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "65bd96a19033c16d",
+  "source": "HTTP method. Uppercased before the request is sent. For a route of your app, it is checked against the methods the route handles.",
+  "text": "HTTP-Methode. Wird vor dem Senden der Anfrage in Großbuchstaben umgewandelt. Bei einer Route deiner App wird sie mit den Methoden abgeglichen, die die Route verarbeitet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "HTTP-Methode. Wird vor dem Senden der Anfrage in Großbuchstaben umgewandelt. Bei einer Route deiner App wird sie mit den Methoden abgeglichen, die die Route verarbeitet."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

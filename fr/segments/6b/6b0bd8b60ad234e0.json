@@ -1,0 +1,14 @@
+{
+  "hash": "6b0bd8b60ad234e0",
+  "source": "Nuxt reads {0} files from these locations, from highest to lowest priority:",
+  "text": "Nuxt lit les fichiers {0} depuis les emplacements suivants, de la priorité la plus haute à la plus basse :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt lit les fichiers {0} depuis les emplacements suivants, de la priorité la plus haute à la plus basse :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

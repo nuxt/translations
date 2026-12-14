@@ -1,0 +1,14 @@
+{
+  "hash": "3dbf4ebbfc017d44",
+  "source": "Replace every log method, for tests.",
+  "text": "Ersetzt jede Protokollmethode, z. B. für Tests.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ersetzt jede Protokollmethode, z. B. für Tests."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

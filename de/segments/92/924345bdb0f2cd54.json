@@ -1,0 +1,14 @@
+{
+  "hash": "924345bdb0f2cd54",
+  "source": "Environment overrides such as {0} are applied within each layer before the layers are merged. See {1}Environment Overrides{/1}.",
+  "text": "Umgebungsspezifische Überschreibungen wie {0} werden innerhalb jedes Layers angewendet, bevor die Layer zusammengeführt werden. Siehe {1}Umgebungsspezifische Überschreibungen{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Umgebungsspezifische Überschreibungen wie {0} werden innerhalb jedes Layers angewendet, bevor die Layer zusammengeführt werden. Siehe {1}Umgebungsspezifische Überschreibungen{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

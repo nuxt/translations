@@ -1,0 +1,14 @@
+{
+  "hash": "5406fdf6ba8b0fc8",
+  "source": "The matching override is merged over the rest of the config file it appears in: objects are merged key by key, a value in the override replaces the base value, and arrays in the override are added after the base entries. Each {0}layer{/0} can define its own overrides, which are applied before the layers are merged.",
+  "text": "La surcharge correspondante est fusionnée par-dessus le reste du fichier de configuration dans lequel elle apparaît : les objets sont fusionnés clé par clé, une valeur de la surcharge remplace la valeur de base, et les tableaux de la surcharge sont ajoutés après les éléments de base. Chaque {0}layer (couche){/0} peut définir ses propres surcharges, qui sont appliquées avant la fusion des layers.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La surcharge correspondante est fusionnée par-dessus le reste du fichier de configuration dans lequel elle apparaît : les objets sont fusionnés clé par clé, une valeur de la surcharge remplace la valeur de base, et les tableaux de la surcharge sont ajoutés après les éléments de base. Chaque {0}layer (couche){/0} peut définir ses propres surcharges, qui sont appliquées avant la fusion des layers."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "22390810f8509ee2",
+  "source": "A message is printed when the level of its type is less than or equal to the {0} of the logger.",
+  "text": "Eine Meldung wird ausgegeben, wenn die Ebene ihres Typs kleiner oder gleich dem {0} des Loggers ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Meldung wird ausgegeben, wenn die Ebene ihres Typs kleiner oder gleich dem {0} des Loggers ist."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

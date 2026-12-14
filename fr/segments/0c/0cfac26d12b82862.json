@@ -1,0 +1,14 @@
+{
+  "hash": "0cfac26d12b82862",
+  "source": "**{0}**: Loading conditions for Nuxt. {1} accepts every option of {2}, such as {3}, {4}, {5} and {6}, plus the following:",
+  "text": "**{0}** : conditions de chargement de Nuxt. {1} accepte toutes les options de {2}, telles que {3}, {4}, {5} et {6}, ainsi que les suivantes :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}** : conditions de chargement de Nuxt. {1} accepte toutes les options de {2}, telles que {3}, {4}, {5} et {6}, ainsi que les suivantes :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

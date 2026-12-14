@@ -1,0 +1,14 @@
+{
+  "hash": "501092b7e44bda58",
+  "source": "Install the layer's own dependencies after it is downloaded. Pass an object to forward options to the package installer ({0}).",
+  "text": "Installiert die eigenen Abhängigkeiten des Layers, nachdem er heruntergeladen wurde. Übergib ein Objekt, um Optionen an den Paketinstaller weiterzugeben ({0}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Installiert die eigenen Abhängigkeiten des Layers, nachdem er heruntergeladen wurde. Übergib ein Objekt, um Optionen an den Paketinstaller weiterzugeben ({0})."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

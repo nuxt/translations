@@ -1,0 +1,14 @@
+{
+  "hash": "76736dd86ba4a659",
+  "source": "Token sent as a {0} authorization header when downloading the layer, for a private repository or archive. The {1} environment variable takes precedence over it.",
+  "text": "Token envoyé dans un en-tête d'autorisation {0} lors du téléchargement du layer, pour un dépôt ou une archive privé. La variable d'environnement {1} est prioritaire sur cette option.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Token envoyé dans un en-tête d'autorisation {0} lors du téléchargement du layer, pour un dépôt ou une archive privé. La variable d'environnement {1} est prioritaire sur cette option."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

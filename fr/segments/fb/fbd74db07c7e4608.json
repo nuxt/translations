@@ -1,0 +1,14 @@
+{
+  "hash": "fbd74db07c7e4608",
+  "source": "{0} rejects with a {1} when the request fails without a response, or when the response status is {2} or {3} (unless {4} is set). The error is thrown after any retries have run.",
+  "text": "{0} est rejetée avec une {1} lorsque la requête échoue sans réponse, ou lorsque le statut de la réponse est {2} ou {3} (sauf si {4} est défini). L'erreur est levée après l'exécution de toutes les nouvelles tentatives.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est rejetée avec une {1} lorsque la requête échoue sans réponse, ou lorsque le statut de la réponse est {2} ou {3} (sauf si {4} est défini). L'erreur est levée après l'exécution de toutes les nouvelles tentatives."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "433363205c8c5e78",
+  "source": "If the response body cannot be parsed, such as invalid JSON with a JSON {0}, {1} rejects with the parsing error (for example a {2}) instead. That error is not retried, and {3} and {4} are not called.",
+  "text": "Si le corps de la réponse ne peut pas être analysé, par exemple un JSON invalide avec un {0} JSON, {1} est rejetée à la place avec l'erreur d'analyse (par exemple une {2}). Cette erreur n'est pas retentée, et {3} et {4} ne sont pas appelés.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si le corps de la réponse ne peut pas être analysé, par exemple un JSON invalide avec un {0} JSON, {1} est rejetée à la place avec l'erreur d'analyse (par exemple une {2}). Cette erreur n'est pas retentée, et {3} et {4} ne sont pas appelés."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

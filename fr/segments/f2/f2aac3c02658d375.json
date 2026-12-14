@@ -1,0 +1,14 @@
+{
+  "hash": "f2aac3c02658d375",
+  "source": "The parsed response body, such as the JSON body of an {0}error thrown by a server route{/0}.",
+  "text": "Le corps analysé de la réponse, comme le corps JSON d'une {0}erreur levée par une route serveur{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le corps analysé de la réponse, comme le corps JSON d'une {0}erreur levée par une route serveur{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

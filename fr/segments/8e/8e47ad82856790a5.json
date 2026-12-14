@@ -1,0 +1,14 @@
+{
+  "hash": "8e47ad82856790a5",
+  "source": "If set to {0}, Nuxt will be loaded in development mode. Always written to {1}, so set {2} here rather than in {3}.",
+  "text": "Si la valeur est {0}, Nuxt sera chargé en mode développement. Toujours écrit dans {1} : définissez donc {2} ici plutôt que dans {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si la valeur est {0}, Nuxt sera chargé en mode développement. Toujours écrit dans {1} : définissez donc {2} ici plutôt que dans {3}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

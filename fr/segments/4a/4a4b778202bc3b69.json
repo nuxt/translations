@@ -1,0 +1,14 @@
+{
+  "hash": "4a4b778202bc3b69",
+  "source": "{0}, {1} and {2} apply when the environment name is {3}, {4} or {5}.",
+  "text": "{0}, {1} et {2} s'appliquent lorsque le nom de l'environnement est {3}, {4} ou {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} et {2} s'appliquent lorsque le nom de l'environnement est {3}, {4} ou {5}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

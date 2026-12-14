@@ -1,0 +1,14 @@
+{
+  "hash": "36cd3995e0c031c1",
+  "source": "**Nested keys** are written as a dot-separated path. {0} sets {1}.",
+  "text": "**Verschachtelte Schlüssel** werden als durch Punkte getrennter Pfad geschrieben. {0} setzt {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Verschachtelte Schlüssel** werden als durch Punkte getrennter Pfad geschrieben. {0} setzt {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

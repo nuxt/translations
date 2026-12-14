@@ -1,0 +1,14 @@
+{
+  "hash": "f0928aebda6f0f59",
+  "source": "{0} makes HTTP requests from your Vue app. It is auto-imported in app code and is built on {1}ofetch{/1}.",
+  "text": "{0} sendet HTTP-Anfragen aus deiner Vue-App. Es wird im App-Code automatisch importiert und basiert auf {1}ofetch{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} sendet HTTP-Anfragen aus deiner Vue-App. Es wird im App-Code automatisch importiert und basiert auf {1}ofetch{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

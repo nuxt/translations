@@ -1,0 +1,14 @@
+{
+  "hash": "5ac0bceda22a496d",
+  "source": "To extend a private repository, provide a token with the {0} option or the {1} environment variable.",
+  "text": "Um ein privates Repository zu erweitern, gib ein Token mit der Option {0} oder der Umgebungsvariable {1} an.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um ein privates Repository zu erweitern, gib ein Token mit der Option {0} oder der Umgebungsvariable {1} an."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "b35d5427d5deb785",
+  "source": "If {0} is missing, Nuxt reports which {1} entry needs it and the command to install it.",
+  "text": "Si {0} est absent, Nuxt indique quelle entrée {1} en a besoin ainsi que la commande pour l'installer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si {0} est absent, Nuxt indique quelle entrée {1} en a besoin ainsi que la commande pour l'installer."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

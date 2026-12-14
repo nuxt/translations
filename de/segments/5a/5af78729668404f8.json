@@ -1,0 +1,14 @@
+{
+  "hash": "5af78729668404f8",
+  "source": "You can use a git repository to share your Nuxt layer. Nuxt downloads a remote layer with {0}, which you need to install in your project:",
+  "text": "Du kannst ein Git-Repository verwenden, um deinen Nuxt-Layer zu teilen. Nuxt lädt einen Remote-Layer mit {0} herunter, das du in deinem Projekt installieren musst:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst ein Git-Repository verwenden, um deinen Nuxt-Layer zu teilen. Nuxt lädt einen Remote-Layer mit {0} herunter, das du in deinem Projekt installieren musst:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

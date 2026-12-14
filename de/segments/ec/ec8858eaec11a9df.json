@@ -1,0 +1,14 @@
+{
+  "hash": "ec8858eaec11a9df",
+  "source": "Your app can read {0}. It holds the {1} value (or an {2} set in {3}), or else {4} in development mode and {5} otherwise, so it can differ from the environment used for overrides. For example, with {6} and no flag, {7} applies while {8} is {9} or {10}.",
+  "text": "Deine App kann {0} auslesen. Dieser Wert entspricht {1} (oder {2}, gesetzt in {3}), andernfalls ist er {4} im Entwicklungsmodus und sonst {5}, sodass er von der für Überschreibungen verwendeten Umgebung abweichen kann. Beispiel: Bei {6} und ohne Flag gilt {7}, während {8} {9} oder {10} ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Deine App kann {0} auslesen. Dieser Wert entspricht {1} (oder {2}, gesetzt in {3}), andernfalls ist er {4} im Entwicklungsmodus und sonst {5}, sodass er von der für Überschreibungen verwendeten Umgebung abweichen kann. Beispiel: Bei {6} und ohne Flag gilt {7}, während {8} {9} oder {10} ist."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

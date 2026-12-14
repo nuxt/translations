@@ -1,0 +1,14 @@
+{
+  "hash": "e53c963c482721bd",
+  "source": "Returns a new logger that applies {0} to every message.",
+  "text": "Retourne un nouveau logger qui applique {0} à chaque message.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Retourne un nouveau logger qui applique {0} à chaque message."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

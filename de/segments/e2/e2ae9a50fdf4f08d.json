@@ -1,0 +1,14 @@
+{
+  "hash": "e2ae9a50fdf4f08d",
+  "source": "{0} is not part of {1}. In server routes, call another route of your app with {2}, and other URLs with the native {3}.",
+  "text": "{0} ist nicht Teil von {1}. Rufe in Server-Routen eine andere Route deiner App mit {2} auf und andere URLs mit dem nativen {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist nicht Teil von {1}. Rufe in Server-Routen eine andere Route deiner App mit {2} auf und andere URLs mit dem nativen {3}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

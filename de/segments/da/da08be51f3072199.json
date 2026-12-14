@@ -1,0 +1,14 @@
+{
+  "hash": "da08be51f3072199",
+  "source": "Change where messages are written.",
+  "text": "Ändert, wohin Meldungen geschrieben werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ändert, wohin Meldungen geschrieben werden."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

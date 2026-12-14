@@ -1,0 +1,14 @@
+{
+  "hash": "c19633fa5493e9ff",
+  "source": "Any other string is resolved as a local path or an installed package (see {0}npm Package{/0}).",
+  "text": "Jede andere Zeichenkette wird als lokaler Pfad oder als installiertes Paket aufgelöst (siehe {0}npm-Paket{/0}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jede andere Zeichenkette wird als lokaler Pfad oder als installiertes Paket aufgelöst (siehe {0}npm-Paket{/0})."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

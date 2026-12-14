@@ -1,0 +1,14 @@
+{
+  "hash": "e7b3971f30cd24e9",
+  "source": "Unless you set {0}, the body is read according to the {1} of the response:",
+  "text": "Sofern du {0} nicht setzt, wird der Körper entsprechend dem {1} der Antwort gelesen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sofern du {0} nicht setzt, wird der Körper entsprechend dem {1} der Antwort gelesen:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "b0a33b66f613ea25",
+  "source": "Parsed JSON, or {0} if empty",
+  "text": "JSON analysé, ou {0} s'il est vide",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "JSON analysé, ou {0} s'il est vide"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8e4b9cb17446ecfe",
+  "source": "Response statuses that trigger a retry.",
+  "text": "Statuts de réponse qui déclenchent une nouvelle tentative.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Statuts de réponse qui déclenchent une nouvelle tentative."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

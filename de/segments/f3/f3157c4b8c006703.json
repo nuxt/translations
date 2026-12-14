@@ -1,0 +1,14 @@
+{
+  "hash": "f3157c4b8c006703",
+  "source": "When an interceptor throws, the request rejects with that error.",
+  "text": "Wenn ein Interceptor einen Fehler auslöst, wird die Anfrage mit diesem Fehler abgelehnt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn ein Interceptor einen Fehler auslöst, wird die Anfrage mit diesem Fehler abgelehnt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

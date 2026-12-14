@@ -1,0 +1,14 @@
+{
+  "hash": "d7829a35ab4f5aaf",
+  "source": "Request body. See {0}Request Body{/0}.",
+  "text": "Anfragekörper. Siehe {0}Anfragekörper{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Anfragekörper. Siehe {0}Anfragekörper{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

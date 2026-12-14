@@ -1,0 +1,14 @@
+{
+  "hash": "425314f8e1679274",
+  "source": "The {0}, {1}, {2} and {3} options each take a function, or an array of functions that run in order. Each one receives a context object and can be {4}, in which case {5} waits for it.",
+  "text": "Die Optionen {0}, {1}, {2} und {3} akzeptieren jeweils eine Funktion oder ein Array von Funktionen, die der Reihe nach ausgeführt werden. Jede Funktion erhält ein Kontextobjekt und kann {4} sein. In diesem Fall wartet {5} darauf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Optionen {0}, {1}, {2} und {3} akzeptieren jeweils eine Funktion oder ein Array von Funktionen, die der Reihe nach ausgeführt werden. Jede Funktion erhält ein Kontextobjekt und kann {4} sein. In diesem Fall wartet {5} darauf."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

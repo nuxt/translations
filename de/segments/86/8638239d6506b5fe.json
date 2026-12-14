@@ -1,0 +1,14 @@
+{
+  "hash": "8638239d6506b5fe",
+  "source": "The {0} files of your layers are merged separately at runtime. There, arrays list the entries of higher-priority layers first, and a function can replace a lower-priority value.",
+  "text": "Die {0}-Dateien deiner Layer werden zur Laufzeit separat zusammengeführt. Dort führen Arrays die Einträge von Layern mit höherer Priorität zuerst auf, und eine Funktion kann einen Wert mit niedrigerer Priorität ersetzen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0}-Dateien deiner Layer werden zur Laufzeit separat zusammengeführt. Dort führen Arrays die Einträge von Layern mit höherer Priorität zuerst auf, und eine Funktion kann einen Wert mit niedrigerer Priorität ersetzen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

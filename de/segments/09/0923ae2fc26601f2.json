@@ -1,0 +1,14 @@
+{
+  "hash": "0923ae2fc26601f2",
+  "source": "Called when the request fails without a response.",
+  "text": "Wird aufgerufen, wenn die Anfrage ohne Antwort fehlschlägt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird aufgerufen, wenn die Anfrage ohne Antwort fehlschlägt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

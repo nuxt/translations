@@ -1,0 +1,14 @@
+{
+  "hash": "64fbf329bc792917",
+  "source": "Returns a new logger with {0} applied on top of the current ones.",
+  "text": "Retourne un nouveau logger avec {0} appliqué par-dessus ceux déjà en place.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Retourne un nouveau logger avec {0} appliqué par-dessus ceux déjà en place."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

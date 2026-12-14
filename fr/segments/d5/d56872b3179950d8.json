@@ -1,0 +1,14 @@
+{
+  "hash": "d56872b3179950d8",
+  "source": "Extending a remote layer requires the {0} package in your project ({1}). Remote sources can point to GitHub, GitLab, Bitbucket or a tarball URL.",
+  "text": "Pour étendre un layer (couche) distant, le package {0} doit être présent dans votre projet ({1}). Les sources distantes peuvent pointer vers GitHub, GitLab, Bitbucket ou l'URL d'une archive tarball.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour étendre un layer (couche) distant, le package {0} doit être présent dans votre projet ({1}). Les sources distantes peuvent pointer vers GitHub, GitLab, Bitbucket ou l'URL d'une archive tarball."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

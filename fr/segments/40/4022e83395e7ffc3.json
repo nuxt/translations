@@ -1,0 +1,14 @@
+{
+  "hash": "4022e83395e7ffc3",
+  "source": "**Other values** come from the highest-priority file that sets them. A {0} or {1} value counts as not set.",
+  "text": "Les **autres valeurs** proviennent du fichier de priorité la plus élevée qui les définit. Une valeur {0} ou {1} est considérée comme non définie.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **autres valeurs** proviennent du fichier de priorité la plus élevée qui les définit. Une valeur {0} ou {1} est considérée comme non définie."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

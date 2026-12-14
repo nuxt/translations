@@ -1,0 +1,14 @@
+{
+  "hash": "03aea0b42246c9d1",
+  "source": "When you don't pass {0}, {1} prefixes a relative path with your app's {2}, so {3} reaches your server route when the app is served from a sub-path. Absolute URLs and paths that already start with {4} are left as they are. Passing {5} turns this off for that call. The {6} prefix is added when the request is sent, so {7} stays {8} in interceptors.",
+  "text": "Lorsque vous ne passez pas {0}, {1} préfixe un chemin relatif avec le {2} de votre application, de sorte que {3} atteigne votre route serveur lorsque l'application est servie depuis un sous-chemin. Les URL absolues et les chemins qui commencent déjà par {4} sont laissés tels quels. Passer {5} désactive ce comportement pour cet appel. Le préfixe {6} est ajouté lors de l'envoi de la requête, donc {7} reste {8} dans les intercepteurs.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque vous ne passez pas {0}, {1} préfixe un chemin relatif avec le {2} de votre application, de sorte que {3} atteigne votre route serveur lorsque l'application est servie depuis un sous-chemin. Les URL absolues et les chemins qui commencent déjà par {4} sont laissés tels quels. Passer {5} désactive ce comportement pour cet appel. Le préfixe {6} est ajouté lors de l'envoi de la requête, donc {7} reste {8} dans les intercepteurs."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

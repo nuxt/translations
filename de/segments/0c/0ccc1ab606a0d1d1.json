@@ -1,0 +1,14 @@
+{
+  "hash": "0ccc1ab606a0d1d1",
+  "source": "The root of the workspace your project is in, such as a monorepo root.",
+  "text": "Das Stammverzeichnis des Workspace, in dem sich dein Projekt befindet, z. B. das Stammverzeichnis eines Monorepos.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Stammverzeichnis des Workspace, in dem sich dein Projekt befindet, z. B. das Stammverzeichnis eines Monorepos."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

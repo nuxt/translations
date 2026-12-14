@@ -1,0 +1,14 @@
+{
+  "hash": "d584eb7e87327cde",
+  "source": "The {0}, with the parsed body on {1}. Set in {2} and {3}.",
+  "text": "Le {0}, avec le corps analysé dans {1}. Défini dans {2} et {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le {0}, avec le corps analysé dans {1}. Défini dans {2} et {3}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

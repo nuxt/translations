@@ -1,0 +1,14 @@
+{
+  "hash": "bff4a1170affa23b",
+  "source": "The function receives the value from the layer below, so it can also extend or filter it:",
+  "text": "Die Funktion erhält den Wert aus dem darunterliegenden Layer und kann ihn daher auch erweitern oder filtern:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Funktion erhält den Wert aus dem darunterliegenden Layer und kann ihn daher auch erweitern oder filtern:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "03aea0b42246c9d1",
+  "source": "When you don't pass {0}, {1} prefixes a relative path with your app's {2}, so {3} reaches your server route when the app is served from a sub-path. Absolute URLs and paths that already start with {4} are left as they are. Passing {5} turns this off for that call. The {6} prefix is added when the request is sent, so {7} stays {8} in interceptors.",
+  "text": "Wenn du {0} nicht übergibst, stellt {1} einem relativen Pfad die {2} deiner App voran, sodass {3} deine Server-Route erreicht, wenn die App unter einem Unterpfad ausgeliefert wird. Absolute URLs und Pfade, die bereits mit {4} beginnen, bleiben unverändert. Wenn du {5} übergibst, ist dies für diesen Aufruf deaktiviert. Das Präfix {6} wird erst beim Senden der Anfrage hinzugefügt, daher bleibt {7} in Interceptors {8}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du {0} nicht übergibst, stellt {1} einem relativen Pfad die {2} deiner App voran, sodass {3} deine Server-Route erreicht, wenn die App unter einem Unterpfad ausgeliefert wird. Absolute URLs und Pfade, die bereits mit {4} beginnen, bleiben unverändert. Wenn du {5} übergibst, ist dies für diesen Aufruf deaktiviert. Das Präfix {6} wird erst beim Senden der Anfrage hinzugefügt, daher bleibt {7} in Interceptors {8}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

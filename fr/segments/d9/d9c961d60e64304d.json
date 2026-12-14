@@ -1,0 +1,14 @@
+{
+  "hash": "d9c961d60e64304d",
+  "source": "Each line sets one option as {0}. Lines that are not {1} pairs, such as {2}, are ignored. A line like {3} is still read as a pair, setting a {4} key that Nuxt does not use.",
+  "text": "Chaque ligne définit une option sous la forme {0}. Les lignes qui ne sont pas des paires {1}, comme {2}, sont ignorées. Une ligne telle que {3} est tout de même lue comme une paire et définit une clé {4} que Nuxt n'utilise pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Chaque ligne définit une option sous la forme {0}. Les lignes qui ne sont pas des paires {1}, comme {2}, sont ignorées. Une ligne telle que {3} est tout de même lue comme une paire et définit une clé {4} que Nuxt n'utilise pas."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

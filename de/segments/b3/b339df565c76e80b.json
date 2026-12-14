@@ -1,0 +1,14 @@
+{
+  "hash": "b339df565c76e80b",
+  "source": "{0}: as above, except that GitLab projects can be nested in groups, so a directory is separated from the project path with {1}.",
+  "text": "{0}: wie oben, mit dem Unterschied, dass GitLab-Projekte in Gruppen verschachtelt sein können. Ein Verzeichnis wird daher mit {1} vom Projektpfad getrennt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: wie oben, mit dem Unterschied, dass GitLab-Projekte in Gruppen verschachtelt sein können. Ein Verzeichnis wird daher mit {1} vom Projektpfad getrennt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

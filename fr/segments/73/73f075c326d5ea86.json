@@ -1,0 +1,14 @@
+{
+  "hash": "73f075c326d5ea86",
+  "source": "How many times to retry a failed request. See {0}Retries{/0}.",
+  "text": "Nombre de nouvelles tentatives en cas d'échec d'une requête. Voir {0}Nouvelles tentatives{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nombre de nouvelles tentatives en cas d'échec d'une requête. Voir {0}Nouvelles tentatives{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

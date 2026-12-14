@@ -1,0 +1,14 @@
+{
+  "hash": "e0087c5b509c0c03",
+  "source": "The layer is then extracted into {0} in your project, or, if your project has no {1} directory, into {2} ({3} when that variable is set). Pin a tag or commit with {4} to make sure every build uses the same version of the layer.",
+  "text": "Le layer est ensuite extrait dans {0} dans votre projet ou, si votre projet n'a pas de répertoire {1}, dans {2} ({3} lorsque cette variable est définie). Épinglez un tag ou un commit avec {4} pour vous assurer que chaque build utilise la même version du layer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le layer est ensuite extrait dans {0} dans votre projet ou, si votre projet n'a pas de répertoire {1}, dans {2} ({3} lorsque cette variable est définie). Épinglez un tag ou un commit avec {4} pour vous assurer que chaque build utilise la même version du layer."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3dbf4ebbfc017d44",
+  "source": "Replace every log method, for tests.",
+  "text": "Remplace chaque méthode de log, pour les tests.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Remplace chaque méthode de log, pour les tests."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

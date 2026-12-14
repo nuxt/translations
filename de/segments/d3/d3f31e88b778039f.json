@@ -1,0 +1,14 @@
+{
+  "hash": "d3f31e88b778039f",
+  "source": "Fields applied to every message, such as {0} or {1}.",
+  "text": "Felder, die auf jede Meldung angewendet werden, z. B. {0} oder {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Felder, die auf jede Meldung angewendet werden, z. B. {0} oder {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

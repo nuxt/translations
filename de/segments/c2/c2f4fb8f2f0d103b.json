@@ -1,0 +1,14 @@
+{
+  "hash": "c2f4fb8f2f0d103b",
+  "source": "{0} is prepended to a string request, unless the request already starts with it.",
+  "text": "{0} wird einer String-Anfrage vorangestellt, es sei denn, die Anfrage beginnt bereits damit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} wird einer String-Anfrage vorangestellt, es sei denn, die Anfrage beginnt bereits damit."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

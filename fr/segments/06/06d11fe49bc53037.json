@@ -1,0 +1,14 @@
+{
+  "hash": "06d11fe49bc53037",
+  "source": "To extend a repository on a self-hosted instance, set one of these environment variables:",
+  "text": "Pour étendre un dépôt situé sur une instance auto-hébergée, définissez l'une de ces variables d'environnement :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour étendre un dépôt situé sur une instance auto-hébergée, définissez l'une de ces variables d'environnement :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

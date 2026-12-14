@@ -1,0 +1,14 @@
+{
+  "hash": "a108917027083179",
+  "source": "Prefix for a request path. Without it, Nuxt prefixes relative paths with {0}. See {1}Base URL{/1}.",
+  "text": "Préfixe d'un chemin de requête. Sans lui, Nuxt préfixe les chemins relatifs avec {0}. Voir {1}URL de base{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Préfixe d'un chemin de requête. Sans lui, Nuxt préfixe les chemins relatifs avec {0}. Voir {1}URL de base{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

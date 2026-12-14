@@ -1,0 +1,14 @@
+{
+  "hash": "f7a3382838115e65",
+  "source": "The underlying error, when the request failed without a response.",
+  "text": "Der zugrunde liegende Fehler, wenn die Anfrage ohne Antwort fehlgeschlagen ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der zugrunde liegende Fehler, wenn die Anfrage ohne Antwort fehlgeschlagen ist."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

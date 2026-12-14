@@ -1,0 +1,14 @@
+{
+  "hash": "ba8da30755480861",
+  "source": "Configuration merged over the layer's own {0}.",
+  "text": "Configuration fusionnée par-dessus le {0} propre au layer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Configuration fusionnée par-dessus le {0} propre au layer."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

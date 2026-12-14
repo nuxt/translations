@@ -1,0 +1,14 @@
+{
+  "hash": "ae490e565fd651d3",
+  "source": "**Plain objects** are merged key by key. Other objects, such as class instances, are treated like other values.",
+  "text": "**Einfache Objekte** (Plain Objects) werden Schlüssel für Schlüssel zusammengeführt. Andere Objekte, etwa Klasseninstanzen, werden wie sonstige Werte behandelt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Einfache Objekte** (Plain Objects) werden Schlüssel für Schlüssel zusammengeführt. Andere Objekte, etwa Klasseninstanzen, werden wie sonstige Werte behandelt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

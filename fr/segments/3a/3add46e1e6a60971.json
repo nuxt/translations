@@ -1,0 +1,14 @@
+{
+  "hash": "3add46e1e6a60971",
+  "source": "Nuxt merges the {0} of your project and of each layer into one configuration, following the {1}layer priority{/1} order. A layer that extends other layers is merged above them, so the full order is: overrides from the CLI or {2}, your project's {3}, your project's {4}, then each layer in priority order, each followed by the layers it extends.",
+  "text": "Nuxt fusionne le {0} de votre projet et de chaque layer en une seule configuration, en suivant l'ordre de {1}priorité des layers{/1}. Un layer qui en étend d'autres est fusionné au-dessus d'eux ; l'ordre complet est donc : les surcharges issues de la CLI ou de {2}, le {3} de votre projet, le {4} de votre projet, puis chaque layer par ordre de priorité, chacun suivi des layers qu'il étend.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt fusionne le {0} de votre projet et de chaque layer en une seule configuration, en suivant l'ordre de {1}priorité des layers{/1}. Un layer qui en étend d'autres est fusionné au-dessus d'eux ; l'ordre complet est donc : les surcharges issues de la CLI ou de {2}, le {3} de votre projet, le {4} de votre projet, puis chaque layer par ordre de priorité, chacun suivi des layers qu'il étend."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

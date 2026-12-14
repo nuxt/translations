@@ -1,0 +1,14 @@
+{
+  "hash": "6bb3d50eea390571",
+  "source": "**Values** are parsed as JSON where possible, so {0} and {1} become booleans, {2} becomes a number, and {3} becomes an object. {4}, {5}, {6} and {7} are recognized in any letter case, so {8} is also a boolean, and {9} and {10} become numbers. Anything else, such as {11} or {12}, is a string. Wrap a value in double quotes to keep it as a string, as in {13} or {14}.",
+  "text": "**Werte** werden nach Möglichkeit als JSON geparst. {0} und {1} werden somit zu booleschen Werten, {2} wird zu einer Zahl und {3} wird zu einem Objekt. {4}, {5}, {6} und {7} werden unabhängig von der Groß- und Kleinschreibung erkannt, sodass {8} ebenfalls ein boolescher Wert ist und {9} und {10} zu Zahlen werden. Alles andere, wie {11} oder {12}, ist ein String. Setze einen Wert in doppelte Anführungszeichen, damit er ein String bleibt, etwa bei {13} oder {14}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Werte** werden nach Möglichkeit als JSON geparst. {0} und {1} werden somit zu booleschen Werten, {2} wird zu einer Zahl und {3} wird zu einem Objekt. {4}, {5}, {6} und {7} werden unabhängig von der Groß- und Kleinschreibung erkannt, sodass {8} ebenfalls ein boolescher Wert ist und {9} und {10} zu Zahlen werden. Alles andere, wie {11} oder {12}, ist ein String. Setze einen Wert in doppelte Anführungszeichen, damit er ein String bleibt, etwa bei {13} oder {14}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

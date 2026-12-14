@@ -1,0 +1,14 @@
+{
+  "hash": "f3157c4b8c006703",
+  "source": "When an interceptor throws, the request rejects with that error.",
+  "text": "Lorsqu'un intercepteur lève une erreur, la requête est rejetée avec cette erreur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsqu'un intercepteur lève une erreur, la requête est rejetée avec cette erreur."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

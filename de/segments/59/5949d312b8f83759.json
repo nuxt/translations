@@ -1,0 +1,14 @@
+{
+  "hash": "5949d312b8f83759",
+  "source": "Nuxt merges the {0} files of {1}the layers{/1} of your application at runtime. Your project's {2} has the highest priority, followed by each layer in {3}layer priority{/3} order, then the {4} key of your {5}.",
+  "text": "Nuxt führt zur Laufzeit die {0}-Dateien der {1}Layer{/1} deiner Anwendung zusammen. Die {2} deines Projekts hat die höchste Priorität, gefolgt von jedem Layer in der Reihenfolge der {3}Layer-Priorität{/3} und schließlich dem Schlüssel {4} deiner {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt führt zur Laufzeit die {0}-Dateien der {1}Layer{/1} deiner Anwendung zusammen. Die {2} deines Projekts hat die höchste Priorität, gefolgt von jedem Layer in der Reihenfolge der {3}Layer-Priorität{/3} und schließlich dem Schlüssel {4} deiner {5}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

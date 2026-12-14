@@ -1,0 +1,14 @@
+{
+  "hash": "ab98fb86fc4968c0",
+  "source": "Whitespace around the key and the value is trimmed.",
+  "text": "Les espaces autour de la clé et de la valeur sont supprimés.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les espaces autour de la clé et de la valeur sont supprimés."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

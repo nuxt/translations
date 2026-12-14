@@ -1,0 +1,14 @@
+{
+  "hash": "19540d22f96706f1",
+  "source": "Called after {0} when the response status is {1} or {2}, unless {3} is set.",
+  "text": "Wird nach {0} aufgerufen, wenn der Antwortstatus {1} oder {2} ist, es sei denn, {3} ist gesetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird nach {0} aufgerufen, wenn der Antwortstatus {1} oder {2} ist, es sei denn, {3} ist gesetzt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

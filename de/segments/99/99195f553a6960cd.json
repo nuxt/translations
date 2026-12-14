@@ -1,0 +1,14 @@
+{
+  "hash": "99195f553a6960cd",
+  "source": "{0}, or exactly {1}, {2}, {3} or {4}",
+  "text": "{0} oder genau {1}, {2}, {3} oder {4}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} oder genau {1}, {2}, {3} oder {4}"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

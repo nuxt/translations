@@ -1,0 +1,14 @@
+{
+  "hash": "e7b3971f30cd24e9",
+  "source": "Unless you set {0}, the body is read according to the {1} of the response:",
+  "text": "Sauf si vous définissez {0}, le corps est lu selon le {1} de la réponse :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sauf si vous définissez {0}, le corps est lu selon le {1} de la réponse :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

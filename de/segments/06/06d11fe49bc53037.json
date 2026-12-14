@@ -1,0 +1,14 @@
+{
+  "hash": "06d11fe49bc53037",
+  "source": "To extend a repository on a self-hosted instance, set one of these environment variables:",
+  "text": "Um ein Repository auf einer selbst gehosteten Instanz zu erweitern, setze eine dieser Umgebungsvariablen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um ein Repository auf einer selbst gehosteten Instanz zu erweitern, setze eine dieser Umgebungsvariablen:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

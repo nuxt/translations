@@ -1,0 +1,14 @@
+{
+  "hash": "d11bbc6c653c504d",
+  "source": "A {0} file in a {1}layer{/1} is not read, unless the layer's directory is also one of the locations above.",
+  "text": "Eine {0}-Datei in einem {1}Layer{/1} wird nicht gelesen, es sei denn, das Verzeichnis des Layers ist ebenfalls einer der oben genannten Speicherorte.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine {0}-Datei in einem {1}Layer{/1} wird nicht gelesen, es sei denn, das Verzeichnis des Layers ist ebenfalls einer der oben genannten Speicherorte."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

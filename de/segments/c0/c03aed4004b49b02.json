@@ -1,0 +1,14 @@
+{
+  "hash": "c03aed4004b49b02",
+  "source": "Returns a new logger with {0} appended to the current tag, such as {1}.",
+  "text": "Gibt einen neuen Logger zurück, bei dem {0} an das aktuelle Tag angehängt wird, z. B. {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gibt einen neuen Logger zurück, bei dem {0} an das aktuelle Tag angehängt wird, z. B. {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

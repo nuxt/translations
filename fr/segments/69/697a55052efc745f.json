@@ -1,0 +1,14 @@
+{
+  "hash": "697a55052efc745f",
+  "source": "**Arrays** are concatenated, with the entries of higher-priority files first.",
+  "text": "Les **tableaux** sont concaténés, les entrées des fichiers de priorité supérieure venant en premier.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **tableaux** sont concaténés, les entrées des fichiers de priorité supérieure venant en premier."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

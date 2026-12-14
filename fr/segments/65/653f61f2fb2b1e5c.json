@@ -1,0 +1,14 @@
+{
+  "hash": "653f61f2fb2b1e5c",
+  "source": "Stream for {0}, {1} and other non-error output.",
+  "text": "Flux pour {0}, {1} et les autres sorties hors erreurs.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Flux pour {0}, {1} et les autres sorties hors erreurs."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

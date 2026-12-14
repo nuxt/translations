@@ -1,0 +1,14 @@
+{
+  "hash": "c19633fa5493e9ff",
+  "source": "Any other string is resolved as a local path or an installed package (see {0}npm Package{/0}).",
+  "text": "Toute autre chaîne est résolue comme un chemin local ou un package installé (voir {0}Package npm{/0}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Toute autre chaîne est résolue comme un chemin local ou un package installé (voir {0}Package npm{/0})."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

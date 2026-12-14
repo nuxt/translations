@@ -1,0 +1,14 @@
+{
+  "hash": "bdcc0c557402f59b",
+  "source": "For {0}, {1}, {2} and {3} requests, a plain object, an array or an object with a {4} method is serialized with {5}. {6} then sets the {7} and {8} headers to {9}, unless you have set them yourself. If you set {10} to {11}, an object is encoded as form fields instead. The method is read from the {12} option, so when you pass a {13} object, also pass {14} for the body to be serialized.",
+  "text": "Bei {0}-, {1}-, {2}- und {3}-Anfragen wird ein einfaches Objekt, ein Array oder ein Objekt mit einer {4}-Methode mit {5} serialisiert. {6} setzt anschließend die Header {7} und {8} auf {9}, sofern du sie nicht selbst gesetzt hast. Setzt du {10} auf {11}, wird ein Objekt stattdessen als Formularfelder kodiert. Die Methode wird aus der Option {12} gelesen. Wenn du also ein {13}-Objekt übergibst, übergib auch {14}, damit der Körper serialisiert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bei {0}-, {1}-, {2}- und {3}-Anfragen wird ein einfaches Objekt, ein Array oder ein Objekt mit einer {4}-Methode mit {5} serialisiert. {6} setzt anschließend die Header {7} und {8} auf {9}, sofern du sie nicht selbst gesetzt hast. Setzt du {10} auf {11}, wird ein Objekt stattdessen als Formularfelder kodiert. Die Methode wird aus der Option {12} gelesen. Wenn du also ein {13}-Objekt übergibst, übergib auch {14}, damit der Körper serialisiert wird."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

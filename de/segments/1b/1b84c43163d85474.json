@@ -1,0 +1,14 @@
+{
+  "hash": "1b84c43163d85474",
+  "source": "Then call {0} wherever you need it.",
+  "text": "Rufe dann {0} überall auf, wo du es brauchst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Rufe dann {0} überall auf, wo du es brauchst."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

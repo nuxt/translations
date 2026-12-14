@@ -1,0 +1,14 @@
+{
+  "hash": "ec8858eaec11a9df",
+  "source": "Your app can read {0}. It holds the {1} value (or an {2} set in {3}), or else {4} in development mode and {5} otherwise, so it can differ from the environment used for overrides. For example, with {6} and no flag, {7} applies while {8} is {9} or {10}.",
+  "text": "Votre application peut lire {0}. Il contient la valeur de {1} (ou un {2} défini dans {3}), sinon {4} en mode développement et {5} dans le cas contraire, il peut donc différer de l'environnement utilisé pour les surcharges. Par exemple, avec {6} et sans drapeau, {7} s'applique alors que {8} vaut {9} ou {10}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Votre application peut lire {0}. Il contient la valeur de {1} (ou un {2} défini dans {3}), sinon {4} en mode développement et {5} dans le cas contraire, il peut donc différer de l'environnement utilisé pour les surcharges. Par exemple, avec {6} et sans drapeau, {7} s'applique alors que {8} vaut {9} ou {10}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

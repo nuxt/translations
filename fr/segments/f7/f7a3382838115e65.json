@@ -1,0 +1,14 @@
+{
+  "hash": "f7a3382838115e65",
+  "source": "The underlying error, when the request failed without a response.",
+  "text": "L'erreur sous-jacente, lorsque la requête a échoué sans réponse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'erreur sous-jacente, lorsque la requête a échoué sans réponse."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

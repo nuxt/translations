@@ -1,0 +1,14 @@
+{
+  "hash": "5e96d5dee82774a6",
+  "source": "When you set {0} to anything other than {1}, name the result type yourself:",
+  "text": "Lorsque vous définissez {0} sur une valeur autre que {1}, indiquez vous-même le type du résultat :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque vous définissez {0} sur une valeur autre que {1}, indiquez vous-même le type du résultat :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

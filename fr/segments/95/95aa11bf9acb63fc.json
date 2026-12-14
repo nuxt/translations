@@ -1,0 +1,14 @@
+{
+  "hash": "95aa11bf9acb63fc",
+  "source": "Called before the request is sent. See {0}Interceptors{/0}.",
+  "text": "Appelée avant l'envoi de la requête. Voir {0}Intercepteurs{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelée avant l'envoi de la requête. Voir {0}Intercepteurs{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

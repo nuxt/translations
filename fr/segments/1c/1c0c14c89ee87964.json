@@ -1,0 +1,14 @@
+{
+  "hash": "1c0c14c89ee87964",
+  "source": "{0} returns a new {1} with default options. Headers and query parameters from a call are merged over the defaults, key by key. Any other option set on a call, including an interceptor, replaces the default.",
+  "text": "{0} renvoie une nouvelle {1} avec des options par défaut. Les en-têtes et les paramètres de requête d'un appel sont fusionnés par-dessus les valeurs par défaut, clé par clé. Toute autre option définie lors d'un appel, y compris un intercepteur, remplace la valeur par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} renvoie une nouvelle {1} avec des options par défaut. Les en-têtes et les paramètres de requête d'un appel sont fusionnés par-dessus les valeurs par défaut, clé par clé. Toute autre option définie lors d'un appel, y compris un intercepteur, remplace la valeur par défaut."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

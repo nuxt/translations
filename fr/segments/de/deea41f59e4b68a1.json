@@ -1,0 +1,14 @@
+{
+  "hash": "deea41f59e4b68a1",
+  "source": "Formatting of the default reporter: {0}, {1} (show a timestamp), {2}, {3} and {4}.",
+  "text": "Mise en forme du reporter par défaut : {0}, {1} (affiche un horodatage), {2}, {3} et {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mise en forme du reporter par défaut : {0}, {1} (affiche un horodatage), {2}, {3} et {4}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

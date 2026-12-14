@@ -1,0 +1,14 @@
+{
+  "hash": "8c25d5f72b091add",
+  "source": "The logger has one method per log type. Each takes a message and any extra values, which are formatted like {0} arguments. An {1} is printed with its stack trace.",
+  "text": "Le logger dispose d'une méthode par type de log. Chacune accepte un message et des valeurs supplémentaires, qui sont formatées comme les arguments de {0}. Une {1} est affichée avec sa pile d'appels.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le logger dispose d'une méthode par type de log. Chacune accepte un message et des valeurs supplémentaires, qui sont formatées comme les arguments de {0}. Une {1} est affichée avec sa pile d'appels."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

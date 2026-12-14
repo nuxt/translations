@@ -1,0 +1,14 @@
+{
+  "hash": "05dd20bd7e7c8fea",
+  "source": "Compared to the native {0}, {1} serializes JSON request bodies, parses the response body, throws on {2} and {3} responses, and retries failed requests.",
+  "text": "Par rapport au {0} natif, {1} sérialise le corps JSON des requêtes, analyse le corps de la réponse, lève une erreur pour les réponses {2} et {3}, et relance les requêtes échouées.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par rapport au {0} natif, {1} sérialise le corps JSON des requêtes, analyse le corps de la réponse, lève une erreur pour les réponses {2} et {3}, et relance les requêtes échouées."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

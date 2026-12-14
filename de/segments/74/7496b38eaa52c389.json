@@ -1,0 +1,14 @@
+{
+  "hash": "7496b38eaa52c389",
+  "source": "Delay in milliseconds before each retry.",
+  "text": "Verzögerung in Millisekunden vor jedem Wiederholungsversuch.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verzögerung in Millisekunden vor jedem Wiederholungsversuch."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

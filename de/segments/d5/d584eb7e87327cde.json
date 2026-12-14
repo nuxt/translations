@@ -1,0 +1,14 @@
+{
+  "hash": "d584eb7e87327cde",
+  "source": "The {0}, with the parsed body on {1}. Set in {2} and {3}.",
+  "text": "Die {0} mit dem geparsten Body in {1}. Wird in {2} und {3} gesetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0} mit dem geparsten Body in {1}. Wird in {2} und {3} gesetzt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

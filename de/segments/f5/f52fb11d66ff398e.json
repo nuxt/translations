@@ -1,0 +1,14 @@
+{
+  "hash": "f52fb11d66ff398e",
+  "source": "**Functions** let a higher-priority file decide the value itself. When a key holds a function and a lower-priority file sets the same key, the function is called with the value from the next file down that sets the key (which can be {0}), and its return value is used. Files further down are then merged into that result with the rules above, so with more than one layer below, an array returned by the function still gets their entries appended. If no lower-priority file sets the key, the function itself becomes the value. Functions only work in {1} files: the {2} key of {3} is serialized to JSON, which drops them.",
+  "text": "**Funktionen** lassen eine Datei mit höherer Priorität den Wert selbst bestimmen. Enthält ein Schlüssel eine Funktion und setzt eine Datei mit niedrigerer Priorität denselben Schlüssel, wird die Funktion mit dem Wert aus der nächsten darunterliegenden Datei aufgerufen, die den Schlüssel setzt (dieser kann {0} sein), und ihr Rückgabewert wird verwendet. Die weiter unten liegenden Dateien werden anschließend nach den oben genannten Regeln in dieses Ergebnis zusammengeführt. Liegt also mehr als ein Layer darunter, werden an ein von der Funktion zurückgegebenes Array trotzdem deren Einträge angehängt. Setzt keine Datei mit niedrigerer Priorität den Schlüssel, wird die Funktion selbst zum Wert. Funktionen funktionieren nur in {1}-Dateien: Der Schlüssel {2} von {3} wird als JSON serialisiert, wodurch sie verloren gehen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Funktionen** lassen eine Datei mit höherer Priorität den Wert selbst bestimmen. Enthält ein Schlüssel eine Funktion und setzt eine Datei mit niedrigerer Priorität denselben Schlüssel, wird die Funktion mit dem Wert aus der nächsten darunterliegenden Datei aufgerufen, die den Schlüssel setzt (dieser kann {0} sein), und ihr Rückgabewert wird verwendet. Die weiter unten liegenden Dateien werden anschließend nach den oben genannten Regeln in dieses Ergebnis zusammengeführt. Liegt also mehr als ein Layer darunter, werden an ein von der Funktion zurückgegebenes Array trotzdem deren Einträge angehängt. Setzt keine Datei mit niedrigerer Priorität den Schlüssel, wird die Funktion selbst zum Wert. Funktionen funktionieren nur in {1}-Dateien: Der Schlüssel {2} von {3} wird als JSON serialisiert, wodurch sie verloren gehen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

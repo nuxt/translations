@@ -1,0 +1,14 @@
+{
+  "hash": "1cc4e12f6016e3b4",
+  "source": "GitLab Remote Source within /base directory of a project in a subgroup",
+  "text": "Source distante GitLab dans le répertoire /base d'un projet situé dans un sous-groupe",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Source distante GitLab dans le répertoire /base d'un projet situé dans un sous-groupe"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

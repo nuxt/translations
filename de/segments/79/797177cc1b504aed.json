@@ -1,0 +1,14 @@
+{
+  "hash": "797177cc1b504aed",
+  "source": "Fields applied to the messages of one log type, such as the {0} of {1}.",
+  "text": "Felder, die auf die Meldungen eines Protokolltyps angewendet werden, z. B. das {0} von {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Felder, die auf die Meldungen eines Protokolltyps angewendet werden, z. B. das {0} von {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

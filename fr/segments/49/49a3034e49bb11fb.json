@@ -1,0 +1,14 @@
+{
+  "hash": "49a3034e49bb11fb",
+  "source": "{0}: the API URL of a GitHub Enterprise Server instance, such as {1}. Defaults to {2}.",
+  "text": "{0} : l'URL de l'API d'une instance GitHub Enterprise Server, par exemple {1}. La valeur par défaut est {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : l'URL de l'API d'une instance GitHub Enterprise Server, par exemple {1}. La valeur par défaut est {2}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

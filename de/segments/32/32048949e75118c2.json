@@ -1,0 +1,14 @@
+{
+  "hash": "32048949e75118c2",
+  "source": "{0} accepts every option of the native {1}, such as {2}, {3} or {4}, plus the following:",
+  "text": "{0} akzeptiert alle Optionen des nativen {1}, wie {2}, {3} oder {4}, sowie die folgenden:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} akzeptiert alle Optionen des nativen {1}, wie {2}, {3} oder {4}, sowie die folgenden:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1db122ad17047146",
+  "source": "The environment name comes from the {0} flag of the Nuxt CLI, such as {1}. Without the flag, it is the value of {2}, which {3} sets to {4} and {5} sets to {6}. Only one environment is active at a time, so {7} applies {8} but not {9}.",
+  "text": "Der Umgebungsname stammt vom Flag {0} der Nuxt-Kommandozeilenschnittstelle, z. B. {1}. Ohne das Flag ist es der Wert von {2}, den {3} auf {4} und {5} auf {6} setzt. Es ist immer nur eine Umgebung aktiv, daher gilt bei {7} {8}, aber nicht {9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Umgebungsname stammt vom Flag {0} der Nuxt-Kommandozeilenschnittstelle, z. B. {1}. Ohne das Flag ist es der Wert von {2}, den {3} auf {4} und {5} auf {6} setzt. Es ist immer nur eine Umgebung aktiv, daher gilt bei {7} {8}, aber nicht {9}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

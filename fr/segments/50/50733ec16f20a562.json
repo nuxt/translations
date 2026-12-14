@@ -1,0 +1,14 @@
+{
+  "hash": "50733ec16f20a562",
+  "source": "Your home directory: {0}.",
+  "text": "Votre répertoire personnel : {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Votre répertoire personnel : {0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

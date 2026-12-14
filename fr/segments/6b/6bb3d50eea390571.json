@@ -1,0 +1,14 @@
+{
+  "hash": "6bb3d50eea390571",
+  "source": "**Values** are parsed as JSON where possible, so {0} and {1} become booleans, {2} becomes a number, and {3} becomes an object. {4}, {5}, {6} and {7} are recognized in any letter case, so {8} is also a boolean, and {9} and {10} become numbers. Anything else, such as {11} or {12}, is a string. Wrap a value in double quotes to keep it as a string, as in {13} or {14}.",
+  "text": "Les **valeurs** sont interprétées comme du JSON lorsque c'est possible : {0} et {1} deviennent des booléens, {2} devient un nombre et {3} devient un objet. {4}, {5}, {6} et {7} sont reconnus quelle que soit la casse, donc {8} est aussi un booléen, et {9} et {10} deviennent des nombres. Tout le reste, comme {11} ou {12}, est une chaîne de caractères. Entourez une valeur de guillemets doubles pour la conserver comme chaîne, comme dans {13} ou {14}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **valeurs** sont interprétées comme du JSON lorsque c'est possible : {0} et {1} deviennent des booléens, {2} devient un nombre et {3} devient un objet. {4}, {5}, {6} et {7} sont reconnus quelle que soit la casse, donc {8} est aussi un booléen, et {9} et {10} deviennent des nombres. Tout le reste, comme {11} ou {12}, est une chaîne de caractères. Entourez une valeur de guillemets doubles pour la conserver comme chaîne, comme dans {13} ou {14}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

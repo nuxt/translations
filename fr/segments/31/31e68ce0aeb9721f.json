@@ -1,0 +1,14 @@
+{
+  "hash": "31e68ce0aeb9721f",
+  "source": "**Arrays** are built by repeating a key ending in {0}. Each line adds one entry, in order. An array value on such a line adds each of its items as a separate entry, so to add a module with options, set the whole array instead: {1}.",
+  "text": "Les **tableaux** sont construits en répétant une clé se terminant par {0}. Chaque ligne ajoute une entrée, dans l'ordre. Une valeur de type tableau sur une telle ligne ajoute chacun de ses éléments comme une entrée distincte ; pour ajouter un module avec des options, définissez plutôt le tableau entier : {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **tableaux** sont construits en répétant une clé se terminant par {0}. Chaque ligne ajoute une entrée, dans l'ordre. Une valeur de type tableau sur une telle ligne ajoute chacun de ses éléments comme une entrée distincte ; pour ajouter un module avec des options, définissez plutôt le tableau entier : {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

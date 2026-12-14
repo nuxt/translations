@@ -1,0 +1,14 @@
+{
+  "hash": "7e982c409e7d5f38",
+  "source": "{0} takes an object keyed by environment name, so you can define overrides for any environment, such as {1}.",
+  "text": "{0} accepte un objet indexé par nom d'environnement, ce qui vous permet de définir des surcharges pour n'importe quel environnement, comme {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} accepte un objet indexé par nom d'environnement, ce qui vous permet de définir des surcharges pour n'importe quel environnement, comme {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

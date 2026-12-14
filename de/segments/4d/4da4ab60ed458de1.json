@@ -1,0 +1,14 @@
+{
+  "hash": "4da4ab60ed458de1",
+  "source": "**{0}**: Logger options, applied on top of the options of the shared logger.",
+  "text": "**{0}**: Logger-Optionen, die zusätzlich zu den Optionen des gemeinsam genutzten Loggers angewendet werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}**: Logger-Optionen, die zusätzlich zu den Optionen des gemeinsam genutzten Loggers angewendet werden."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

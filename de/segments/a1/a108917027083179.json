@@ -1,0 +1,14 @@
+{
+  "hash": "a108917027083179",
+  "source": "Prefix for a request path. Without it, Nuxt prefixes relative paths with {0}. See {1}Base URL{/1}.",
+  "text": "Präfix für einen Anfragepfad. Ohne diese Option stellt Nuxt relativen Pfaden {0} voran. Siehe {1}Basis-URL{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Präfix für einen Anfragepfad. Ohne diese Option stellt Nuxt relativen Pfaden {0} voran. Siehe {1}Basis-URL{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

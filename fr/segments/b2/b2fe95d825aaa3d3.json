@@ -1,0 +1,14 @@
+{
+  "hash": "b2fe95d825aaa3d3",
+  "source": "The {0} option is not part of the types. Use {1} instead.",
+  "text": "L'option {0} ne fait pas partie des types. Utilisez {1} à la place.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option {0} ne fait pas partie des types. Utilisez {1} à la place."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

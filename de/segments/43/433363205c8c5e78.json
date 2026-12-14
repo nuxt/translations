@@ -1,0 +1,14 @@
+{
+  "hash": "433363205c8c5e78",
+  "source": "If the response body cannot be parsed, such as invalid JSON with a JSON {0}, {1} rejects with the parsing error (for example a {2}) instead. That error is not retried, and {3} and {4} are not called.",
+  "text": "Wenn der Body der Antwort nicht geparst werden kann, etwa bei ungültigem JSON mit einem JSON-{0}, wird {1} stattdessen mit dem Parsing-Fehler abgelehnt (zum Beispiel einem {2}). Dieser Fehler wird nicht wiederholt, und {3} und {4} werden nicht aufgerufen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn der Body der Antwort nicht geparst werden kann, etwa bei ungültigem JSON mit einem JSON-{0}, wird {1} stattdessen mit dem Parsing-Fehler abgelehnt (zum Beispiel einem {2}). Dieser Fehler wird nicht wiederholt, und {3} und {4} werden nicht aufgerufen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

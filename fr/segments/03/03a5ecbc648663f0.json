@@ -1,0 +1,14 @@
+{
+  "hash": "03a5ecbc648663f0",
+  "source": "Query parameters added to the URL. A single value replaces the same key already in the URL, an array adds one entry per item and keeps the entries already there, and {0} removes the key. Objects are JSON-encoded.",
+  "text": "Paramètres de requête ajoutés à l'URL. Une valeur unique remplace la même clé déjà présente dans l'URL, un tableau ajoute une entrée par élément et conserve les entrées déjà présentes, et {0} supprime la clé. Les objets sont encodés en JSON.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Paramètres de requête ajoutés à l'URL. Une valeur unique remplace la même clé déjà présente dans l'URL, un tableau ajoute une entrée par élément et conserve les entrées déjà présentes, et {0} supprime la clé. Les objets sont encodés en JSON."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

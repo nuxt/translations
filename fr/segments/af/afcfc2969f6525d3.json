@@ -1,0 +1,14 @@
+{
+  "hash": "afcfc2969f6525d3",
+  "source": "Use a function to replace an array or object instead of merging with it:",
+  "text": "Utilisez une fonction pour remplacer un tableau ou un objet au lieu de le fusionner :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez une fonction pour remplacer un tableau ou un objet au lieu de le fusionner :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

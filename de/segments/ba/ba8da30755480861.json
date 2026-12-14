@@ -1,0 +1,14 @@
+{
+  "hash": "ba8da30755480861",
+  "source": "Configuration merged over the layer's own {0}.",
+  "text": "Konfiguration, die über die {0} des Layers gemischt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Konfiguration, die über die {0} des Layers gemischt wird."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

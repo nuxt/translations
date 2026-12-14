@@ -1,0 +1,14 @@
+{
+  "hash": "5a74925576885302",
+  "source": "{0} takes the same arguments as {1} but resolves to the {2} itself, with the parsed body on {3}. Use it to read response headers or the status.",
+  "text": "{0} akzeptiert dieselben Argumente wie {1}, wird aber mit der {2} selbst aufgelöst, wobei der geparste Body in {3} liegt. Verwende es, um Header der Antwort oder den Status zu lesen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} akzeptiert dieselben Argumente wie {1}, wird aber mit der {2} selbst aufgelöst, wobei der geparste Body in {3} liegt. Verwende es, um Header der Antwort oder den Status zu lesen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

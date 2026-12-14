@@ -1,0 +1,14 @@
+{
+  "hash": "29d23fc55ba97b39",
+  "source": "An {0} or {1} URL of a {2} archive. The top-level directory of the archive is removed when it is extracted, as with the archives GitHub generates for a repository.",
+  "text": "Une URL {0} ou {1} d'une archive {2}. Le répertoire de premier niveau de l'archive est supprimé lors de l'extraction, comme pour les archives que GitHub génère pour un dépôt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une URL {0} ou {1} d'une archive {2}. Le répertoire de premier niveau de l'archive est supprimé lors de l'extraction, comme pour les archives que GitHub génère pour un dépôt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

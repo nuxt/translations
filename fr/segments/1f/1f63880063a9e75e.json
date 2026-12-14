@@ -1,0 +1,15 @@
+{
+  "hash": "1f63880063a9e75e",
+  "source": "If you're authoring layers, you can also use the {0} key to provide metadata that you or the consumers of your layer might use. Its {1} creates a {2}named layer alias{/2}. {3} is removed from the config before it is merged.",
+  "text": "Si vous créez des layers (couches), vous pouvez également utiliser la clé {0} pour fournir des métadonnées que vous ou les utilisateurs de votre layer pourrez exploiter. Son {1} crée un {2}alias de layer nommé{/2}. {3} est supprimé de la configuration avant sa fusion.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a5b3f4d6aae4b923",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si vous créez des layers (couches), vous pouvez également utiliser la clé {0} pour fournir des métadonnées que vous ou les utilisateurs de votre layer pourrez exploiter. Son {1} crée un {2}alias de layer nommé{/2}. {3} est supprimé de la configuration avant sa fusion."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

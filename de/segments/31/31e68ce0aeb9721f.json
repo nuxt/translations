@@ -1,0 +1,14 @@
+{
+  "hash": "31e68ce0aeb9721f",
+  "source": "**Arrays** are built by repeating a key ending in {0}. Each line adds one entry, in order. An array value on such a line adds each of its items as a separate entry, so to add a module with options, set the whole array instead: {1}.",
+  "text": "**Arrays** entstehen, indem du einen Schlüssel wiederholst, der auf {0} endet. Jede Zeile fügt der Reihe nach einen Eintrag hinzu. Steht in einer solchen Zeile ein Array als Wert, wird jedes seiner Elemente als eigener Eintrag hinzugefügt. Um ein Modul mit Optionen hinzuzufügen, setze stattdessen das gesamte Array: {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Arrays** entstehen, indem du einen Schlüssel wiederholst, der auf {0} endet. Jede Zeile fügt der Reihe nach einen Eintrag hinzu. Steht in einer solchen Zeile ein Array als Wert, wird jedes seiner Elemente als eigener Eintrag hinzugefügt. Um ein Modul mit Optionen hinzuzufügen, setze stattdessen das gesamte Array: {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

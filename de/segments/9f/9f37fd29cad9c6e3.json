@@ -1,0 +1,14 @@
+{
+  "hash": "9f37fd29cad9c6e3",
+  "source": "Each retry runs the full request again, including the interceptors, starting from the URL of the previous attempt. An array that {0} adds to {1} therefore gets its entries added again on each retry, so set single values there. Retries reuse the {2} of the first attempt, so once a request has timed out or been aborted, the remaining retries fail immediately.",
+  "text": "Jeder Wiederholungsversuch führt die gesamte Anfrage erneut aus, einschließlich der Interceptors, und beginnt mit der URL des vorherigen Versuchs. Ein Array, dem {0} etwas zu {1} hinzufügt, erhält seine Einträge daher bei jedem Wiederholungsversuch erneut. Setze dort deshalb einzelne Werte. Wiederholungsversuche verwenden das {2} des ersten Versuchs. Sobald eine Anfrage also ein Timeout erreicht hat oder abgebrochen wurde, schlagen die übrigen Wiederholungsversuche sofort fehl.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Wiederholungsversuch führt die gesamte Anfrage erneut aus, einschließlich der Interceptors, und beginnt mit der URL des vorherigen Versuchs. Ein Array, dem {0} etwas zu {1} hinzufügt, erhält seine Einträge daher bei jedem Wiederholungsversuch erneut. Setze dort deshalb einzelne Werte. Wiederholungsversuche verwenden das {2} des ersten Versuchs. Sobald eine Anfrage also ein Timeout erreicht hat oder abgebrochen wurde, schlagen die übrigen Wiederholungsversuche sofort fehl."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

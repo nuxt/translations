@@ -1,0 +1,14 @@
+{
+  "hash": "f2f01d0b038f59f0",
+  "source": "{0} (or the shorter {1} prefix), {2}: a repository, optionally a directory within it, at a branch, tag or commit. Without a {3}, the {4} branch is used.",
+  "text": "{0} (ou le préfixe plus court {1}), {2} : un dépôt, éventuellement un répertoire qu'il contient, à une branche, un tag ou un commit donné. Sans {3}, la branche {4} est utilisée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (ou le préfixe plus court {1}), {2} : un dépôt, éventuellement un répertoire qu'il contient, à une branche, un tag ou un commit donné. Sans {3}, la branche {4} est utilisée."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a3bc1927c4a66e2b",
+  "source": "Resolve with the parsed body instead of throwing on a {0} or {1} response.",
+  "text": "Se résout avec le corps analysé au lieu de lever une erreur pour une réponse {0} ou {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Se résout avec le corps analysé au lieu de lever une erreur pour une réponse {0} ou {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

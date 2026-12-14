@@ -1,0 +1,14 @@
+{
+  "hash": "bf52208eac96e135",
+  "source": "**{0}**: A tag to label all log messages with, displayed on the right near the timestamp. Without a tag, {1} returns Nuxt's shared logger and ignores {2}. With a tag, it returns a new logger that inherits the options of the shared logger.",
+  "text": "**{0}**: Ein Tag, mit dem alle Protokollmeldungen gekennzeichnet werden. Es wird rechts neben dem Zeitstempel angezeigt. Ohne Tag gibt {1} den gemeinsam genutzten Logger von Nuxt zurück und ignoriert {2}. Mit Tag gibt es einen neuen Logger zurück, der die Optionen des gemeinsam genutzten Loggers erbt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}**: Ein Tag, mit dem alle Protokollmeldungen gekennzeichnet werden. Es wird rechts neben dem Zeitstempel angezeigt. Ohne Tag gibt {1} den gemeinsam genutzten Logger von Nuxt zurück und ignoriert {2}. Mit Tag gibt es einen neuen Logger zurück, der die Optionen des gemeinsam genutzten Loggers erbt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

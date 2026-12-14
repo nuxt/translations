@@ -1,0 +1,14 @@
+{
+  "hash": "6e3ab0061debda38",
+  "source": "How to read the response body. See {0}Response Body{/0}.",
+  "text": "Wie der Antwortkörper gelesen wird. Siehe {0}Antwortkörper{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wie der Antwortkörper gelesen wird. Siehe {0}Antwortkörper{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "7a8dd39b4510ddb3",
+  "source": "The current level. Assign to it to change what is printed.",
+  "text": "Die aktuelle Ebene. Weise ihr einen Wert zu, um zu ändern, was ausgegeben wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die aktuelle Ebene. Weise ihr einen Wert zu, um zu ändern, was ausgegeben wird."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

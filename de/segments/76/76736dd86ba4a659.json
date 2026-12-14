@@ -1,0 +1,14 @@
+{
+  "hash": "76736dd86ba4a659",
+  "source": "Token sent as a {0} authorization header when downloading the layer, for a private repository or archive. The {1} environment variable takes precedence over it.",
+  "text": "Token, das beim Herunterladen des Layers für ein privates Repository oder Archiv als {0}-Autorisierungs-Header gesendet wird. Die Umgebungsvariable {1} hat Vorrang.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Token, das beim Herunterladen des Layers für ein privates Repository oder Archiv als {0}-Autorisierungs-Header gesendet wird. Die Umgebungsvariable {1} hat Vorrang."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

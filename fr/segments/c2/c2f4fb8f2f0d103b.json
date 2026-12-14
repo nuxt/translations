@@ -1,0 +1,14 @@
+{
+  "hash": "c2f4fb8f2f0d103b",
+  "source": "{0} is prepended to a string request, unless the request already starts with it.",
+  "text": "{0} est ajouté au début d'une requête de type chaîne, sauf si la requête commence déjà par cette valeur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est ajouté au début d'une requête de type chaîne, sauf si la requête commence déjà par cette valeur."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "924345bdb0f2cd54",
+  "source": "Environment overrides such as {0} are applied within each layer before the layers are merged. See {1}Environment Overrides{/1}.",
+  "text": "Les surcharges d'environnement telles que {0} sont appliquées au sein de chaque layer avant la fusion des layers. Voir {1}Surcharges d'environnement{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les surcharges d'environnement telles que {0} sont appliquées au sein de chaque layer avant la fusion des layers. Voir {1}Surcharges d'environnement{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

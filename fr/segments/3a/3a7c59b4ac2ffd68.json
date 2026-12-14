@@ -1,0 +1,14 @@
+{
+  "hash": "3a7c59b4ac2ffd68",
+  "source": "Buffer messages, then print them.",
+  "text": "Met les messages en mémoire tampon, puis les affiche.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Met les messages en mémoire tampon, puis les affiche."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

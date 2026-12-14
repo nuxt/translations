@@ -1,0 +1,14 @@
+{
+  "hash": "dcc3f394e3ef9e65",
+  "source": "Route {0} calls through the logger, and undo it.",
+  "text": "Redirige les appels de {0} vers le logger, et annule cette redirection.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Redirige les appels de {0} vers le logger, et annule cette redirection."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

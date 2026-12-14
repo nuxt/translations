@@ -1,0 +1,14 @@
+{
+  "hash": "c691b9c93e319918",
+  "source": "Your user config directory: {0} when {1} is set, otherwise {2}.",
+  "text": "Dein Konfigurationsverzeichnis: {0}, wenn {1} gesetzt ist, andernfalls {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dein Konfigurationsverzeichnis: {0}, wenn {1} gesetzt ist, andernfalls {2}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

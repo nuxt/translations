@@ -1,0 +1,14 @@
+{
+  "hash": "7f5ed9b0b6b5520f",
+  "source": "By default, {0} and other methods without a payload are retried once. {1}, {2}, {3} and {4} are not retried, so a request with side effects is not sent twice. The default is based on the {5} option only, so when you pass a {6} object, also pass {7} or {8}. Set {9} to opt in or out. Only opt in for a request that is safe to send twice, such as a {10} that sets a value:",
+  "text": "Standardmäßig werden {0} und andere Methoden ohne Payload einmal wiederholt. {1}, {2}, {3} und {4} werden nicht wiederholt, damit eine Anfrage mit Nebenwirkungen nicht zweimal gesendet wird. Der Standardwert basiert nur auf der Option {5}. Wenn du also ein {6}-Objekt übergibst, übergib auch {7} oder {8}. Mit {9} legst du fest, ob wiederholt wird oder nicht. Aktiviere Wiederholungen nur für eine Anfrage, die gefahrlos zweimal gesendet werden kann, etwa ein {10}, der einen Wert setzt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig werden {0} und andere Methoden ohne Payload einmal wiederholt. {1}, {2}, {3} und {4} werden nicht wiederholt, damit eine Anfrage mit Nebenwirkungen nicht zweimal gesendet wird. Der Standardwert basiert nur auf der Option {5}. Wenn du also ein {6}-Objekt übergibst, übergib auch {7} oder {8}. Mit {9} legst du fest, ob wiederholt wird oder nicht. Aktiviere Wiederholungen nur für eine Anfrage, die gefahrlos zweimal gesendet werden kann, etwa ein {10}, der einen Wert setzt:"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

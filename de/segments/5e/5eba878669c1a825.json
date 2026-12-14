@@ -1,0 +1,14 @@
+{
+  "hash": "5eba878669c1a825",
+  "source": "The error the request failed with. Set in {0}.",
+  "text": "Der Fehler, mit dem die Anfrage fehlgeschlagen ist. Wird in {0} gesetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Fehler, mit dem die Anfrage fehlgeschlagen ist. Wird in {0} gesetzt."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

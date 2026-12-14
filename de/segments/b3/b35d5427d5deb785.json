@@ -1,0 +1,14 @@
+{
+  "hash": "b35d5427d5deb785",
+  "source": "If {0} is missing, Nuxt reports which {1} entry needs it and the command to install it.",
+  "text": "Fehlt {0}, meldet Nuxt, welcher {1}-Eintrag es benötigt, und nennt den Befehl zur Installation.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fehlt {0}, meldet Nuxt, welcher {1}-Eintrag es benötigt, und nennt den Befehl zur Installation."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

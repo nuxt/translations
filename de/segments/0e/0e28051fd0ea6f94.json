@@ -1,0 +1,14 @@
+{
+  "hash": "0e28051fd0ea6f94",
+  "source": "An instance created from {0} keeps the typing of your server routes, resolved against its {1}. A {2} set here also turns off the {3}{4} prefix{/3} for every call, so include your app's base path in it if the app is served from a sub-path.",
+  "text": "Eine Instanz, die mit {0} erstellt wurde, behält die Typisierung deiner Server-Routen bei, aufgelöst anhand ihrer {1}. Eine hier gesetzte {2} deaktiviert außerdem das {3}{4}-Präfix{/3} für jeden Aufruf. Nimm daher den Basispfad deiner App darin auf, wenn die App unter einem Unterpfad ausgeliefert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Instanz, die mit {0} erstellt wurde, behält die Typisierung deiner Server-Routen bei, aufgelöst anhand ihrer {1}. Eine hier gesetzte {2} deaktiviert außerdem das {3}{4}-Präfix{/3} für jeden Aufruf. Nimm daher den Basispfad deiner App darin auf, wenn die App unter einem Unterpfad ausgeliefert wird."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

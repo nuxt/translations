@@ -1,0 +1,14 @@
+{
+  "hash": "0e28051fd0ea6f94",
+  "source": "An instance created from {0} keeps the typing of your server routes, resolved against its {1}. A {2} set here also turns off the {3}{4} prefix{/3} for every call, so include your app's base path in it if the app is served from a sub-path.",
+  "text": "Une instance créée à partir de {0} conserve le typage de vos routes serveur, résolu par rapport à son {1}. Un {2} défini ici désactive aussi {3}le préfixe {4}{/3} pour chaque appel ; incluez donc le chemin de base de votre application si elle est servie depuis un sous-chemin.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une instance créée à partir de {0} conserve le typage de vos routes serveur, résolu par rapport à son {1}. Un {2} défini ici désactive aussi {3}le préfixe {4}{/3} pour chaque appel ; incluez donc le chemin de base de votre application si elle est servie depuis un sous-chemin."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

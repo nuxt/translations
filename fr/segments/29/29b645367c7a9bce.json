@@ -1,0 +1,14 @@
+{
+  "hash": "29b645367c7a9bce",
+  "source": "Options passed to {0}, such as {1} to use a cached download when there is one instead of fetching the layer again.",
+  "text": "Options passées à {0}, comme {1} pour utiliser un téléchargement en cache lorsqu'il existe, au lieu de récupérer à nouveau le layer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Options passées à {0}, comme {1} pour utiliser un téléchargement en cache lorsqu'il existe, au lieu de récupérer à nouveau le layer."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

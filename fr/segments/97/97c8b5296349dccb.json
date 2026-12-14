@@ -1,0 +1,14 @@
+{
+  "hash": "97c8b5296349dccb",
+  "source": "**Arrays** are concatenated, with the entries of lower-priority layers first and your project's entries last. For example, a layer's {0} is loaded before your project's, and the modules a layer lists are installed before your project's modules.",
+  "text": "**Les tableaux** sont concaténés, avec les entrées des layers de priorité inférieure en premier et celles de votre projet en dernier. Par exemple, le {0} d'un layer est chargé avant celui de votre projet, et les modules listés par un layer sont installés avant les modules de votre projet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Les tableaux** sont concaténés, avec les entrées des layers de priorité inférieure en premier et celles de votre projet en dernier. Par exemple, le {0} d'un layer est chargé avant celui de votre projet, et les modules listés par un layer sont installés avant les modules de votre projet."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

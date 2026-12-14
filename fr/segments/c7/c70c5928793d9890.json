@@ -1,0 +1,14 @@
+{
+  "hash": "c70c5928793d9890",
+  "source": "Milliseconds before the request is aborted. Combined with {0} if you pass both.",
+  "text": "Délai en millisecondes avant l'abandon de la requête. Combiné avec {0} si vous passez les deux.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Délai en millisecondes avant l'abandon de la requête. Combiné avec {0} si vous passez les deux."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1e204aea4fb9a40a",
+  "source": "Number of repeats of a message printed within the {0} window, after the first one. Further repeats are collapsed into one line, ending in {1} when there was more than one.",
+  "text": "Nombre de répétitions d'un message affichées dans la fenêtre {0}, après la première. Les répétitions suivantes sont regroupées en une seule ligne, qui se termine par {1} lorsqu'il y en a eu plusieurs.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nombre de répétitions d'un message affichées dans la fenêtre {0}, après la première. Les répétitions suivantes sont regroupées en une seule ligne, qui se termine par {1} lorsqu'il y en a eu plusieurs."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

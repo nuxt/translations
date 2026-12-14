@@ -1,0 +1,14 @@
+{
+  "hash": "9f37fd29cad9c6e3",
+  "source": "Each retry runs the full request again, including the interceptors, starting from the URL of the previous attempt. An array that {0} adds to {1} therefore gets its entries added again on each retry, so set single values there. Retries reuse the {2} of the first attempt, so once a request has timed out or been aborted, the remaining retries fail immediately.",
+  "text": "Chaque nouvelle tentative réexécute la requête complète, y compris les intercepteurs, à partir de l'URL de la tentative précédente. Un tableau que {0} ajoute à {1} voit donc ses entrées ajoutées de nouveau à chaque nouvelle tentative ; définissez-y des valeurs uniques. Les nouvelles tentatives réutilisent le {2} de la première tentative : une fois qu'une requête a expiré ou a été interrompue, les tentatives restantes échouent immédiatement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Chaque nouvelle tentative réexécute la requête complète, y compris les intercepteurs, à partir de l'URL de la tentative précédente. Un tableau que {0} ajoute à {1} voit donc ses entrées ajoutées de nouveau à chaque nouvelle tentative ; définissez-y des valeurs uniques. Les nouvelles tentatives réutilisent le {2} de la première tentative : une fois qu'une requête a expiré ou a été interrompue, les tentatives restantes échouent immédiatement."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

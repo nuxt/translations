@@ -1,0 +1,14 @@
+{
+  "hash": "943ada99f7b23f0f",
+  "source": "Stream for {0}, {1} and {2} output.",
+  "text": "Stream für die Ausgabe von {0}, {1} und {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Stream für die Ausgabe von {0}, {1} und {2}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "f52fb11d66ff398e",
+  "source": "**Functions** let a higher-priority file decide the value itself. When a key holds a function and a lower-priority file sets the same key, the function is called with the value from the next file down that sets the key (which can be {0}), and its return value is used. Files further down are then merged into that result with the rules above, so with more than one layer below, an array returned by the function still gets their entries appended. If no lower-priority file sets the key, the function itself becomes the value. Functions only work in {1} files: the {2} key of {3} is serialized to JSON, which drops them.",
+  "text": "Les **fonctions** permettent à un fichier de priorité supérieure de décider lui-même de la valeur. Lorsqu'une clé contient une fonction et qu'un fichier de priorité inférieure définit la même clé, la fonction est appelée avec la valeur du fichier suivant, en descendant, qui définit cette clé (elle peut être {0}), et sa valeur de retour est utilisée. Les fichiers situés plus bas sont ensuite fusionnés dans ce résultat selon les règles ci-dessus ; ainsi, avec plus d'un layer en dessous, un tableau renvoyé par la fonction reçoit tout de même leurs entrées à la suite. Si aucun fichier de priorité inférieure ne définit la clé, la fonction elle-même devient la valeur. Les fonctions ne fonctionnent que dans les fichiers {1} : la clé {2} de {3} est sérialisée en JSON, ce qui les supprime.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **fonctions** permettent à un fichier de priorité supérieure de décider lui-même de la valeur. Lorsqu'une clé contient une fonction et qu'un fichier de priorité inférieure définit la même clé, la fonction est appelée avec la valeur du fichier suivant, en descendant, qui définit cette clé (elle peut être {0}), et sa valeur de retour est utilisée. Les fichiers situés plus bas sont ensuite fusionnés dans ce résultat selon les règles ci-dessus ; ainsi, avec plus d'un layer en dessous, un tableau renvoyé par la fonction reçoit tout de même leurs entrées à la suite. Si aucun fichier de priorité inférieure ne définit la clé, la fonction elle-même devient la valeur. Les fonctions ne fonctionnent que dans les fichiers {1} : la clé {2} de {3} est sérialisée en JSON, ce qui les supprime."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "132e70fbed8d5328",
+  "source": "A request is retried when the response status is in {0}. A request that fails without a response (a network error or a {1}) counts as status {2}, so it is only retried while {3} is in {4}. A request aborted through {5} is not retried, as long as no {6} is set.",
+  "text": "Une requête est retentée lorsque le statut de la réponse figure dans {0}. Une requête qui échoue sans réponse (une erreur réseau ou un {1}) compte comme le statut {2} ; elle n'est donc retentée que si {3} figure dans {4}. Une requête interrompue via {5} n'est pas retentée, tant qu'aucun {6} n'est défini.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une requête est retentée lorsque le statut de la réponse figure dans {0}. Une requête qui échoue sans réponse (une erreur réseau ou un {1}) compte comme le statut {2} ; elle n'est donc retentée que si {3} figure dans {4}. Une requête interrompue via {5} n'est pas retentée, tant qu'aucun {6} n'est défini."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

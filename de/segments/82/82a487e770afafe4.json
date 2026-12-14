@@ -1,0 +1,14 @@
+{
+  "hash": "82a487e770afafe4",
+  "source": "Time window, in milliseconds, within which identical messages are counted as repeats.",
+  "text": "Zeitfenster in Millisekunden, in dem identische Meldungen als Wiederholungen gezählt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Zeitfenster in Millisekunden, in dem identische Meldungen als Wiederholungen gezählt werden."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

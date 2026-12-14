@@ -1,0 +1,14 @@
+{
+  "hash": "7f5ed9b0b6b5520f",
+  "source": "By default, {0} and other methods without a payload are retried once. {1}, {2}, {3} and {4} are not retried, so a request with side effects is not sent twice. The default is based on the {5} option only, so when you pass a {6} object, also pass {7} or {8}. Set {9} to opt in or out. Only opt in for a request that is safe to send twice, such as a {10} that sets a value:",
+  "text": "Par défaut, {0} et les autres méthodes sans payload (charge utile) sont retentées une fois. {1}, {2}, {3} et {4} ne sont pas retentées, afin qu'une requête avec effets de bord ne soit pas envoyée deux fois. La valeur par défaut repose uniquement sur l'option {5} ; lorsque vous passez un objet {6}, passez donc aussi {7} ou {8}. Définissez {9} pour activer ou désactiver explicitement les nouvelles tentatives. N'activez-les que pour une requête qui peut être envoyée deux fois sans risque, comme un {10} qui définit une valeur :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par défaut, {0} et les autres méthodes sans payload (charge utile) sont retentées une fois. {1}, {2}, {3} et {4} ne sont pas retentées, afin qu'une requête avec effets de bord ne soit pas envoyée deux fois. La valeur par défaut repose uniquement sur l'option {5} ; lorsque vous passez un objet {6}, passez donc aussi {7} ou {8}. Définissez {9} pour activer ou désactiver explicitement les nouvelles tentatives. N'activez-les que pour une requête qui peut être envoyée deux fois sans risque, comme un {10} qui définit une valeur :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

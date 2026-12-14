@@ -1,0 +1,14 @@
+{
+  "hash": "bbbfed3691932d5e",
+  "source": "Using the {0} option, you can add search parameters to your query. It works as the {1}{2} option of {3}{/1}.",
+  "text": "Avec l'option {0}, vous pouvez ajouter des paramètres de recherche à votre requête. Elle fonctionne comme l'option {2} de {1}{3}{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec l'option {0}, vous pouvez ajouter des paramètres de recherche à votre requête. Elle fonctionne comme l'option {2} de {1}{3}{/1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e6735cf9dc32538f",
+  "source": "$fetch is the HTTP request helper of the Vue app, with JSON handling, retries, interceptors and typed server routes.",
+  "text": "$fetch est le helper de requêtes HTTP de l'application Vue, avec gestion du JSON, nouvelles tentatives, intercepteurs et routes serveur typées.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "$fetch est le helper de requêtes HTTP de l'application Vue, avec gestion du JSON, nouvelles tentatives, intercepteurs et routes serveur typées."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

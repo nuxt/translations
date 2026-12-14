@@ -1,0 +1,14 @@
+{
+  "hash": "cc8f87ea844bb577",
+  "source": "If present, the properties in the {0} file will overwrite the properties in {1} file. Arrays are combined: the entries from {2} come first, followed by the entries from {3}.",
+  "text": "S'il est présent, les propriétés du fichier {0} écraseront celles du fichier {1}. Les tableaux sont combinés : les entrées de {2} viennent en premier, suivies de celles de {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "S'il est présent, les propriétés du fichier {0} écraseront celles du fichier {1}. Les tableaux sont combinés : les entrées de {2} viennent en premier, suivies de celles de {3}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

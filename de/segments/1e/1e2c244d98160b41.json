@@ -1,0 +1,14 @@
+{
+  "hash": "1e2c244d98160b41",
+  "source": "**Other values** come from the layer with the highest priority that sets them. A {0} or {1} value counts as not set, so it does not replace a value from a lower-priority layer.",
+  "text": "**Andere Werte** stammen aus dem Layer mit der höchsten Priorität, der sie setzt. Ein Wert {0} oder {1} gilt als nicht gesetzt und ersetzt daher keinen Wert aus einem Layer mit niedrigerer Priorität.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Andere Werte** stammen aus dem Layer mit der höchsten Priorität, der sie setzt. Ein Wert {0} oder {1} gilt als nicht gesetzt und ersetzt daher keinen Wert aus einem Layer mit niedrigerer Priorität."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

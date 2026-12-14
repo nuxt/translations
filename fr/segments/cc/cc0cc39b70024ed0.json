@@ -1,0 +1,14 @@
+{
+  "hash": "cc0cc39b70024ed0",
+  "source": "Each method also has a {0} variant, such as {1}, which prints a single plain object with a {2} or {3} property as a value instead of reading it as a structured log input.",
+  "text": "Chaque méthode possède également une variante {0}, telle que {1}, qui affiche comme une valeur un simple objet comportant une propriété {2} ou {3}, au lieu de l'interpréter comme une entrée de log structurée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Chaque méthode possède également une variante {0}, telle que {1}, qui affiche comme une valeur un simple objet comportant une propriété {2} ou {3}, au lieu de l'interpréter comme une entrée de log structurée."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

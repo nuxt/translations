@@ -1,0 +1,14 @@
+{
+  "hash": "132e70fbed8d5328",
+  "source": "A request is retried when the response status is in {0}. A request that fails without a response (a network error or a {1}) counts as status {2}, so it is only retried while {3} is in {4}. A request aborted through {5} is not retried, as long as no {6} is set.",
+  "text": "Eine Anfrage wird wiederholt, wenn der Status der Antwort in {0} liegt. Eine Anfrage, die ohne Antwort fehlschlägt (ein Netzwerkfehler oder ein {1}), zählt als Status {2} und wird daher nur wiederholt, solange {3} in {4} liegt. Eine Anfrage, die über {5} abgebrochen wurde, wird nicht wiederholt, sofern kein {6} gesetzt ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Anfrage wird wiederholt, wenn der Status der Antwort in {0} liegt. Eine Anfrage, die ohne Antwort fehlschlägt (ein Netzwerkfehler oder ein {1}), zählt als Status {2} und wird daher nur wiederholt, solange {3} in {4} liegt. Eine Anfrage, die über {5} abgebrochen wurde, wird nicht wiederholt, sofern kein {6} gesetzt ist."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

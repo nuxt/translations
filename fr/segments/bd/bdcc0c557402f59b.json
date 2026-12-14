@@ -1,0 +1,14 @@
+{
+  "hash": "bdcc0c557402f59b",
+  "source": "For {0}, {1}, {2} and {3} requests, a plain object, an array or an object with a {4} method is serialized with {5}. {6} then sets the {7} and {8} headers to {9}, unless you have set them yourself. If you set {10} to {11}, an object is encoded as form fields instead. The method is read from the {12} option, so when you pass a {13} object, also pass {14} for the body to be serialized.",
+  "text": "Pour les requêtes {0}, {1}, {2} et {3}, un objet simple, un tableau ou un objet doté d'une méthode {4} est sérialisé avec {5}. {6} définit ensuite les en-têtes {7} et {8} sur {9}, sauf si vous les avez définis vous-même. Si vous définissez {10} sur {11}, un objet est encodé sous forme de champs de formulaire. La méthode est lue depuis l'option {12} ; ainsi, lorsque vous passez un objet {13}, passez aussi {14} pour que le corps soit sérialisé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour les requêtes {0}, {1}, {2} et {3}, un objet simple, un tableau ou un objet doté d'une méthode {4} est sérialisé avec {5}. {6} définit ensuite les en-têtes {7} et {8} sur {9}, sauf si vous les avez définis vous-même. Si vous définissez {10} sur {11}, un objet est encodé sous forme de champs de formulaire. La méthode est lue depuis l'option {12} ; ainsi, lorsque vous passez un objet {13}, passez aussi {14} pour que le corps soit sérialisé."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

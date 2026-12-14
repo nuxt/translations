@@ -1,0 +1,14 @@
+{
+  "hash": "e96c1ec384c24ef3",
+  "source": "The resolved options. {0} is always a {1} object. Changes made in {2} apply to the request being sent. Changes to {3} and {4} only apply when the request is a string, not a {5} object.",
+  "text": "Les options résolues. {0} est toujours un objet {1}. Les modifications apportées dans {2} s'appliquent à la requête envoyée. Les modifications de {3} et {4} ne s'appliquent que lorsque la requête est une chaîne, et non un objet {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les options résolues. {0} est toujours un objet {1}. Les modifications apportées dans {2} s'appliquent à la requête envoyée. Les modifications de {3} et {4} ne s'appliquent que lorsque la requête est une chaîne, et non un objet {5}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

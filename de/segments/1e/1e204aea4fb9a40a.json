@@ -1,0 +1,14 @@
+{
+  "hash": "1e204aea4fb9a40a",
+  "source": "Number of repeats of a message printed within the {0} window, after the first one. Further repeats are collapsed into one line, ending in {1} when there was more than one.",
+  "text": "Anzahl der Wiederholungen einer Meldung, die innerhalb des {0}-Zeitfensters nach der ersten ausgegeben werden. Weitere Wiederholungen werden in einer Zeile zusammengefasst, die mit {1} endet, wenn es mehr als eine war.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Anzahl der Wiederholungen einer Meldung, die innerhalb des {0}-Zeitfensters nach der ersten ausgegeben werden. Weitere Wiederholungen werden in einer Zeile zusammengefasst, die mit {1} endet, wenn es mehr als eine war."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

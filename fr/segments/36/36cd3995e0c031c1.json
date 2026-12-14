@@ -1,0 +1,14 @@
+{
+  "hash": "36cd3995e0c031c1",
+  "source": "**Nested keys** are written as a dot-separated path. {0} sets {1}.",
+  "text": "Les **clés imbriquées** s'écrivent sous forme de chemin séparé par des points. {0} définit {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **clés imbriquées** s'écrivent sous forme de chemin séparé par des points. {0} définit {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

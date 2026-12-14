@@ -1,0 +1,14 @@
+{
+  "hash": "1bf6bdb1e2807765",
+  "source": "Anything else, such as {0}, {1}, a {2}, an {3} or a string, is sent unchanged. A string body still gets the JSON {4} and {5} headers unless you set them, so pass {6} to send plain text.",
+  "text": "Tout le reste, comme {0}, {1}, un {2}, un {3} ou une chaîne, est envoyé tel quel. Un corps de type chaîne reçoit tout de même les en-têtes JSON {4} et {5}, sauf si vous les définissez ; passez donc {6} pour envoyer du texte brut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Tout le reste, comme {0}, {1}, un {2}, un {3} ou une chaîne, est envoyé tel quel. Un corps de type chaîne reçoit tout de même les en-têtes JSON {4} et {5}, sauf si vous les définissez ; passez donc {6} pour envoyer du texte brut."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

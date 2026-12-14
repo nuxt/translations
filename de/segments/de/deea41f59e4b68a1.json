@@ -1,0 +1,14 @@
+{
+  "hash": "deea41f59e4b68a1",
+  "source": "Formatting of the default reporter: {0}, {1} (show a timestamp), {2}, {3} and {4}.",
+  "text": "Formatierung des Standard-Reporters: {0}, {1} (Zeitstempel anzeigen), {2}, {3} und {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Formatierung des Standard-Reporters: {0}, {1} (Zeitstempel anzeigen), {2}, {3} und {4}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

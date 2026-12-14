@@ -1,0 +1,14 @@
+{
+  "hash": "f316d5e0830445eb",
+  "source": "The request, resolved options and {0}, as in the interceptor context.",
+  "text": "Die Anfrage, die aufgelösten Optionen und {0} wie im Interceptor-Kontext.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Anfrage, die aufgelösten Optionen und {0} wie im Interceptor-Kontext."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

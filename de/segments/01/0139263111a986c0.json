@@ -1,0 +1,14 @@
+{
+  "hash": "0139263111a986c0",
+  "source": "The highest {0}log level{/0} that is printed. Defaults to {1} when the {2} environment variable is set, otherwise {3} when {4} is {5} or {6} is set. The {7} environment variable overrides both.",
+  "text": "Die höchste {0}Protokollebene{/0}, die ausgegeben wird. Standardmäßig {1}, wenn die Umgebungsvariable {2} gesetzt ist, andernfalls {3}, wenn {4} den Wert {5} hat oder {6} gesetzt ist. Die Umgebungsvariable {7} überschreibt beide.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die höchste {0}Protokollebene{/0}, die ausgegeben wird. Standardmäßig {1}, wenn die Umgebungsvariable {2} gesetzt ist, andernfalls {3}, wenn {4} den Wert {5} hat oder {6} gesetzt ist. Die Umgebungsvariable {7} überschreibt beide."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

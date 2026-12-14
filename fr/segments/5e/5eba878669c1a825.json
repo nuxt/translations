@@ -1,0 +1,14 @@
+{
+  "hash": "5eba878669c1a825",
+  "source": "The error the request failed with. Set in {0}.",
+  "text": "L'erreur avec laquelle la requête a échoué. Définie dans {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'erreur avec laquelle la requête a échoué. Définie dans {0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

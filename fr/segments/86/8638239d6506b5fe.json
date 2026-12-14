@@ -1,0 +1,14 @@
+{
+  "hash": "8638239d6506b5fe",
+  "source": "The {0} files of your layers are merged separately at runtime. There, arrays list the entries of higher-priority layers first, and a function can replace a lower-priority value.",
+  "text": "Les fichiers {0} de vos layers sont fusionnés séparément à l'exécution. Là, les tableaux listent d'abord les entrées des layers de plus haute priorité, et une fonction peut remplacer une valeur de priorité inférieure.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers {0} de vos layers sont fusionnés séparément à l'exécution. Là, les tableaux listent d'abord les entrées des layers de plus haute priorité, et une fonction peut remplacer une valeur de priorité inférieure."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

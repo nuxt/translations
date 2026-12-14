@@ -1,0 +1,14 @@
+{
+  "hash": "d56872b3179950d8",
+  "source": "Extending a remote layer requires the {0} package in your project ({1}). Remote sources can point to GitHub, GitLab, Bitbucket or a tarball URL.",
+  "text": "Um einen Remote-Layer zu erweitern, benötigt dein Projekt das Paket {0} ({1}). Remote-Quellen können auf GitHub, GitLab, Bitbucket oder eine Tarball-URL verweisen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um einen Remote-Layer zu erweitern, benötigt dein Projekt das Paket {0} ({1}). Remote-Quellen können auf GitHub, GitLab, Bitbucket oder eine Tarball-URL verweisen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

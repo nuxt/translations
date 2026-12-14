@@ -1,0 +1,14 @@
+{
+  "hash": "b2ae8884e7458d4c",
+  "source": "Responses to {0} requests and responses with a {1}, {2} or {3} status have no body to read.",
+  "text": "Les réponses aux requêtes {0} et les réponses avec un statut {1}, {2} ou {3} n'ont aucun corps à lire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les réponses aux requêtes {0} et les réponses avec un statut {1}, {2} ou {3} n'ont aucun corps à lire."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

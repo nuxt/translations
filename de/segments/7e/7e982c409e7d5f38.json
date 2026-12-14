@@ -1,0 +1,14 @@
+{
+  "hash": "7e982c409e7d5f38",
+  "source": "{0} takes an object keyed by environment name, so you can define overrides for any environment, such as {1}.",
+  "text": "{0} erwartet ein Objekt, dessen Schlüssel die Umgebungsnamen sind, sodass du Überschreibungen für jede beliebige Umgebung definieren kannst, z. B. {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} erwartet ein Objekt, dessen Schlüssel die Umgebungsnamen sind, sodass du Überschreibungen für jede beliebige Umgebung definieren kannst, z. B. {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

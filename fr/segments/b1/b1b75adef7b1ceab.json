@@ -1,0 +1,14 @@
+{
+  "hash": "b1b75adef7b1ceab",
+  "source": "The request passed to {0}.",
+  "text": "La requête passée à {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La requête passée à {0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

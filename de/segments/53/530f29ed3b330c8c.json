@@ -1,0 +1,14 @@
+{
+  "hash": "530f29ed3b330c8c",
+  "source": "The response status text, if there was a response.",
+  "text": "Der Statustext der Antwort, falls es eine Antwort gab.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Statustext der Antwort, falls es eine Antwort gab."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

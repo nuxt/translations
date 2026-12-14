@@ -1,0 +1,14 @@
+{
+  "hash": "cc8f87ea844bb577",
+  "source": "If present, the properties in the {0} file will overwrite the properties in {1} file. Arrays are combined: the entries from {2} come first, followed by the entries from {3}.",
+  "text": "Falls vorhanden, überschreiben die Eigenschaften in der Datei {0} die Eigenschaften in der Datei {1}. Arrays werden zusammengeführt: Zuerst kommen die Einträge aus {2}, danach die Einträge aus {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Falls vorhanden, überschreiben die Eigenschaften in der Datei {0} die Eigenschaften in der Datei {1}. Arrays werden zusammengeführt: Zuerst kommen die Einträge aus {2}, danach die Einträge aus {3}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

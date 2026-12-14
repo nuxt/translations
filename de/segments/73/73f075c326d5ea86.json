@@ -1,0 +1,14 @@
+{
+  "hash": "73f075c326d5ea86",
+  "source": "How many times to retry a failed request. See {0}Retries{/0}.",
+  "text": "Wie oft eine fehlgeschlagene Anfrage wiederholt wird. Siehe {0}Wiederholungsversuche{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wie oft eine fehlgeschlagene Anfrage wiederholt wird. Siehe {0}Wiederholungsversuche{/0}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

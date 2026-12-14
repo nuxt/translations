@@ -1,0 +1,14 @@
+{
+  "hash": "8fd43b7d943f11b8",
+  "source": "Metadata merged over the layer's own {0}. Its {1} sets the {2}named layer alias{/2}.",
+  "text": "Metadaten, die über die {0} des Layers gemischt werden. Ihr Feld {1} legt den {2}benannten Layer-Alias{/2} fest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Metadaten, die über die {0} des Layers gemischt werden. Ihr Feld {1} legt den {2}benannten Layer-Alias{/2} fest."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

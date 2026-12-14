@@ -1,0 +1,14 @@
+{
+  "hash": "1db119a76ea8dade",
+  "source": "Called after every response, once its body has been parsed.",
+  "text": "Appelée après chaque réponse, une fois son corps analysé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelée après chaque réponse, une fois son corps analysé."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

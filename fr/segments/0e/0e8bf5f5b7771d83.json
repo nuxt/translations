@@ -1,0 +1,14 @@
+{
+  "hash": "0e8bf5f5b7771d83",
+  "source": "**Objects** are merged key by key, so a layer can set {0} while your project sets {1}.",
+  "text": "**Les objets** sont fusionnés clé par clé : un layer peut ainsi définir {0} pendant que votre projet définit {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Les objets** sont fusionnés clé par clé : un layer peut ainsi définir {0} pendant que votre projet définit {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

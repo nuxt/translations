@@ -1,0 +1,14 @@
+{
+  "hash": "e270226c713d1339",
+  "source": "To pass options to a remote layer, use a tuple of the source and an options object:",
+  "text": "Pour passer des options à un layer distant, utilisez un tuple composé de la source et d'un objet d'options :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour passer des options à un layer distant, utilisez un tuple composé de la source et d'un objet d'options :"
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a3bc1927c4a66e2b",
+  "source": "Resolve with the parsed body instead of throwing on a {0} or {1} response.",
+  "text": "Wird mit dem geparsten Körper aufgelöst, statt bei einer {0}- oder {1}-Antwort einen Fehler zu werfen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird mit dem geparsten Körper aufgelöst, statt bei einer {0}- oder {1}-Antwort einen Fehler zu werfen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

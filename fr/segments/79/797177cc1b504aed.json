@@ -1,0 +1,14 @@
+{
+  "hash": "797177cc1b504aed",
+  "source": "Fields applied to the messages of one log type, such as the {0} of {1}.",
+  "text": "Champs appliqués aux messages d'un type de log, tels que le {0} de {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Champs appliqués aux messages d'un type de log, tels que le {0} de {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

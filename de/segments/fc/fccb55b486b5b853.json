@@ -1,0 +1,15 @@
+{
+  "hash": "fccb55b486b5b853",
+  "source": "{0} (object): Configuration for the fetch request. Accepts every {1}{2} option{/1}, such as {3}, {4} or the interceptors, as well as {5}. All options can be a static value, a {6}, or a computed value.",
+  "text": "{0} (object): Konfiguration für die Fetch-Anfrage. Akzeptiert jede {1}{2}-Option{/1}, etwa {3}, {4} oder die Interceptors, sowie {5}. Alle Optionen können ein statischer Wert, ein {6} oder ein berechneter Wert sein.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "be16ead4974b3669",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (object): Konfiguration für die Fetch-Anfrage. Akzeptiert jede {1}{2}-Option{/1}, etwa {3}, {4} oder die Interceptors, sowie {5}. Alle Optionen können ein statischer Wert, ein {6} oder ein berechneter Wert sein."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

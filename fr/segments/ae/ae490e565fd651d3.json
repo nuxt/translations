@@ -1,0 +1,14 @@
+{
+  "hash": "ae490e565fd651d3",
+  "source": "**Plain objects** are merged key by key. Other objects, such as class instances, are treated like other values.",
+  "text": "Les **objets simples** sont fusionnés clé par clé. Les autres objets, comme les instances de classe, sont traités comme les autres valeurs.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **objets simples** sont fusionnés clé par clé. Les autres objets, comme les instances de classe, sont traités comme les autres valeurs."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

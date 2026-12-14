@@ -1,0 +1,14 @@
+{
+  "hash": "bf52208eac96e135",
+  "source": "**{0}**: A tag to label all log messages with, displayed on the right near the timestamp. Without a tag, {1} returns Nuxt's shared logger and ignores {2}. With a tag, it returns a new logger that inherits the options of the shared logger.",
+  "text": "**{0}** : une étiquette appliquée à tous les messages de log, affichée à droite près de l'horodatage. Sans étiquette, {1} retourne le logger partagé de Nuxt et ignore {2}. Avec une étiquette, il retourne un nouveau logger qui hérite des options du logger partagé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}** : une étiquette appliquée à tous les messages de log, affichée à droite près de l'horodatage. Sans étiquette, {1} retourne le logger partagé de Nuxt et ignore {2}. Avec une étiquette, il retourne un nouveau logger qui hérite des options du logger partagé."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

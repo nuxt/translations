@@ -1,0 +1,14 @@
+{
+  "hash": "566c0dac80607623",
+  "source": "{0}: the URL of a self-managed GitLab instance, such as {1}. Defaults to {2}.",
+  "text": "{0} : l'URL d'une instance GitLab auto-gérée, par exemple {1}. La valeur par défaut est {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : l'URL d'une instance GitLab auto-gérée, par exemple {1}. La valeur par défaut est {2}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

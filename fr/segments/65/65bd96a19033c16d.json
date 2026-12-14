@@ -1,0 +1,14 @@
+{
+  "hash": "65bd96a19033c16d",
+  "source": "HTTP method. Uppercased before the request is sent. For a route of your app, it is checked against the methods the route handles.",
+  "text": "Méthode HTTP. Elle est convertie en majuscules avant l'envoi de la requête. Pour une route de votre application, elle est vérifiée par rapport aux méthodes gérées par la route.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Méthode HTTP. Elle est convertie en majuscules avant l'envoi de la requête. Pour une route de votre application, elle est vérifiée par rapport aux méthodes gérées par la route."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

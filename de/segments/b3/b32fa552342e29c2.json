@@ -1,0 +1,14 @@
+{
+  "hash": "b32fa552342e29c2",
+  "source": "Objects with a {0} method that write each message, replacing the default terminal output.",
+  "text": "Objekte mit einer {0}-Methode, die jede Meldung schreiben und die standardmäßige Terminalausgabe ersetzen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Objekte mit einer {0}-Methode, die jede Meldung schreiben und die standardmäßige Terminalausgabe ersetzen."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

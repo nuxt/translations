@@ -1,0 +1,14 @@
+{
+  "hash": "33e88093803129cc",
+  "source": "Route {0} and {1} writes through the logger, and undo it.",
+  "text": "Redirige les écritures de {0} et {1} vers le logger, et annule cette redirection.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Redirige les écritures de {0} et {1} vers le logger, et annule cette redirection."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

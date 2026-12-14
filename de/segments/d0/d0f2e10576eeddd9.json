@@ -1,0 +1,14 @@
+{
+  "hash": "d0f2e10576eeddd9",
+  "source": "Returns a logger instance. It uses {0}consola{/0} under the hood, and the returned logger implements the {1} interface described below.",
+  "text": "Gibt eine Logger-Instanz zurück. Sie verwendet im Hintergrund {0}consola{/0}, und der zurückgegebene Logger implementiert die unten beschriebene Schnittstelle {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gibt eine Logger-Instanz zurück. Sie verwendet im Hintergrund {0}consola{/0}, und der zurückgegebene Logger implementiert die unten beschriebene Schnittstelle {1}."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}

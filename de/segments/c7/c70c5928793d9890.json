@@ -1,0 +1,14 @@
+{
+  "hash": "c70c5928793d9890",
+  "source": "Milliseconds before the request is aborted. Combined with {0} if you pass both.",
+  "text": "Millisekunden, bis die Anfrage abgebrochen wird. Wird mit {0} kombiniert, wenn du beides übergibst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Millisekunden, bis die Anfrage abgebrochen wird. Wird mit {0} kombiniert, wenn du beides übergibst."
+  },
+  "updatedAt": "2026-12-14T12:06:57.454Z"
+}
