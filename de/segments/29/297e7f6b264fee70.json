@@ -1,0 +1,14 @@
+{
+  "hash": "297e7f6b264fee70",
+  "source": "Whether to resolve a file or a directory. Default is {0}.",
+  "text": "Legt fest, ob eine Datei oder ein Verzeichnis aufgelöst werden soll. Standardwert ist {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Legt fest, ob eine Datei oder ein Verzeichnis aufgelöst werden soll. Standardwert ist {0}."
+  },
+  "updatedAt": "2026-12-14T20:01:33.459Z"
+}

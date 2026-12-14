@@ -1,0 +1,14 @@
+{
+  "hash": "05eae3fec0e01666",
+  "source": "Passing the path type as a third argument ({0}) is deprecated. Use the {1} option instead.",
+  "text": "Den Pfadtyp als dritten Parameter ({0}) zu übergeben, wird nicht mehr empfohlen. Verwende stattdessen die Option {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Den Pfadtyp als dritten Parameter ({0}) zu übergeben, wird nicht mehr empfohlen. Verwende stattdessen die Option {1}."
+  },
+  "updatedAt": "2026-12-14T20:01:33.459Z"
+}

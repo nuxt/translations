@@ -1,0 +1,15 @@
+{
+  "hash": "436f2586a0219859",
+  "source": "Try to resolve the first existing file in a given set of paths, or the first existing directory when {0} is {1}.",
+  "text": "Essaie de résoudre le premier fichier existant dans un ensemble de chemins donné, ou le premier répertoire existant lorsque {0} vaut {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2b3580c4a618ca3d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Essaie de résoudre le premier fichier existant dans un ensemble de chemins donné, ou le premier répertoire existant lorsque {0} vaut {1}."
+  },
+  "updatedAt": "2026-12-14T20:01:33.459Z"
+}
