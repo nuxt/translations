@@ -1,0 +1,14 @@
+{
+  "hash": "e57f93ed5e4f4b66",
+  "source": "**{0} type removed**: {1}Use {2}{/1} to type an object-syntax plugin",
+  "text": "**Type {0} supprimé** : {1}utilisez {2}{/1} pour typer un plugin défini avec la syntaxe objet",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Type {0} supprimé** : {1}utilisez {2}{/1} pour typer un plugin défini avec la syntaxe objet"
+  },
+  "updatedAt": "2026-12-14T09:32:01.321Z"
+}

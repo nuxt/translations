@@ -1,0 +1,14 @@
+{
+  "hash": "65ecdf7ec67237ea",
+  "source": "{0} Type Is Removed",
+  "text": "Le type {0} est supprimé",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le type {0} est supprimé"
+  },
+  "updatedAt": "2026-12-14T09:32:01.321Z"
+}

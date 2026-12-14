@@ -1,0 +1,14 @@
+{
+  "hash": "bb473fef2eb0c571",
+  "source": "Use {0} instead:",
+  "text": "Utilisez plutôt {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez plutôt {0} :"
+  },
+  "updatedAt": "2026-12-14T09:32:01.321Z"
+}

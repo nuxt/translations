@@ -1,0 +1,14 @@
+{
+  "hash": "35e056c8990cf69e",
+  "source": "The {0} type was deprecated in Nuxt 4 and is removed. It was an alias of {1}, which describes a plugin defined with the object syntax of {2}.",
+  "text": "Der Typ {0} wurde in Nuxt 4 nicht mehr empfohlen und ist jetzt entfernt. Er war ein Alias für {1}, das ein mit der Objektsyntax von {2} definiertes Plugin beschreibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Typ {0} wurde in Nuxt 4 nicht mehr empfohlen und ist jetzt entfernt. Er war ein Alias für {1}, das ein mit der Objektsyntax von {2} definiertes Plugin beschreibt."
+  },
+  "updatedAt": "2026-12-14T09:32:01.321Z"
+}
