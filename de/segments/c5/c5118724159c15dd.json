@@ -1,0 +1,14 @@
+{
+  "hash": "c5118724159c15dd",
+  "source": "Any other body is parsed as JSON. A body that is not valid JSON is rejected with a {0}.",
+  "text": "Jeder andere Body wird als JSON geparst. Ein Body, der kein gültiges JSON ist, wird mit einem {0} abgelehnt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder andere Body wird als JSON geparst. Ein Body, der kein gültiges JSON ist, wird mit einem {0} abgelehnt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

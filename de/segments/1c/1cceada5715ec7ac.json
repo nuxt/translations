@@ -1,0 +1,14 @@
+{
+  "hash": "1cceada5715ec7ac",
+  "source": "Whether a payload is cached for the route.",
+  "text": "Ob eine Payload für die Route zwischengespeichert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ob eine Payload für die Route zwischengespeichert wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "acc883e3cf38e35b",
+  "source": "A runtime counts as installed when your project, the package that holds it or the workspace root declares it in {0}. A copy that is only a dependency of another package doesn't count. When both are installed, {1} wins. Set {2} to choose explicitly.",
+  "text": "Eine Runtime gilt als installiert, wenn dein Projekt, das Paket, das sie enthält, oder das Workspace-Root sie in {0} deklariert. Eine Kopie, die nur eine Abhängigkeit eines anderen Pakets ist, zählt nicht. Sind beide installiert, hat {1} Vorrang. Setze {2}, um explizit zu wählen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Runtime gilt als installiert, wenn dein Projekt, das Paket, das sie enthält, oder das Workspace-Root sie in {0} deklariert. Eine Kopie, die nur eine Abhängigkeit eines anderen Pakets ist, zählt nicht. Sind beide installiert, hat {1} Vorrang. Setze {2}, um explizit zu wählen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

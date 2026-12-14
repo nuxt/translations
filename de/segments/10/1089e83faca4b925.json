@@ -1,0 +1,14 @@
+{
+  "hash": "1089e83faca4b925",
+  "source": "With {0}, the deployment target comes from a platform's Vite plugin added to {1} instead, and defaults to Node.js.",
+  "text": "Mit {0} stammt das Bereitstellungsziel stattdessen aus dem Vite-Plugin einer Plattform, das zu {1} hinzugefügt wird, und ist standardmäßig Node.js.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} stammt das Bereitstellungsziel stattdessen aus dem Vite-Plugin einer Plattform, das zu {1} hinzugefügt wird, und ist standardmäßig Node.js."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

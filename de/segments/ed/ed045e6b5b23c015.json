@@ -1,0 +1,14 @@
+{
+  "hash": "ed045e6b5b23c015",
+  "source": "With {0} (Nitro v2), the platform presets do not register cron triggers from {1}. On Cloudflare, add matching triggers to your Wrangler configuration yourself.",
+  "text": "Bei {0} (Nitro v2) registrieren die Plattform-Presets keine Cron-Trigger aus {1}. Füge auf Cloudflare passende Trigger selbst zu deiner Wrangler-Konfiguration hinzu.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bei {0} (Nitro v2) registrieren die Plattform-Presets keine Cron-Trigger aus {1}. Füge auf Cloudflare passende Trigger selbst zu deiner Wrangler-Konfiguration hinzu."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

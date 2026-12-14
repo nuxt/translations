@@ -1,0 +1,14 @@
+{
+  "hash": "b104bc47a810ab6b",
+  "source": "On Vercel, scheduled tasks are triggered through a public {0} route. Set a {1} environment variable in your Vercel project so that the route only accepts requests from Vercel's cron jobs. Without it, anyone can call the route and run your scheduled tasks.",
+  "text": "Auf Vercel werden geplante Tasks über eine öffentliche {0}-Route ausgelöst. Lege in deinem Vercel-Projekt eine Umgebungsvariable {1} fest, damit die Route nur Anfragen von Vercels Cron-Jobs akzeptiert. Ohne sie kann jede Person die Route aufrufen und deine geplanten Tasks ausführen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Auf Vercel werden geplante Tasks über eine öffentliche {0}-Route ausgelöst. Lege in deinem Vercel-Projekt eine Umgebungsvariable {1} fest, damit die Route nur Anfragen von Vercels Cron-Jobs akzeptiert. Ohne sie kann jede Person die Route aufrufen und deine geplanten Tasks ausführen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

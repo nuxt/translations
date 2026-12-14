@@ -1,0 +1,14 @@
+{
+  "hash": "4c633f42a87d5fb6",
+  "source": "The JSON body of a {0}, as its {1} returns it. For an unhandled error, the message is {2} and {3} is left out, so the details of an unexpected error do not reach the client.",
+  "text": "Der JSON-Body einer {0}, wie ihn {1} zurückgibt. Bei einem unbehandelten Fehler lautet die Nachricht {2} und {3} wird weggelassen, damit die Details eines unerwarteten Fehlers den Client nicht erreichen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der JSON-Body einer {0}, wie ihn {1} zurückgibt. Bei einem unbehandelten Fehler lautet die Nachricht {2} und {3} wird weggelassen, damit die Details eines unerwarteten Fehlers den Client nicht erreichen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

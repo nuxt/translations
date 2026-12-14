@@ -1,0 +1,14 @@
+{
+  "hash": "939b3c08d66ad931",
+  "source": "A mount point stores every key under a prefix with a driver. Configure mount points with {0}, where each key is a mount point and each value names an {1}unstorage driver{/1} and its options:",
+  "text": "Un point de montage stocke chaque clé sous un préfixe avec un driver. Configurez les points de montage avec {0}, où chaque clé est un point de montage et chaque valeur désigne un {1}driver unstorage{/1} et ses options :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un point de montage stocke chaque clé sous un préfixe avec un driver. Configurez les points de montage avec {0}, où chaque clé est un point de montage et chaque valeur désigne un {1}driver unstorage{/1} et ses options :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

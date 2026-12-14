@@ -1,0 +1,14 @@
+{
+  "hash": "2558700fbeed9bf7",
+  "source": "a {0} is {1}streamed{/1}",
+  "text": "un objet {0} est envoyé {1}en streaming{/1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "un objet {0} est envoyé {1}en streaming{/1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

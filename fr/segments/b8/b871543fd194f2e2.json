@@ -1,0 +1,14 @@
+{
+  "hash": "b871543fd194f2e2",
+  "source": "The {0}app config{/0}, as {1} and the layers define it.",
+  "text": "L'{0}app config{/0}, telle que la définissent {1} et les layers (couches).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'{0}app config{/0}, telle que la définissent {1} et les layers (couches)."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

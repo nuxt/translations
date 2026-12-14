@@ -1,0 +1,15 @@
+{
+  "hash": "a77bdd1ca9eb0d26",
+  "source": "{0}: contains the API routes of the application, prefixed with {1}.",
+  "text": "{0}: enthält die API-Routen der Anwendung, denen {1} vorangestellt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "304a0819d441929a",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: enthält die API-Routen der Anwendung, denen {1} vorangestellt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

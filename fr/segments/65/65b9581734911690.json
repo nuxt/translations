@@ -1,0 +1,14 @@
+{
+  "hash": "65b9581734911690",
+  "source": "Wrap any function in {0} from {1} to cache its result, such as a call to a slow API that several routes share:",
+  "text": "Enveloppez n'importe quelle fonction dans {0} depuis {1} pour mettre son résultat en cache, par exemple un appel à une API lente partagé par plusieurs routes :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Enveloppez n'importe quelle fonction dans {0} depuis {1} pour mettre son résultat en cache, par exemple un appel à une API lente partagé par plusieurs routes :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

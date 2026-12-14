@@ -1,0 +1,15 @@
+{
+  "hash": "c57cf4cdce548c40",
+  "source": "Server-only code (such as Node APIs, {0} utilities, or server route handlers) must not run in the browser. Importing it into your app can break the client build, cause runtime errors in the browser, or leak server logic into the client bundle.",
+  "text": "Reiner Server-Code (etwa Node-APIs, {0}-Hilfsfunktionen oder Handler für Server-Routen) darf nicht im Browser laufen. Wenn du ihn in deine App importierst, kann das den Client-Build beschädigen, Laufzeitfehler im Browser verursachen oder Server-Logik in das Client-Bundle gelangen lassen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "e13495a9717ac3b9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Reiner Server-Code (etwa Node-APIs, {0}-Hilfsfunktionen oder Handler für Server-Routen) darf nicht im Browser laufen. Wenn du ihn in deine App importierst, kann das den Client-Build beschädigen, Laufzeitfehler im Browser verursachen oder Server-Logik in das Client-Bundle gelangen lassen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

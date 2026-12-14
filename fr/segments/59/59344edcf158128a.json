@@ -1,0 +1,14 @@
+{
+  "hash": "59344edcf158128a",
+  "source": "{0} is part of the Nitro event, so the handler is defined with {1} from {2}. With {3}, use {4} from {5} instead.",
+  "text": "{0} fait partie de l'événement Nitro, le handler est donc défini avec {1} depuis {2}. Avec {3}, utilisez plutôt {4} depuis {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} fait partie de l'événement Nitro, le handler est donc défini avec {1} depuis {2}. Avec {3}, utilisez plutôt {4} depuis {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

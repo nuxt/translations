@@ -1,0 +1,14 @@
+{
+  "hash": "56fd9de632fa1020",
+  "source": "Your {0}server directory{/0}, read-only",
+  "text": "Dein {0}Server-Verzeichnis{/0}, schreibgeschützt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dein {0}Server-Verzeichnis{/0}, schreibgeschützt"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "eb06e405b520d65c",
+  "source": "To name the matched part, use {0} and read it as the {1} parameter:",
+  "text": "Pour nommer la partie correspondante, utilisez {0} et lisez-la comme le paramètre {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour nommer la partie correspondante, utilisez {0} et lisez-la comme le paramètre {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

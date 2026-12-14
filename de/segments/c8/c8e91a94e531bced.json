@@ -1,0 +1,14 @@
+{
+  "hash": "c8e91a94e531bced",
+  "source": "Use the server/middleware/ directory to run code on every request, before the server routes and pages.",
+  "text": "Verwende das Verzeichnis server/middleware/, um Code bei jeder Anfrage auszuführen – noch vor den Server-Routen und Seiten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende das Verzeichnis server/middleware/, um Code bei jeder Anfrage auszuführen – noch vor den Server-Routen und Seiten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

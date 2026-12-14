@@ -1,0 +1,14 @@
+{
+  "hash": "2a9043016cb1f65c",
+  "source": "Without further configuration, the {0} connection uses SQLite, in development and on Node.js-compatible deployment presets. The data is stored in {1}: in your project root during development, and in the working directory of the server in production.",
+  "text": "Sans configuration supplémentaire, la connexion {0} utilise SQLite, en développement et sur les presets de déploiement compatibles avec Node.js. Les données sont stockées dans {1} : à la racine de votre projet en développement, et dans le répertoire de travail du serveur en production.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sans configuration supplémentaire, la connexion {0} utilise SQLite, en développement et sur les presets de déploiement compatibles avec Node.js. Les données sont stockées dans {1} : à la racine de votre projet en développement, et dans le répertoire de travail du serveur en production."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

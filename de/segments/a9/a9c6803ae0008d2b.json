@@ -1,0 +1,14 @@
+{
+  "hash": "a9c6803ae0008d2b",
+  "source": "Given the example above, the {0} route returns {1}. You can call it from your pages and components with {2} or {3}:",
+  "text": "Beim obigen Beispiel gibt die Route {0} den Wert {1} zurück. Du kannst sie in deinen Seiten und Komponenten mit {2} oder {3} aufrufen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Beim obigen Beispiel gibt die Route {0} den Wert {1} zurück. Du kannst sie in deinen Seiten und Komponenten mit {2} oder {3} aufrufen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

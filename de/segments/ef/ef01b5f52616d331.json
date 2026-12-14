@@ -1,0 +1,14 @@
+{
+  "hash": "ef01b5f52616d331",
+  "source": "What a {0} is called with.",
+  "text": "Womit ein {0} aufgerufen wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Womit ein {0} aufgerufen wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

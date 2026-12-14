@@ -1,0 +1,14 @@
+{
+  "hash": "7f851a296077de13",
+  "source": "The {0} file is also bundled into the server, so that server code can read it with {1} from {2}. This results in the following limitations:",
+  "text": "Le fichier {0} est également inclus dans le bundle du serveur, ce qui permet au code serveur de le lire avec {1} depuis {2}. Cela entraîne les limitations suivantes :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le fichier {0} est également inclus dans le bundle du serveur, ce qui permet au code serveur de le lire avec {1} depuis {2}. Cela entraîne les limitations suivantes :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3938be131d84983f",
+  "source": "{0}: the {1}forwarded headers{/1} to read the host and protocol from. None are read by default.",
+  "text": "{0} : les {1}en-têtes de transfert{/1} à partir desquels lire l'hôte et le protocole. Aucun n'est lu par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : les {1}en-têtes de transfert{/1} à partir desquels lire l'hôte et le protocole. Aucun n'est lu par défaut."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

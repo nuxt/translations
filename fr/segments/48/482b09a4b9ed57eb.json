@@ -1,0 +1,14 @@
+{
+  "hash": "482b09a4b9ed57eb",
+  "source": "How long an expired entry can be served with {0}, in seconds. Without it, an expired entry is served until the storage evicts it.",
+  "text": "Durée pendant laquelle une entrée expirée peut être servie avec {0}, en secondes. Sans cette option, une entrée expirée est servie jusqu'à ce que le stockage l'évince.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Durée pendant laquelle une entrée expirée peut être servie avec {0}, en secondes. Sans cette option, une entrée expirée est servie jusqu'à ce que le stockage l'évince."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

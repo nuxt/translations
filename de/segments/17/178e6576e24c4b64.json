@@ -1,0 +1,14 @@
+{
+  "hash": "178e6576e24c4b64",
+  "source": "Route metadata. Nitro v3 attaches it to a handler that isn't middleware, which reads it from {0}. It is not added to the OpenAPI document: see {1}Route Meta{/1}.",
+  "text": "Routen-Metadaten. Nitro v3 hängt sie an einen Handler an, der keine Middleware ist und sie aus {0} liest. Sie werden nicht in das OpenAPI-Dokument übernommen: siehe {1}Route Meta{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routen-Metadaten. Nitro v3 hängt sie an einen Handler an, der keine Middleware ist und sie aus {0} liest. Sie werden nicht in das OpenAPI-Dokument übernommen: siehe {1}Route Meta{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

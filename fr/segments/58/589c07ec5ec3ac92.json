@@ -1,0 +1,15 @@
+{
+  "hash": "589c07ec5ec3ac92",
+  "source": "Nuxt builds the Vue app (client and server-side rendering) separately from the server (API routes, server middleware, server plugins). They are bundled independently and run in different contexts. Code in the {0} directory is used in both, so it cannot import from either.",
+  "text": "Nuxt construit l'application Vue (rendu côté client et côté serveur) séparément du serveur (routes d'API, middleware serveur, plugins serveur). Ils sont assemblés indépendamment et s'exécutent dans des contextes différents. Le code du répertoire {0} est utilisé dans les deux, il ne peut donc importer ni l'un ni l'autre.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "3e09e089e9217069",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt construit l'application Vue (rendu côté client et côté serveur) séparément du serveur (routes d'API, middleware serveur, plugins serveur). Ils sont assemblés indépendamment et s'exécutent dans des contextes différents. Le code du répertoire {0} est utilisé dans les deux, il ne peut donc importer ni l'un ni l'autre."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

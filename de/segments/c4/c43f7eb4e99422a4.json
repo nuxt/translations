@@ -1,0 +1,15 @@
+{
+  "hash": "c43f7eb4e99422a4",
+  "source": "The top-level {0} option applies whichever {1} you use. Other options, such as {2} or {3}, can be set in {4}. {5} and {6} are added to the top-level lists.",
+  "text": "Die Option {0} auf oberster Ebene gilt unabhängig davon, welchen {1} du verwendest. Andere Optionen, wie {2} oder {3}, lassen sich in {4} festlegen. {5} und {6} werden zu den Listen auf oberster Ebene hinzugefügt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "fa7ab38b7fa7ec86",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Option {0} auf oberster Ebene gilt unabhängig davon, welchen {1} du verwendest. Andere Optionen, wie {2} oder {3}, lassen sich in {4} festlegen. {5} und {6} werden zu den Listen auf oberster Ebene hinzugefügt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

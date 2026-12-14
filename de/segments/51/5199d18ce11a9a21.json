@@ -1,0 +1,14 @@
+{
+  "hash": "5199d18ce11a9a21",
+  "source": "Import {0} and {1} from {2}.",
+  "text": "Importiere {0} und {1} aus {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiere {0} und {1} aus {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

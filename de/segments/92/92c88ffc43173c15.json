@@ -1,0 +1,14 @@
+{
+  "hash": "92c88ffc43173c15",
+  "source": "Return {0} to call the handler or function without the cache.",
+  "text": "Gib {0} zurück, um den Handler oder die Funktion ohne Cache aufzurufen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gib {0} zurück, um den Handler oder die Funktion ohne Cache aufzurufen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

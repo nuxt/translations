@@ -1,0 +1,14 @@
+{
+  "hash": "65b9581734911690",
+  "source": "Wrap any function in {0} from {1} to cache its result, such as a call to a slow API that several routes share:",
+  "text": "Umschließe eine beliebige Funktion mit {0} aus {1}, um ihr Ergebnis zwischenzuspeichern, zum Beispiel den Aufruf einer langsamen API, den sich mehrere Routes teilen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Umschließe eine beliebige Funktion mit {0} aus {1}, um ihr Ergebnis zwischenzuspeichern, zum Beispiel den Aufruf einer langsamen API, den sich mehrere Routes teilen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

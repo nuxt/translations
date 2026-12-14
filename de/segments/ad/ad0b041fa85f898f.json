@@ -1,0 +1,14 @@
+{
+  "hash": "ad0b041fa85f898f",
+  "source": "Use the server/types/ directory to auto-import types throughout your server code.",
+  "text": "Nutze das Verzeichnis server/types/, um Typen in deinem gesamten Servercode automatisch zu importieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nutze das Verzeichnis server/types/, um Typen in deinem gesamten Servercode automatisch zu importieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

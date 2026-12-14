@@ -1,0 +1,14 @@
+{
+  "hash": "69f4d7f081d6dbd6",
+  "source": "**Server plugins** that apply environment variables to the runtime config and validate it when the server starts, and that set {0} on error responses. In development, further plugins forward server logs and errors to the browser.",
+  "text": "**Des plugins serveur** qui appliquent les variables d'environnement au runtime config et le valident au démarrage du serveur, et qui définissent {0} sur les réponses d'erreur. En développement, d'autres plugins transmettent les logs et les erreurs du serveur au navigateur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Des plugins serveur** qui appliquent les variables d'environnement au runtime config et le valident au démarrage du serveur, et qui définissent {0} sur les réponses d'erreur. En développement, d'autres plugins transmettent les logs et les erreurs du serveur au navigateur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

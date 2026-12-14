@@ -1,0 +1,14 @@
+{
+  "hash": "17d608e43b6353e6",
+  "source": "To configure a driver with values that are only known at runtime, mount it in a {0}server plugin{/0} with values from your {1}runtime config{/1}:",
+  "text": "Um einen Treiber mit Werten zu konfigurieren, die erst zur Laufzeit bekannt sind, mounte ihn in einem {0}Server-Plugin{/0} mit Werten aus deiner {1}Laufzeitkonfiguration{/1}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um einen Treiber mit Werten zu konfigurieren, die erst zur Laufzeit bekannt sind, mounte ihn in einem {0}Server-Plugin{/0} mit Werten aus deiner {1}Laufzeitkonfiguration{/1}:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

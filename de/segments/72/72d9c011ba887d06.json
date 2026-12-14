@@ -1,0 +1,14 @@
+{
+  "hash": "72d9c011ba887d06",
+  "source": "To get accurate types, return the response from the handler rather than writing it to the underlying runtime response.",
+  "text": "Um genaue Typen zu erhalten, gib die Antwort aus dem Handler zurück, anstatt sie in die zugrunde liegende Laufzeit-Antwort zu schreiben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um genaue Typen zu erhalten, gib die Antwort aus dem Handler zurück, anstatt sie in die zugrunde liegende Laufzeit-Antwort zu schreiben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

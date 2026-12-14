@@ -1,0 +1,14 @@
+{
+  "hash": "607fa71d406734ec",
+  "source": "deriveSecret",
+  "text": "deriveSecret",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "deriveSecret"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

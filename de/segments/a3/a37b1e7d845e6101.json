@@ -1,0 +1,15 @@
+{
+  "hash": "a37b1e7d845e6101",
+  "source": "**See**: {0}Route rules documentation{/0}",
+  "text": "**Siehe**: {0}Dokumentation zu Routenregeln{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f58e95adcd08d69d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Siehe**: {0}Dokumentation zu Routenregeln{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

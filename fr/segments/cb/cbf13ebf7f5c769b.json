@@ -1,0 +1,14 @@
+{
+  "hash": "cbf13ebf7f5c769b",
+  "source": "{0}method suffixes{/0}, such as {1}",
+  "text": "les {0}suffixes de méthode{/0}, comme {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "les {0}suffixes de méthode{/0}, comme {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

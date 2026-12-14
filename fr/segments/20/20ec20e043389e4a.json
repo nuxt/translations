@@ -1,0 +1,14 @@
+{
+  "hash": "20ec20e043389e4a",
+  "source": "{0} holds the status, status text and headers of the response that the handler's return value is sent with. {1} is a standard {2} object.",
+  "text": "{0} contient le statut, le texte de statut et les en-têtes de la réponse avec lesquels la valeur de retour du handler est envoyée. {1} est un objet {2} standard.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} contient le statut, le texte de statut et les en-têtes de la réponse avec lesquels la valeur de retour du handler est envoyée. {1} est un objet {2} standard."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

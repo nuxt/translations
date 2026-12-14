@@ -1,0 +1,15 @@
+{
+  "hash": "c9457c3508128340",
+  "source": "**Note**: If your requests in a component go to an external API, you can use {0} and then make it empty using {1}Nuxt Environment Override Config{/1} ({2}) so all your requests will go to your server.",
+  "text": "**Note** : si les requêtes de votre composant ciblent une API externe, vous pouvez utiliser {0} puis le vider avec {1}Nuxt Environment Override Config{/1} ({2}) afin que toutes vos requêtes aillent vers votre serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "af03bd5532c90cec",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Note** : si les requêtes de votre composant ciblent une API externe, vous pouvez utiliser {0} puis le vider avec {1}Nuxt Environment Override Config{/1} ({2}) afin que toutes vos requêtes aillent vers votre serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1690ec988c2273a2",
+  "source": "A {0} whose {1} resolves to the serialized return type of the route handler. {2} resolves to one when the route is known and returns something other than a string, which is sent as text. For a route that can return either, the string is left out of the type, so {3} rejects on a response carrying the string, unless the string happens to be valid JSON, even when {4} is {5}. Bytes or a stream a route returns are also sent as they are: read them with {6}, {7} or {8} rather than {9}.",
+  "text": "Ein {0}, dessen {1} den serialisierten Rückgabetyp des Route-Handlers liefert. {2} liefert einen solchen, wenn die Route bekannt ist und etwas anderes als einen String zurückgibt, der als Text gesendet wird. Bei einer Route, die beides zurückgeben kann, wird der String aus dem Typ ausgeschlossen. Daher wird {3} bei einer Antwort mit dem String abgelehnt, es sei denn, der String ist zufällig gültiges JSON, selbst wenn {4} {5} ist. Bytes oder ein Stream, die eine Route zurückgibt, werden ebenfalls unverändert gesendet: Lies sie mit {6}, {7} oder {8} statt mit {9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}, dessen {1} den serialisierten Rückgabetyp des Route-Handlers liefert. {2} liefert einen solchen, wenn die Route bekannt ist und etwas anderes als einen String zurückgibt, der als Text gesendet wird. Bei einer Route, die beides zurückgeben kann, wird der String aus dem Typ ausgeschlossen. Daher wird {3} bei einer Antwort mit dem String abgelehnt, es sei denn, der String ist zufällig gültiges JSON, selbst wenn {4} {5} ist. Bytes oder ein Stream, die eine Route zurückgibt, werden ebenfalls unverändert gesendet: Lies sie mit {6}, {7} oder {8} statt mit {9}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5a2b533121089b9d",
+  "source": "With a Nitro server builder (the default), the server runs its server plugins when it starts. Each request then passes through the server middleware, unless a {0} or {1} route rule handles it first, and on to the matching route handler or, for a page, to the Nuxt renderer, which runs the rest of the steps below. Under {2}, page requests go straight to the renderer:",
+  "text": "Bei einem Nitro-Server-Builder (Standard) führt der Server seine Server-Plugins beim Start aus. Jede Anfrage durchläuft anschließend die Server-Middleware, sofern sie nicht zuvor von einer {0}- oder {1}-Route-Rule verarbeitet wird, und gelangt dann zum passenden Route-Handler oder – bei einer Seite – zum Nuxt-Renderer, der die restlichen der unten aufgeführten Schritte ausführt. Unter {2} gehen Seitenanfragen direkt an den Renderer:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bei einem Nitro-Server-Builder (Standard) führt der Server seine Server-Plugins beim Start aus. Jede Anfrage durchläuft anschließend die Server-Middleware, sofern sie nicht zuvor von einer {0}- oder {1}-Route-Rule verarbeitet wird, und gelangt dann zum passenden Route-Handler oder – bei einer Seite – zum Nuxt-Renderer, der die restlichen der unten aufgeführten Schritte ausführt. Unter {2} gehen Seitenanfragen direkt an den Renderer:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

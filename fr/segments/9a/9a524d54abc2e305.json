@@ -1,0 +1,14 @@
+{
+  "hash": "9a524d54abc2e305",
+  "source": "A secret for one purpose, derived from {0} with HKDF-SHA256: 32 bytes, hex-encoded. It is stable for as long as {1} is unchanged, and distinct for every purpose. The session utilities seal with one by default, and a module can use one in place of asking for a secret of its own.",
+  "text": "Un secret pour un usage donné, dérivé de {0} avec HKDF-SHA256 : 32 octets, encodés en hexadécimal. Il reste stable tant que {1} ne change pas, et il est distinct pour chaque usage. Les utilitaires de session scellent par défaut avec l'un d'eux, et un module peut en utiliser un au lieu de demander son propre secret.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un secret pour un usage donné, dérivé de {0} avec HKDF-SHA256 : 32 octets, encodés en hexadécimal. Il reste stable tant que {1} ne change pas, et il est distinct pour chaque usage. Les utilitaires de session scellent par défaut avec l'un d'eux, et un module peut en utiliser un au lieu de demander son propre secret."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

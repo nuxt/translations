@@ -1,0 +1,14 @@
+{
+  "hash": "506120a29b63c5be",
+  "source": "The experimental {0} builder does not serve the {1} directory, and warns when a project has one.",
+  "text": "Der experimentelle Builder {0} stellt das Verzeichnis {1} nicht bereit und gibt eine Warnung aus, wenn ein Projekt eines enthält.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der experimentelle Builder {0} stellt das Verzeichnis {1} nicht bereit und gibt eine Warnung aus, wenn ein Projekt eines enthält."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

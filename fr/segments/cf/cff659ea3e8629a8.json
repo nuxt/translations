@@ -1,0 +1,14 @@
+{
+  "hash": "cff659ea3e8629a8",
+  "source": "The headers of the incoming request are not forwarded when you make fetch requests in server routes. Use {0} to call a route of your app with the {1} and {2} headers of the incoming request forwarded:",
+  "text": "Les en-têtes de la requête entrante ne sont pas transmis lorsque vous effectuez des requêtes fetch dans les routes serveur. Utilisez {0} pour appeler une route de votre application en transmettant les en-têtes {1} et {2} de la requête entrante :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes de la requête entrante ne sont pas transmis lorsque vous effectuez des requêtes fetch dans les routes serveur. Utilisez {0} pour appeler une route de votre application en transmettant les en-têtes {1} et {2} de la requête entrante :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

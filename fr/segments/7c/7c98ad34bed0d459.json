@@ -1,0 +1,14 @@
+{
+  "hash": "7c98ad34bed0d459",
+  "source": "Enabling Tasks {0}",
+  "text": "Activer les tâches {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Activer les tâches {0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "0db822cb12df623f",
+  "source": "The {0} directory is served by the Nitro-based server builders: {1} (the default, running Nitro v3) and {2} (Nitro v2). Some features of the directory, such as {3}server plugins{/3}, {4}tasks{/4} and {5}server assets{/5}, exist only on Nitro and are marked as such.",
+  "text": "Das Verzeichnis {0} wird von den Nitro-basierten Server-Buildern bereitgestellt: {1} (der Standard, auf Basis von Nitro v3) und {2} (Nitro v2). Einige Funktionen des Verzeichnisses, etwa {3}Server-Plugins{/3}, {4}Tasks{/4} und {5}Server-Assets{/5}, gibt es nur mit Nitro und sind entsprechend gekennzeichnet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Verzeichnis {0} wird von den Nitro-basierten Server-Buildern bereitgestellt: {1} (der Standard, auf Basis von Nitro v3) und {2} (Nitro v2). Einige Funktionen des Verzeichnisses, etwa {3}Server-Plugins{/3}, {4}Tasks{/4} und {5}Server-Assets{/5}, gibt es nur mit Nitro und sind entsprechend gekennzeichnet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "679aae12372c4bbe",
+  "source": "Values interpolated into {0} are bound as parameters, so they are safe from SQL injection. {1} runs a raw SQL string, and {2} prepares a statement to run several times.",
+  "text": "In {0} eingesetzte Werte werden als Parameter gebunden und sind daher vor SQL-Injection geschützt. {1} führt einen rohen SQL-String aus, und {2} bereitet eine Anweisung vor, die mehrfach ausgeführt werden soll.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In {0} eingesetzte Werte werden als Parameter gebunden und sind daher vor SQL-Injection geschützt. {1} führt einen rohen SQL-String aus, und {2} bereitet eine Anweisung vor, die mehrfach ausgeführt werden soll."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

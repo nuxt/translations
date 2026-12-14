@@ -1,0 +1,14 @@
+{
+  "hash": "570079c4c208efa6",
+  "source": "{0}: the path of the route, relative to {1}. Start it with {2}.",
+  "text": "{0} : le chemin de la route, relatif à {1}. Commencez-le par {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : le chemin de la route, relatif à {1}. Commencez-le par {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

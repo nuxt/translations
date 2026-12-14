@@ -1,0 +1,14 @@
+{
+  "hash": "fb06d2111c084e90",
+  "source": "Database support is experimental.",
+  "text": "La prise en charge des bases de données est expérimentale.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La prise en charge des bases de données est expérimentale."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

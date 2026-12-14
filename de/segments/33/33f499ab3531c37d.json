@@ -1,0 +1,14 @@
+{
+  "hash": "33f499ab3531c37d",
+  "source": "{0}, {1} or nothing, to accept the input as it is. When a validator function returns {2}, the utility resolves to the original input, not to {3}. A Standard Schema's output, by contrast, may be {4}.",
+  "text": "{0}, {1} oder nichts, um die Eingabe unverändert zu akzeptieren. Gibt eine Validierungsfunktion {2} zurück, wird die Utility zur ursprünglichen Eingabe aufgelöst, nicht zu {3}. Die Ausgabe eines Standard Schemas kann dagegen {4} sein.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} oder nichts, um die Eingabe unverändert zu akzeptieren. Gibt eine Validierungsfunktion {2} zurück, wird die Utility zur ursprünglichen Eingabe aufgelöst, nicht zu {3}. Die Ausgabe eines Standard Schemas kann dagegen {4} sein."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

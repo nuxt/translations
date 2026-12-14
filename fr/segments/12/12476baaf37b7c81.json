@@ -1,0 +1,14 @@
+{
+  "hash": "12476baaf37b7c81",
+  "source": "Use {0} with a Standard Schema, such as a Zod or Valibot schema, to validate the body and type it.",
+  "text": "Utilisez {0} avec un Standard Schema, tel qu'un schéma Zod ou Valibot, pour valider le corps et le typer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez {0} avec un Standard Schema, tel qu'un schéma Zod ou Valibot, pour valider le corps et le typer."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

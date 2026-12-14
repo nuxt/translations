@@ -1,0 +1,14 @@
+{
+  "hash": "29d81e814f29c3d6",
+  "source": "In server code, {0} from {1} calls a route of your app in-process and returns a {2}. Every official server builder supports it, and under a server builder that doesn't, it rejects with a {3}. By default, it forwards the {4} and {5} headers of the incoming request.",
+  "text": "Im Servercode ruft {0} aus {1} eine Route deiner App im selben Prozess auf und gibt ein {2} zurück. Jeder offizielle Server-Builder unterstützt dies; bei einem Server-Builder, der es nicht unterstützt, wird es mit einem {3} abgelehnt. Standardmäßig leitet es die Header {4} und {5} der eingehenden Anfrage weiter.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Im Servercode ruft {0} aus {1} eine Route deiner App im selben Prozess auf und gibt ein {2} zurück. Jeder offizielle Server-Builder unterstützt dies; bei einem Server-Builder, der es nicht unterstützt, wird es mit einem {3} abgelehnt. Standardmäßig leitet es die Header {4} und {5} der eingehenden Anfrage weiter."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

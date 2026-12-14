@@ -1,0 +1,14 @@
+{
+  "hash": "96b4da914375ee8b",
+  "source": "Files in {0} are served as they are at the root of your site. Server assets are not served over HTTP: only your server code can read them, and they are included in your server build, so they are available wherever the server is deployed.",
+  "text": "Dateien in {0} werden unverändert im Stammverzeichnis deiner Website ausgeliefert. Server-Assets werden nicht per HTTP ausgeliefert: Nur dein Servercode kann sie lesen, und sie sind im Build deines Servers enthalten, sodass sie überall verfügbar sind, wo der Server bereitgestellt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dateien in {0} werden unverändert im Stammverzeichnis deiner Website ausgeliefert. Server-Assets werden nicht per HTTP ausgeliefert: Nur dein Servercode kann sie lesen, und sie sind im Build deines Servers enthalten, sodass sie überall verfügbar sind, wo der Server bereitgestellt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

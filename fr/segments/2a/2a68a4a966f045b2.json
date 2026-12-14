@@ -1,0 +1,14 @@
+{
+  "hash": "2a68a4a966f045b2",
+  "source": "Query an SQL database from your server routes with Nitro.",
+  "text": "Interrogez une base de données SQL depuis vos routes serveur avec Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Interrogez une base de données SQL depuis vos routes serveur avec Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

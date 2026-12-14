@@ -1,0 +1,14 @@
+{
+  "hash": "4e885656324136e4",
+  "source": "To run tasks on a schedule, map {0}cron expressions{/0} to task names in {1}:",
+  "text": "Um Tasks nach einem Zeitplan auszuführen, ordne in {1} {0}Cron-Ausdrücke{/0} den Task-Namen zu:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um Tasks nach einem Zeitplan auszuführen, ordne in {1} {0}Cron-Ausdrücke{/0} den Task-Namen zu:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3a727b4f287eebef",
+  "source": "**An error handler** that returns JSON error responses for server routes, or picks the format from the request headers with {0} disabled. Setting {1} replaces it. See {2}Error Handler{/2}.",
+  "text": "**Un gestionnaire d'erreurs** qui renvoie des réponses d'erreur JSON pour les routes serveur, ou choisit le format à partir des en-têtes de la requête lorsque {0} est désactivé. Définir {1} le remplace. Voir {2}Gestionnaire d'erreurs{/2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Un gestionnaire d'erreurs** qui renvoie des réponses d'erreur JSON pour les routes serveur, ou choisit le format à partir des en-têtes de la requête lorsque {0} est désactivé. Définir {1} le remplace. Voir {2}Gestionnaire d'erreurs{/2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

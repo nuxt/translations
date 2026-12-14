@@ -1,0 +1,14 @@
+{
+  "hash": "2195bac922daabfd",
+  "source": "the OpenAPI document at {0}",
+  "text": "le document OpenAPI à l'adresse {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "le document OpenAPI à l'adresse {0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e30cfcf82d00d1dc",
+  "source": "{0} is {1} by default, so production builds don't serve the document. Set it to {2} to generate the document when it is requested, or to {3} to generate it at build time. With {4}, Nitro adds the document and UI routes to the routes it prerenders.",
+  "text": "{0} vaut {1} par défaut, donc les builds de production ne servent pas le document. Définissez-le à {2} pour générer le document lorsqu'il est demandé, ou à {3} pour le générer au moment du build. Avec {4}, Nitro ajoute les routes du document et de l'interface aux routes qu'il prérend.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} vaut {1} par défaut, donc les builds de production ne servent pas le document. Définissez-le à {2} pour générer le document lorsqu'il est demandé, ou à {3} pour le générer au moment du build. Avec {4}, Nitro ajoute les routes du document et de l'interface aux routes qu'il prérend."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

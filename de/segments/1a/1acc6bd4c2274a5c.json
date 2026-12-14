@@ -1,0 +1,14 @@
+{
+  "hash": "1acc6bd4c2274a5c",
+  "source": "A Nuxt application has two sides: the Vue app, which renders on the server and hydrates in the browser, and the server, which is the code in your {0} directory: API routes, server middleware and the utilities they share. Nuxt builds and deploys both together.",
+  "text": "Eine Nuxt-Anwendung hat zwei Seiten: die Vue-App, die auf dem Server gerendert und im Browser hydratisiert wird, und den Server, also den Code in deinem Verzeichnis {0}: API-Routen, Server-Middleware und die Hilfsfunktionen, die sie gemeinsam nutzen. Nuxt erzeugt und stellt beides gemeinsam bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Nuxt-Anwendung hat zwei Seiten: die Vue-App, die auf dem Server gerendert und im Browser hydratisiert wird, und den Server, also den Code in deinem Verzeichnis {0}: API-Routen, Server-Middleware und die Hilfsfunktionen, die sie gemeinsam nutzen. Nuxt erzeugt und stellt beides gemeinsam bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

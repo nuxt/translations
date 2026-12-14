@@ -1,0 +1,14 @@
+{
+  "hash": "c7afc4f9d230c9a7",
+  "source": "Types exported from the files in {0} are auto-imported in the server context only, so you can reference them in server routes, middleware, plugins and utilities without importing them. Types that are also needed in the Vue app belong in {1} instead.",
+  "text": "Les types exportés depuis les fichiers de {0} sont importés automatiquement uniquement dans le contexte serveur, ce qui vous permet de les référencer dans les routes serveur, les middleware, les plugins et les utilitaires sans les importer. Les types également nécessaires dans l'application Vue doivent plutôt se trouver dans {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les types exportés depuis les fichiers de {0} sont importés automatiquement uniquement dans le contexte serveur, ce qui vous permet de les référencer dans les routes serveur, les middleware, les plugins et les utilitaires sans les importer. Les types également nécessaires dans l'application Vue doivent plutôt se trouver dans {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

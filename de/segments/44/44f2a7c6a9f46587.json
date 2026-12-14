@@ -1,0 +1,14 @@
+{
+  "hash": "44f2a7c6a9f46587",
+  "source": "Adds a server handler to be used only in development mode. This handler will be excluded from production build.",
+  "text": "Fügt einen Server-Handler hinzu, der nur im Entwicklungsmodus verwendet wird. Dieser Handler wird vom Build für die Produktion ausgeschlossen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fügt einen Server-Handler hinzu, der nur im Entwicklungsmodus verwendet wird. Dieser Handler wird vom Build für die Produktion ausgeschlossen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

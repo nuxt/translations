@@ -1,0 +1,14 @@
+{
+  "hash": "a73bdcfb2ad08b2d",
+  "source": "{0}: what the secret is for. Namespace it to what owns it, such as a module name.",
+  "text": "{0} : à quoi sert le secret. Placez-le dans l'espace de noms de son propriétaire, par exemple un nom de module.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : à quoi sert le secret. Placez-le dans l'espace de noms de son propriétaire, par exemple un nom de module."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "094b20ecd0728f1a",
+  "source": "File paths are compared as strings, so {0} runs before {1}. Pad the numbers with zeros to keep them in order.",
+  "text": "Dateipfade werden als Zeichenketten verglichen, daher wird {0} vor {1} ausgeführt. Fülle die Zahlen mit Nullen auf, damit die Reihenfolge stimmt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dateipfade werden als Zeichenketten verglichen, daher wird {0} vor {1} ausgeführt. Fülle die Zahlen mit Nullen auf, damit die Reihenfolge stimmt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

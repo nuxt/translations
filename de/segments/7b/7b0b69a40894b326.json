@@ -1,0 +1,14 @@
+{
+  "hash": "7b0b69a40894b326",
+  "source": "The {0} and {1} {2}route rules{/2} are applied before server middleware runs. A request that one of them handles never reaches your middleware, and may be handled by your hosting platform without reaching your server at all.",
+  "text": "Die {2}Routenregeln{/2} {0} und {1} werden angewendet, bevor die Server-Middleware läuft. Eine Anfrage, die eine davon verarbeitet, erreicht deine Middleware nie und wird möglicherweise von deiner Hosting-Plattform bedient, ohne deinen Server überhaupt zu erreichen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {2}Routenregeln{/2} {0} und {1} werden angewendet, bevor die Server-Middleware läuft. Eine Anfrage, die eine davon verarbeitet, erreicht deine Middleware nie und wird möglicherweise von deiner Hosting-Plattform bedient, ohne deinen Server überhaupt zu erreichen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "b9c356a23bf0a8f7",
+  "source": "Server routes without the {0} prefix, such as a generated {1}.",
+  "text": "Routes serveur sans le préfixe {0}, comme un fichier {1} généré.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routes serveur sans le préfixe {0}, comme un fichier {1} généré."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

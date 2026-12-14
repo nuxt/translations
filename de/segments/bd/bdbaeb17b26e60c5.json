@@ -1,0 +1,14 @@
+{
+  "hash": "bdbaeb17b26e60c5",
+  "source": "With {0}, route rules also match a request whose path differs only in casing.",
+  "text": "Mit {0} greifen Route-Rules auch bei einer Anfrage, deren Pfad sich nur in der Groß- und Kleinschreibung unterscheidet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} greifen Route-Rules auch bei einer Anfrage, deren Pfad sich nur in der Groß- und Kleinschreibung unterscheidet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

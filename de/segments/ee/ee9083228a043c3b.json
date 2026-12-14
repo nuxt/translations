@@ -1,0 +1,14 @@
+{
+  "hash": "ee9083228a043c3b",
+  "source": "An HTML document with a {0} tag pointing at {1}, so a client that ignores the status still follows the redirect. The {2} of the response is set to {3}.",
+  "text": "Ein HTML-Dokument mit einem {0}-Tag, der auf {1} zeigt, sodass ein Client, der den Status ignoriert, der Umleitung trotzdem folgt. Der {2} der Antwort wird auf {3} gesetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein HTML-Dokument mit einem {0}-Tag, der auf {1} zeigt, sodass ein Client, der den Status ignoriert, der Umleitung trotzdem folgt. Der {2} der Antwort wird auf {3} gesetzt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

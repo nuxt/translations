@@ -1,0 +1,14 @@
+{
+  "hash": "821524b7de7f6b2a",
+  "source": "{0} parses a JSON or URL-encoded body. The {1} suffix in the file name above limits the route to {2} requests.",
+  "text": "{0} analyse un corps JSON ou encodé en URL. Le suffixe {1} dans le nom de fichier ci-dessus limite la route aux requêtes {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} analyse un corps JSON ou encodé en URL. Le suffixe {1} dans le nom de fichier ci-dessus limite la route aux requêtes {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

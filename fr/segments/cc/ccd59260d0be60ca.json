@@ -1,0 +1,14 @@
+{
+  "hash": "ccd59260d0be60ca",
+  "source": "{0} and {1} accept these options:",
+  "text": "{0} et {1} acceptent ces options :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} acceptent ces options :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

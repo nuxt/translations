@@ -1,0 +1,14 @@
+{
+  "hash": "7b0b8eab5af2bce4",
+  "source": "The query string is removed, so {0} returns an empty object. List the parameters to keep with {1}, or set it to {2} to keep them all.",
+  "text": "La chaîne de requête est supprimée, donc {0} renvoie un objet vide. Listez les paramètres à conserver avec {1}, ou définissez-le à {2} pour tous les conserver.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La chaîne de requête est supprimée, donc {0} renvoie un objet vide. Listez les paramètres à conserver avec {1}, ou définissez-le à {2} pour tous les conserver."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cf37bafbf6807982",
+  "source": "Set defaults for every cached handler, cached function and {0} route rule with {1}:",
+  "text": "Définissez des valeurs par défaut pour chaque gestionnaire mis en cache, chaque fonction mise en cache et chaque règle de route {0} avec {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définissez des valeurs par défaut pour chaque gestionnaire mis en cache, chaque fonction mise en cache et chaque règle de route {0} avec {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

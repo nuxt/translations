@@ -1,0 +1,14 @@
+{
+  "hash": "9ae91b18fdce4962",
+  "source": "{0}: a Standard Schema, or a function returning a {1}.",
+  "text": "{0}: ein Standard Schema oder eine Funktion, die ein {1} zurückgibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: ein Standard Schema oder eine Funktion, die ein {1} zurückgibt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

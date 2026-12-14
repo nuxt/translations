@@ -1,0 +1,14 @@
+{
+  "hash": "fc5a07d52bf111b2",
+  "source": "Server handlers registered with the configured {0}.",
+  "text": "Server-Handler, die mit der konfigurierten {0} registriert werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Handler, die mit der konfigurierten {0} registriert werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

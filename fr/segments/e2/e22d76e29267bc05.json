@@ -1,0 +1,15 @@
+{
+  "hash": "e22d76e29267bc05",
+  "source": "Register hooks that run when the server shuts down.",
+  "text": "Enregistrer des hooks exécutés à l'arrêt du serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "5d3ffda95c34d3d9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Enregistrer des hooks exécutés à l'arrêt du serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

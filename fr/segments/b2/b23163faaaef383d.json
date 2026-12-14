@@ -1,0 +1,14 @@
+{
+  "hash": "b23163faaaef383d",
+  "source": "The function name, or a hash of its source",
+  "text": "Le nom de la fonction, ou un hash de son code source",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le nom de la fonction, ou un hash de son code source"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

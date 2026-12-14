@@ -1,0 +1,14 @@
+{
+  "hash": "cccd0efbcc867779",
+  "source": "The validated value, which the utility resolves to.",
+  "text": "Der validierte Wert, zu dem die Utility aufgelöst wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der validierte Wert, zu dem die Utility aufgelöst wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

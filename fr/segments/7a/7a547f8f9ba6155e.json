@@ -1,0 +1,14 @@
+{
+  "hash": "7a547f8f9ba6155e",
+  "source": "Requests for files in {0} may be served before middleware runs, or by your hosting platform without reaching your server at all, so do not rely on middleware to protect them.",
+  "text": "Les requêtes de fichiers dans {0} peuvent être servies avant l'exécution des middleware, ou par votre plateforme d'hébergement sans atteindre votre serveur, donc ne comptez pas sur un middleware pour les protéger.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les requêtes de fichiers dans {0} peuvent être servies avant l'exécution des middleware, ou par votre plateforme d'hébergement sans atteindre votre serveur, donc ne comptez pas sur un middleware pour les protéger."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "b3909155846fb6cd",
+  "source": "Adds a server handler. Use this if you want to create server middleware or a custom route.",
+  "text": "Fügt einen Server-Handler hinzu. Verwende dies, wenn du eine Server-Middleware oder eine eigene Route erstellen möchtest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fügt einen Server-Handler hinzu. Verwende dies, wenn du eine Server-Middleware oder eine eigene Route erstellen möchtest."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

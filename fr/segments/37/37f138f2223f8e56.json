@@ -1,0 +1,14 @@
+{
+  "hash": "37f138f2223f8e56",
+  "source": "{0} defaults to {1}, so a request that finds an expired entry waits for a fresh value. Set {2} (or use the {3} route rule) where serving a stale entry is acceptable, or set it for everything with {4}.",
+  "text": "{0} vaut {1} par défaut, donc une requête qui trouve une entrée expirée attend une nouvelle valeur. Définissez {2} (ou utilisez la règle de route {3}) lorsque servir une entrée périmée est acceptable, ou définissez-le pour tout avec {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} vaut {1} par défaut, donc une requête qui trouve une entrée expirée attend une nouvelle valeur. Définissez {2} (ou utilisez la règle de route {3}) lorsque servir une entrée périmée est acceptable, ou définissez-le pour tout avec {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5b23e1cc327b2e15",
+  "source": "The top-level {0} option holds the options every server builder reads: {1}, {2} and {3}. Options that control how the prerenderer runs go in {4}. {5} reads {6}, {7}, {8} and {9} from there too, while options such as {10} only apply on Nitro, and {11} only on Nitro v3.",
+  "text": "L'option {0} de premier niveau contient les options que lit chaque builder de serveur : {1}, {2} et {3}. Les options qui contrôlent l'exécution du prérendu se placent dans {4}. {5} y lit aussi {6}, {7}, {8} et {9}, tandis que des options comme {10} ne s'appliquent qu'avec Nitro, et {11} uniquement avec Nitro v3.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option {0} de premier niveau contient les options que lit chaque builder de serveur : {1}, {2} et {3}. Les options qui contrôlent l'exécution du prérendu se placent dans {4}. {5} y lit aussi {6}, {7}, {8} et {9}, tandis que des options comme {10} ne s'appliquent qu'avec Nitro, et {11} uniquement avec Nitro v3."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4149a43b88208807",
+  "source": "When handling server requests, you might need to perform asynchronous tasks that shouldn't block the response to the client (for example, caching and logging). Use {0} to await a promise in the background without delaying the response.",
+  "text": "Lors du traitement des requêtes serveur, vous pouvez avoir besoin d'exécuter des tâches asynchrones qui ne doivent pas bloquer la réponse au client (par exemple, la mise en cache et la journalisation). Utilisez {0} pour attendre une promesse en arrière-plan sans retarder la réponse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lors du traitement des requêtes serveur, vous pouvez avoir besoin d'exécuter des tâches asynchrones qui ne doivent pas bloquer la réponse au client (par exemple, la mise en cache et la journalisation). Utilisez {0} pour attendre une promesse en arrière-plan sans retarder la réponse."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

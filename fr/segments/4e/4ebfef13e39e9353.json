@@ -1,0 +1,14 @@
+{
+  "hash": "4ebfef13e39e9353",
+  "source": "A file named {0} registers a catch-all route. For example, {1} handles any path below {2}, such as {3}, that no other route matches. With the default server builder, it also handles {4} itself.",
+  "text": "Un fichier nommé {0} enregistre une route catch-all. Par exemple, {1} gère tout chemin situé sous {2}, tel que {3}, qu'aucune autre route ne correspond. Avec le builder de serveur par défaut, il gère aussi {4} lui-même.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un fichier nommé {0} enregistre une route catch-all. Par exemple, {1} gère tout chemin situé sous {2}, tel que {3}, qu'aucune autre route ne correspond. Avec le builder de serveur par défaut, il gère aussi {4} lui-même."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

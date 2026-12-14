@@ -1,0 +1,14 @@
+{
+  "hash": "5557f667c8dd30d3",
+  "source": "Files in {0} run on every request, before the matching server route or page.",
+  "text": "Dateien in {0} werden bei jeder Anfrage ausgeführt, noch vor der passenden Server-Route oder Seite.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dateien in {0} werden bei jeder Anfrage ausgeführt, noch vor der passenden Server-Route oder Seite."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "80506a041217c45e",
+  "source": "The error message.",
+  "text": "Le message d'erreur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le message d'erreur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

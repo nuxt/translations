@@ -1,0 +1,15 @@
+{
+  "hash": "a75529aa65a9072f",
+  "source": "{0} sets the status (and optionally the statusText) of the response for the page being rendered.",
+  "text": "{0} setzt den Status (und optional den statusText) der Antwort für die Seite, die gerade gerendert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a08563d9976a0b48",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} setzt den Status (und optional den statusText) der Antwort für die Seite, die gerade gerendert wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

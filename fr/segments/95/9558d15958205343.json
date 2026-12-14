@@ -1,0 +1,14 @@
+{
+  "hash": "9558d15958205343",
+  "source": "Use the {0} property to pass data back to the client. When handling the error with {1}, the custom data is available at {2}. Anything in {3} reaches the client. Avoid putting dynamic user input in the message, to avoid potential security issues.",
+  "text": "Utilisez la propriété {0} pour renvoyer des données au client. Lorsque vous gérez l'erreur avec {1}, les données personnalisées sont disponibles dans {2}. Tout ce qui se trouve dans {3} parvient au client. Évitez d'inclure des saisies dynamiques de l'utilisateur dans le message, afin de prévenir d'éventuels problèmes de sécurité.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez la propriété {0} pour renvoyer des données au client. Lorsque vous gérez l'erreur avec {1}, les données personnalisées sont disponibles dans {2}. Tout ce qui se trouve dans {3} parvient au client. Évitez d'inclure des saisies dynamiques de l'utilisateur dans le message, afin de prévenir d'éventuels problèmes de sécurité."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "9ca41cc1ed7d04fa",
+  "source": "You can now call this API on {0} and get {1}.",
+  "text": "Vous pouvez maintenant appeler cette API sur {0} et obtenir {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vous pouvez maintenant appeler cette API sur {0} et obtenir {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

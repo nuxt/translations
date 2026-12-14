@@ -1,0 +1,14 @@
+{
+  "hash": "5b18d18036896bd1",
+  "source": "A handler responds by returning a value, and may be {0}. It can return:",
+  "text": "Un handler répond en retournant une valeur et peut être {0}. Il peut retourner :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un handler répond en retournant une valeur et peut être {0}. Il peut retourner :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

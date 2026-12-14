@@ -1,0 +1,14 @@
+{
+  "hash": "e61a18cd9baaa4c3",
+  "source": "Cached routes key on the path only, and drop the query string before the handler or page runs. List the parameters a route needs in {0}:",
+  "text": "Gecachte Routen bilden ihren Schlüssel nur aus dem Pfad und verwerfen den Query-String, bevor der Handler oder die Seite ausgeführt wird. Führe die Parameter, die eine Route benötigt, in {0} auf:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gecachte Routen bilden ihren Schlüssel nur aus dem Pfad und verwerfen den Query-String, bevor der Handler oder die Seite ausgeführt wird. Führe die Parameter, die eine Route benötigt, in {0} auf:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

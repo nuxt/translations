@@ -1,0 +1,14 @@
+{
+  "hash": "0a0b667e43096599",
+  "source": "Imported from {0} and {1}, as shown in these pages",
+  "text": "Importiert aus {0} und {1}, wie auf diesen Seiten gezeigt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiert aus {0} und {1}, wie auf diesen Seiten gezeigt"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

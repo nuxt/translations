@@ -1,0 +1,15 @@
+{
+  "hash": "78e6e138a2b70c2c",
+  "source": "A handler receives it when it is wrapped in {0} from {1}. To set, read, append or remove a response header, use {2} directly: it is a standard {3} object.",
+  "text": "Ein Handler erhält es, wenn er in {0} von {1} eingebunden ist. Um einen Antwort-Header zu setzen, zu lesen, anzuhängen oder zu entfernen, verwende direkt {2}: Es ist ein Standard-{3}-Objekt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "6cc3130a4d806afc",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Handler erhält es, wenn er in {0} von {1} eingebunden ist. Um einen Antwort-Header zu setzen, zu lesen, anzuhängen oder zu entfernen, verwende direkt {2}: Es ist ein Standard-{3}-Objekt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

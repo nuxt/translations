@@ -1,0 +1,14 @@
+{
+  "hash": "34548a3f2161f147",
+  "source": "If set to {0}, the type will be added to the server context. It is added through the {1} hook, which only Nitro server builders call.",
+  "text": "Si la valeur est {0}, le type sera ajouté au contexte serveur. Il est ajouté via le hook {1}, que seuls les builders de serveur Nitro appellent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si la valeur est {0}, le type sera ajouté au contexte serveur. Il est ajouté via le hook {1}, que seuls les builders de serveur Nitro appellent."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

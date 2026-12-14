@@ -1,0 +1,14 @@
+{
+  "hash": "54ebfdde2e6451b8",
+  "source": "This example uses Nitro v3. On {0} (Nitro v2), see the {1}Nitro v2 names{/1}.",
+  "text": "Dieses Beispiel verwendet Nitro v3. Für {0} (Nitro v2) siehe die {1}Namen in Nitro v2{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dieses Beispiel verwendet Nitro v3. Für {0} (Nitro v2) siehe die {1}Namen in Nitro v2{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

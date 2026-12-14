@@ -1,0 +1,14 @@
+{
+  "hash": "3ca5cb1007e22423",
+  "source": "Nuxt builds with Nitro v3 by default. The runtime your project installs selects the server builder:",
+  "text": "Nuxt construit avec Nitro v3 par défaut. Le runtime installé dans votre projet détermine le server builder :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt construit avec Nitro v3 par défaut. Le runtime installé dans votre projet détermine le server builder :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

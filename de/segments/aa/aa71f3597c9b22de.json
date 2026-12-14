@@ -1,0 +1,14 @@
+{
+  "hash": "aa71f3597c9b22de",
+  "source": "a {0}Swagger UI{/0} at {1}",
+  "text": "eine {0}Swagger UI{/0} unter {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "eine {0}Swagger UI{/0} unter {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

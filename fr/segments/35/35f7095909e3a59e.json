@@ -1,0 +1,14 @@
+{
+  "hash": "35f7095909e3a59e",
+  "source": "Whether the error was not handled by the application.",
+  "text": "Indique si l'erreur n'a pas été gérée par l'application.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique si l'erreur n'a pas été gérée par l'application."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

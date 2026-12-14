@@ -1,0 +1,14 @@
+{
+  "hash": "72cd011190b8d0d6",
+  "source": "If no errors are thrown, a status code of {0} is returned. Any uncaught error returns a {1}.",
+  "text": "Wenn kein Fehler ausgelöst wird, wird der Statuscode {0} zurückgegeben. Jeder nicht abgefangene Fehler liefert {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn kein Fehler ausgelöst wird, wird der Statuscode {0} zurückgegeben. Jeder nicht abgefangene Fehler liefert {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

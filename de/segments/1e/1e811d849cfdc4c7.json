@@ -1,0 +1,14 @@
+{
+  "hash": "1e811d849cfdc4c7",
+  "source": "The session API is stable, but the format of the sealed cookie may change in a minor release: Nuxt plans to move to an AES-GCM based seal once {0} publishes one. Existing sessions are then read in the old format and resealed in the new one on their next write, so users are not signed out.",
+  "text": "Die Session-API ist stabil, doch das Format des versiegelten Cookies kann sich in einem Minor-Release ändern: Nuxt plant den Wechsel zu einer AES-GCM-basierten Versiegelung, sobald {0} eine solche veröffentlicht. Bestehende Sessions werden dann im alten Format gelesen und beim nächsten Schreiben im neuen Format erneut versiegelt, sodass Nutzende nicht abgemeldet werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Session-API ist stabil, doch das Format des versiegelten Cookies kann sich in einem Minor-Release ändern: Nuxt plant den Wechsel zu einer AES-GCM-basierten Versiegelung, sobald {0} eine solche veröffentlicht. Bestehende Sessions werden dann im alten Format gelesen und beim nächsten Schreiben im neuen Format erneut versiegelt, sodass Nutzende nicht abgemeldet werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

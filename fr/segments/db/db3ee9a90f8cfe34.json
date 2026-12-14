@@ -1,0 +1,14 @@
+{
+  "hash": "db3ee9a90f8cfe34",
+  "source": "In the Vue app, use the {0} composable, which only exposes the {1} keys on the client.",
+  "text": "Dans l'application Vue, utilisez le composable {0}, qui n'expose côté client que les clés {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans l'application Vue, utilisez le composable {0}, qui n'expose côté client que les clés {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

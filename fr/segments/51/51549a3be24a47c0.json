@@ -1,0 +1,14 @@
+{
+  "hash": "51549a3be24a47c0",
+  "source": "{0} The database layer is part of Nitro, and works the same way on {1} (Nitro v2), apart from the {2}import{/2}. {3} doesn't serve the {4} directory, so it isn't available there.",
+  "text": "{0} La couche de base de données fait partie de Nitro et fonctionne de la même manière sur {1} (Nitro v2), à l'exception de l'{2}import{/2}. {3} ne sert pas le répertoire {4}, elle n'y est donc pas disponible.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} La couche de base de données fait partie de Nitro et fonctionne de la même manière sur {1} (Nitro v2), à l'exception de l'{2}import{/2}. {3} ne sert pas le répertoire {4}, elle n'y est donc pas disponible."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

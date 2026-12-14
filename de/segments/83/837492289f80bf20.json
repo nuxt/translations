@@ -1,0 +1,14 @@
+{
+  "hash": "837492289f80bf20",
+  "source": "{0}: The path to the file defining the handler.",
+  "text": "{0}: Der Pfad zur Datei, die den Handler definiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: Der Pfad zur Datei, die den Handler definiert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

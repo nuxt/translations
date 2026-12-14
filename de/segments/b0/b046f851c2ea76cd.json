@@ -1,0 +1,14 @@
+{
+  "hash": "b046f851c2ea76cd",
+  "source": "The {0} of the request, or an empty string when there is none.",
+  "text": "Der {0} der Anfrage oder ein leerer String, wenn keiner vorhanden ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der {0} der Anfrage oder ein leerer String, wenn keiner vorhanden ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

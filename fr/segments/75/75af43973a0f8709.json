@@ -1,0 +1,14 @@
+{
+  "hash": "75af43973a0f8709",
+  "source": "a JSON-serializable value, such as an object or an array, is sent as JSON",
+  "text": "une valeur sérialisable en JSON, comme un objet ou un tableau, est envoyée en JSON",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "une valeur sérialisable en JSON, comme un objet ou un tableau, est envoyée en JSON"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

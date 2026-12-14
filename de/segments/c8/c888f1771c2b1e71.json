@@ -1,0 +1,14 @@
+{
+  "hash": "c888f1771c2b1e71",
+  "source": "A handler's return value is the response body (see {0}Return Values{/0}). The status and headers sent with it are set on {1}.",
+  "text": "Der Rückgabewert eines Handlers ist der Body der Antwort (siehe {0}Rückgabewerte{/0}). Status und Header, die mit ihr gesendet werden, werden auf {1} festgelegt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Rückgabewert eines Handlers ist der Body der Antwort (siehe {0}Rückgabewerte{/0}). Status und Header, die mit ihr gesendet werden, werden auf {1} festgelegt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

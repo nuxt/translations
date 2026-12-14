@@ -1,0 +1,14 @@
+{
+  "hash": "cb28e81a8ddd635e",
+  "source": "On {0}, import {1} from {2}. Setting {3} there replaces the inferred path parameters, so list them in {4} too. The {5} and {6} options are the same.",
+  "text": "Sur {0}, importez {1} depuis {2}. Définir {3} à cet endroit remplace les paramètres de chemin déduits, donc listez-les aussi dans {4}. Les options {5} et {6} fonctionnent de la même manière.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sur {0}, importez {1} depuis {2}. Définir {3} à cet endroit remplace les paramètres de chemin déduits, donc listez-les aussi dans {4}. Les options {5} et {6} fonctionnent de la même manière."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

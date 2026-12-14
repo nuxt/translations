@@ -1,0 +1,14 @@
+{
+  "hash": "65674c5c26f359d3",
+  "source": "A renderer plugin, as a module registers it with {0}. Every renderer calls it once, before it renders, with a {1}. It runs under any server builder.",
+  "text": "Un plugin de renderer, tel qu'un module l'enregistre avec {0}. Chaque renderer l'appelle une fois, avant le rendu, avec un {1}. Il s'exécute quel que soit le builder serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un plugin de renderer, tel qu'un module l'enregistre avec {0}. Chaque renderer l'appelle une fois, avant le rendu, avec un {1}. Il s'exécute quel que soit le builder serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

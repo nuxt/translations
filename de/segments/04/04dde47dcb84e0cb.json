@@ -1,0 +1,14 @@
+{
+  "hash": "04dde47dcb84e0cb",
+  "source": "Tasks are an experimental Nitro feature. Enable them in your {0}:",
+  "text": "Tasks sind ein experimentelles Nitro-Feature. Aktiviere sie in deiner {0}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Tasks sind ein experimentelles Nitro-Feature. Aktiviere sie in deiner {0}:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

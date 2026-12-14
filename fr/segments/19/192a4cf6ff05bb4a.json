@@ -1,0 +1,14 @@
+{
+  "hash": "192a4cf6ff05bb4a",
+  "source": "Square brackets in a file or directory name define a route parameter, such as {0}. Read it with {1}:",
+  "text": "Des crochets dans le nom d'un fichier ou d'un répertoire définissent un paramètre de route, comme {0}. Lisez-le avec {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Des crochets dans le nom d'un fichier ou d'un répertoire définissent un paramètre de route, comme {0}. Lisez-le avec {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "c2333ac9e2c78992",
+  "source": "Your runtime config will be serialized at build time. This means that anything that cannot be serialized and then deserialized (such as functions, Sets, Maps, and so on), should not be set in your {0}.",
+  "text": "Votre runtime config sera sérialisée au moment du build. Cela signifie que tout ce qui ne peut pas être sérialisé puis désérialisé (comme les fonctions, les Sets, les Maps, etc.) ne doit pas être défini dans votre {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "7844e05a834d5a5f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Votre runtime config sera sérialisée au moment du build. Cela signifie que tout ce qui ne peut pas être sérialisé puis désérialisé (comme les fonctions, les Sets, les Maps, etc.) ne doit pas être défini dans votre {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

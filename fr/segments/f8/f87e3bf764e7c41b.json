@@ -1,0 +1,14 @@
+{
+  "hash": "f87e3bf764e7c41b",
+  "source": "A {0} or {1} hook",
+  "text": "Un hook {0} ou {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un hook {0} ou {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

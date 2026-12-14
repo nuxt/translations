@@ -1,0 +1,14 @@
+{
+  "hash": "6b62c23754be8b51",
+  "source": "{0} is the import surface for server utilities. It is not tied to a particular h3 or Nitro version.",
+  "text": "{0} ist die Importschnittstelle für Server-Utilities. Sie ist nicht an eine bestimmte Version von h3 oder Nitro gebunden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist die Importschnittstelle für Server-Utilities. Sie ist nicht an eine bestimmte Version von h3 oder Nitro gebunden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

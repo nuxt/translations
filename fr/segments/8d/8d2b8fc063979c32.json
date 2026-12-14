@@ -1,0 +1,14 @@
+{
+  "hash": "8d2b8fc063979c32",
+  "source": "Use the server/tasks/ directory to define Nitro tasks, which run on demand or on a schedule.",
+  "text": "Utilisez le répertoire server/tasks/ pour définir des tâches Nitro, exécutées à la demande ou selon une planification.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire server/tasks/ pour définir des tâches Nitro, exécutées à la demande ou selon une planification."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

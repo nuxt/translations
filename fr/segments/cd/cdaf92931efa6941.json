@@ -1,0 +1,14 @@
+{
+  "hash": "cdaf92931efa6941",
+  "source": "How long, in seconds, a preflight may be cached, such as {0}, or {1} to leave it to the client.",
+  "text": "La durée, en secondes, pendant laquelle une requête preflight peut être mise en cache, par exemple {0}, ou {1} pour laisser le client décider.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La durée, en secondes, pendant laquelle une requête preflight peut être mise en cache, par exemple {0}, ou {1} pour laisser le client décider."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

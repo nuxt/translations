@@ -1,0 +1,14 @@
+{
+  "hash": "5134424e30bdff23",
+  "source": "{0}, {1} and {2} don't exist. Request headers, including {3} and {4}, reach the handler and vary the key only when you list them in {5}.",
+  "text": "{0}, {1} und {2} existieren nicht. Anfrage-Header, einschließlich {3} und {4}, erreichen den Handler und variieren den Schlüssel nur, wenn du sie in {5} aufführst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} und {2} existieren nicht. Anfrage-Header, einschließlich {3} und {4}, erreichen den Handler und variieren den Schlüssel nur, wenn du sie in {5} aufführst."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

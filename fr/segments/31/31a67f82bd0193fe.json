@@ -1,0 +1,14 @@
+{
+  "hash": "31a67f82bd0193fe",
+  "source": "Connect to the route from the Vue app with the browser's {0}:",
+  "text": "Connectez-vous à la route depuis l'application Vue avec le {0} du navigateur :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Connectez-vous à la route depuis l'application Vue avec le {0} du navigateur :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

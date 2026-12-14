@@ -1,0 +1,14 @@
+{
+  "hash": "0a41932171bea8ce",
+  "source": "With a Nitro server builder, the {0} key in your {1} configures Nitro directly, including its KV storage.",
+  "text": "Avec un builder de serveur Nitro, la clé {0} de votre {1} configure directement Nitro, y compris son stockage KV.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec un builder de serveur Nitro, la clé {0} de votre {1} configure directement Nitro, y compris son stockage KV."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

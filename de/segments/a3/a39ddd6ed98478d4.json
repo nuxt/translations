@@ -1,0 +1,14 @@
+{
+  "hash": "a39ddd6ed98478d4",
+  "source": "Mark a Nitro-only section with {0} after its heading, and add one sentence saying what happens under other server builders.",
+  "text": "Kennzeichne einen Abschnitt, der nur für Nitro gilt, mit {0} hinter der Überschrift und ergänze einen Satz dazu, was bei anderen Server-Buildern passiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Kennzeichne einen Abschnitt, der nur für Nitro gilt, mit {0} hinter der Überschrift und ergänze einen Satz dazu, was bei anderen Server-Buildern passiert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

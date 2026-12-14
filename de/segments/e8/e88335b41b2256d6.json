@@ -1,0 +1,14 @@
+{
+  "hash": "e88335b41b2256d6",
+  "source": "Configure connections with {0}, where each key is a connection name and each value names a {1}db0 connector{/1} and its options. In development, {2} replaces {3} when you set it:",
+  "text": "Konfiguriere Verbindungen mit {0}. Jeder Schlüssel ist ein Verbindungsname und jeder Wert benennt einen {1}db0-Konnektor{/1} samt dessen Optionen. In der Entwicklung ersetzt {2} den Eintrag {3}, sofern du es setzt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Konfiguriere Verbindungen mit {0}. Jeder Schlüssel ist ein Verbindungsname und jeder Wert benennt einen {1}db0-Konnektor{/1} samt dessen Optionen. In der Entwicklung ersetzt {2} den Eintrag {3}, sofern du es setzt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

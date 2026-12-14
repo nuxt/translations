@@ -1,0 +1,14 @@
+{
+  "hash": "64e023675199cc06",
+  "source": "{0} lists the tasks and the scheduled tasks",
+  "text": "{0} listet die Tasks und die geplanten Tasks auf",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} listet die Tasks und die geplanten Tasks auf"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

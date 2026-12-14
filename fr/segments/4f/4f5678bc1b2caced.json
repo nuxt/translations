@@ -1,0 +1,14 @@
+{
+  "hash": "4f5678bc1b2caced",
+  "source": "{0}: decode the values. Encoded path separators ({1} and {2}) stay encoded, so a segment cannot be read as a path it did not match.",
+  "text": "{0} : décode les valeurs. Les séparateurs de chemin encodés ({1} et {2}) restent encodés, afin qu'un segment ne puisse pas être interprété comme un chemin qu'il ne correspondait pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : décode les valeurs. Les séparateurs de chemin encodés ({1} et {2}) restent encodés, afin qu'un segment ne puisse pas être interprété comme un chemin qu'il ne correspondait pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

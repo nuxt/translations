@@ -1,0 +1,14 @@
+{
+  "hash": "823013299d426a9f",
+  "source": "{0} carries per-request state, such as the route parameters matched for the request. Middleware can store values on it for the handlers that run after it.",
+  "text": "{0} enthält Zustand pro Anfrage, etwa die für die Anfrage ermittelten Routenparameter. Middleware kann dort Werte für die nachfolgend ausgeführten Handler ablegen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält Zustand pro Anfrage, etwa die für die Anfrage ermittelten Routenparameter. Middleware kann dort Werte für die nachfolgend ausgeführten Handler ablegen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

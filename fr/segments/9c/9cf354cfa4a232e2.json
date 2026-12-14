@@ -1,0 +1,14 @@
+{
+  "hash": "9cf354cfa4a232e2",
+  "source": "Nuxt generates types for your server routes from what their handlers return. {0} and {1} use them to type the response of each route and method:",
+  "text": "Nuxt génère des types pour vos routes serveur à partir de ce que renvoient leurs handlers. {0} et {1} les utilisent pour typer la réponse de chaque route et méthode :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt génère des types pour vos routes serveur à partir de ce que renvoient leurs handlers. {0} et {1} les utilisent pour typer la réponse de chaque route et méthode :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

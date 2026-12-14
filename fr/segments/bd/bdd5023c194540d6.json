@@ -1,0 +1,14 @@
+{
+  "hash": "bdd5023c194540d6",
+  "source": "An {0} body is parsed into an object of its fields, with a repeated field collected into an array.",
+  "text": "Un corps {0} est analysé en un objet de ses champs, un champ répété étant regroupé dans un tableau.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un corps {0} est analysé en un objet de ses champs, un champ répété étant regroupé dans un tableau."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

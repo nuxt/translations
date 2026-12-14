@@ -1,0 +1,15 @@
+{
+  "hash": "edaa80dcc19d7988",
+  "source": "Disables Vue server renderer endpoint within Nitro. Other server builders ignore this option.",
+  "text": "Désactive le point de terminaison du moteur de rendu serveur de Vue dans Nitro. Les autres builders serveur ignorent cette option.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "53d3b8fe5c510c2f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Désactive le point de terminaison du moteur de rendu serveur de Vue dans Nitro. Les autres builders serveur ignorent cette option."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "931f62c6109c2798",
+  "source": "A module adds to the server of the application through these utilities. {0} adds a server handler, {1} adds a server handler used only in development, {2} registers render hooks, and {3} adds routes to be prerendered. They work under any {4}server builder{/4}, with the exceptions noted on each, when the handler or plugin is written against {5}.",
+  "text": "Ein Modul erweitert über diese Hilfsfunktionen den Server der Anwendung. {0} fügt einen Server-Handler hinzu, {1} fügt einen Server-Handler hinzu, der nur in der Entwicklung verwendet wird, {2} registriert Render-Hooks und {3} fügt Routen für das Vorab-Rendering hinzu. Sie funktionieren mit jedem {4}Server-Builder{/4}, mit den jeweils angegebenen Ausnahmen, wenn der Handler oder das Plugin für {5} geschrieben ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Modul erweitert über diese Hilfsfunktionen den Server der Anwendung. {0} fügt einen Server-Handler hinzu, {1} fügt einen Server-Handler hinzu, der nur in der Entwicklung verwendet wird, {2} registriert Render-Hooks und {3} fügt Routen für das Vorab-Rendering hinzu. Sie funktionieren mit jedem {4}Server-Builder{/4}, mit den jeweils angegebenen Ausnahmen, wenn der Handler oder das Plugin für {5} geschrieben ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

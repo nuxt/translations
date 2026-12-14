@@ -1,0 +1,14 @@
+{
+  "hash": "24092455ad1e7a39",
+  "source": "{0} The {1} runtime hook and custom error handlers are part of Nitro. On {2} (Nitro v2), they use the {3}Nitro v2 names{/3}. {4} doesn't serve the {5} directory, so neither is available there.",
+  "text": "{0} Der {1}-Runtime-Hook und benutzerdefinierte Error-Handler sind Teil von Nitro. Unter {2} (Nitro v2) verwenden sie die {3}Namen aus Nitro v2{/3}. {4} stellt das Verzeichnis {5} nicht bereit, daher ist dort keines von beiden verfügbar.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} Der {1}-Runtime-Hook und benutzerdefinierte Error-Handler sind Teil von Nitro. Unter {2} (Nitro v2) verwenden sie die {3}Namen aus Nitro v2{/3}. {4} stellt das Verzeichnis {5} nicht bereit, daher ist dort keines von beiden verfügbar."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

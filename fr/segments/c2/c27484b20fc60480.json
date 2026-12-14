@@ -1,0 +1,14 @@
+{
+  "hash": "c27484b20fc60480",
+  "source": "To respond with an error status, throw an error from a handler. An error created with {0} is sent with its own {1}, {2}, {3} and {4}.",
+  "text": "Pour répondre avec un statut d'erreur, lancez une erreur depuis un handler. Une erreur créée avec {0} est envoyée avec ses propres {1}, {2}, {3} et {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour répondre avec un statut d'erreur, lancez une erreur depuis un handler. Une erreur créée avec {0} est envoyée avec ses propres {1}, {2}, {3} et {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c2ff5b09543c9e80",
+  "source": "Before a request reaches its server route or page, it runs through the middleware in the {0} directory. Middleware can be used for tasks such as authentication, logging, or adding data to {1} for later handlers. A request that a {2} or {3} route rule handles never reaches server middleware, so {4}don't rely on middleware{/4} to protect those paths. {5} doesn't serve the {6} directory, so it runs no server middleware.",
+  "text": "Bevor eine Anfrage ihre Server-Route oder Seite erreicht, durchläuft sie die Middleware im Verzeichnis {0}. Middleware eignet sich für Aufgaben wie Authentifizierung, Protokollierung oder das Hinzufügen von Daten zu {1} für nachfolgende Handler. Eine Anfrage, die von einer {2}- oder {3}-Route-Rule verarbeitet wird, erreicht die Server-Middleware nie. {4}Verlasse dich daher nicht auf Middleware{/4}, um diese Pfade zu schützen. {5} liefert das Verzeichnis {6} nicht aus und führt deshalb keine Server-Middleware aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bevor eine Anfrage ihre Server-Route oder Seite erreicht, durchläuft sie die Middleware im Verzeichnis {0}. Middleware eignet sich für Aufgaben wie Authentifizierung, Protokollierung oder das Hinzufügen von Daten zu {1} für nachfolgende Handler. Eine Anfrage, die von einer {2}- oder {3}-Route-Rule verarbeitet wird, erreicht die Server-Middleware nie. {4}Verlasse dich daher nicht auf Middleware{/4}, um diese Pfade zu schützen. {5} liefert das Verzeichnis {6} nicht aus und führt deshalb keine Server-Middleware aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e53db2b0a0b928ac",
+  "source": "a string is sent as it is",
+  "text": "Ein String wird unverändert gesendet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein String wird unverändert gesendet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

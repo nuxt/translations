@@ -1,0 +1,14 @@
+{
+  "hash": "339ff1b99b8bb0e2",
+  "source": "To use a different driver while prerendering, set it in {0}.",
+  "text": "Um beim Vorab-Rendering einen anderen Treiber zu verwenden, lege ihn in {0} fest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um beim Vorab-Rendering einen anderen Treiber zu verwenden, lege ihn in {0} fest."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

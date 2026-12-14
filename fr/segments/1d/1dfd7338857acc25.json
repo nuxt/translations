@@ -1,0 +1,14 @@
+{
+  "hash": "1dfd7338857acc25",
+  "source": "Set a {0} header on cached responses.",
+  "text": "Définit un en-tête {0} sur les réponses mises en cache.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définit un en-tête {0} sur les réponses mises en cache."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

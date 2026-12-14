@@ -1,0 +1,14 @@
+{
+  "hash": "28456fa3e9ec15a9",
+  "source": "**An error in a server route or server middleware** returns a JSON error response. Nuxt registers a Nitro error handler that creates it.",
+  "text": "**Ein Fehler in einer Server-Route oder einer Server-Middleware** liefert eine JSON-Fehlerantwort. Nuxt registriert dafür einen Nitro-Error-Handler, der sie erzeugt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Ein Fehler in einer Server-Route oder einer Server-Middleware** liefert eine JSON-Fehlerantwort. Nuxt registriert dafür einen Nitro-Error-Handler, der sie erzeugt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5a06f812a9f695ea",
+  "source": "The query parameters, keyed by name. A repeated parameter resolves to an array, so a type parameter should account for that. The type parameter is not checked at runtime: use {0} for input you need to trust.",
+  "text": "Les paramètres de requête, indexés par nom. Un paramètre répété est résolu en tableau, le paramètre de type doit donc en tenir compte. Le paramètre de type n'est pas vérifié à l'exécution : utilisez {0} pour les entrées auxquelles vous devez faire confiance.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les paramètres de requête, indexés par nom. Un paramètre répété est résolu en tableau, le paramètre de type doit donc en tenir compte. Le paramètre de type n'est pas vérifié à l'exécution : utilisez {0} pour les entrées auxquelles vous devez faire confiance."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

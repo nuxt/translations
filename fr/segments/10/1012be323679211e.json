@@ -1,0 +1,14 @@
+{
+  "hash": "1012be323679211e",
+  "source": "The {0} method accepts a promise that is awaited before the handler terminates, ensuring the task is completed even if the server would otherwise terminate the handler right after the response is sent. On a deployment platform with its own support for work after the response, Nitro passes the promise to the platform.",
+  "text": "La méthode {0} accepte une promesse qui est attendue avant la fin du handler, ce qui garantit que la tâche est terminée même si le serveur mettrait autrement fin au handler juste après l'envoi de la réponse. Sur une plateforme de déploiement disposant de sa propre prise en charge du travail après la réponse, Nitro transmet la promesse à la plateforme.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La méthode {0} accepte une promesse qui est attendue avant la fin du handler, ce qui garantit que la tâche est terminée même si le serveur mettrait autrement fin au handler juste après l'envoi de la réponse. Sur une plateforme de déploiement disposant de sa propre prise en charge du travail après la réponse, Nitro transmet la promesse à la plateforme."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

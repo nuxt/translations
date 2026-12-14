@@ -1,0 +1,14 @@
+{
+  "hash": "e61a18cd9baaa4c3",
+  "source": "Cached routes key on the path only, and drop the query string before the handler or page runs. List the parameters a route needs in {0}:",
+  "text": "Les routes mises en cache utilisent uniquement le chemin comme clé et suppriment la chaîne de requête avant l'exécution du gestionnaire ou de la page. Listez les paramètres dont une route a besoin dans {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les routes mises en cache utilisent uniquement le chemin comme clé et suppriment la chaîne de requête avant l'exécution du gestionnaire ou de la page. Listez les paramètres dont une route a besoin dans {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

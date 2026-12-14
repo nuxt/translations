@@ -1,0 +1,14 @@
+{
+  "hash": "b8189463d12ea882",
+  "source": "With {0}payload extraction{/0} enabled (the default), a page under a {1}, {2} or {3} rule also serves its payload from a {4} URL next to the page, which client-side navigation fetches. Nuxt adds a route rule for that URL with the same caching rules as the page, so the payload is cached with the page.",
+  "text": "Ist die {0}Payload-Extraktion{/0} aktiviert (Standard), liefert eine Seite unter einer {1}-, {2}- oder {3}-Regel ihre Payload zusätzlich über eine {4}-URL neben der Seite aus, die die clientseitige Navigation abruft. Nuxt fügt für diese URL eine Routenregel mit denselben Caching-Regeln wie für die Seite hinzu, sodass die Payload zusammen mit der Seite gecacht wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ist die {0}Payload-Extraktion{/0} aktiviert (Standard), liefert eine Seite unter einer {1}-, {2}- oder {3}-Regel ihre Payload zusätzlich über eine {4}-URL neben der Seite aus, die die clientseitige Navigation abruft. Nuxt fügt für diese URL eine Routenregel mit denselben Caching-Regeln wie für die Seite hinzu, sodass die Payload zusammen mit der Seite gecacht wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

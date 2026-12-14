@@ -1,0 +1,14 @@
+{
+  "hash": "098382aa7214156f",
+  "source": "Rules that Nuxt generates from your project, such as {0} from your layouts, and the rules the server builder declares are added to the type.",
+  "text": "Regeln, die Nuxt aus deinem Projekt generiert, etwa {0} aus deinen Layouts, sowie die Regeln, die der Server-Builder deklariert, werden dem Typ hinzugefügt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Regeln, die Nuxt aus deinem Projekt generiert, etwa {0} aus deinen Layouts, sowie die Regeln, die der Server-Builder deklariert, werden dem Typ hinzugefügt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

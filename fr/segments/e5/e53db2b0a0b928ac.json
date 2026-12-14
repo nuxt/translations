@@ -1,0 +1,14 @@
+{
+  "hash": "e53db2b0a0b928ac",
+  "source": "a string is sent as it is",
+  "text": "une chaîne de caractères est envoyée telle quelle",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "une chaîne de caractères est envoyée telle quelle"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

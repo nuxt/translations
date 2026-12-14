@@ -1,0 +1,15 @@
+{
+  "hash": "c55eb936aec533e4",
+  "source": "It is also possible to update runtime configuration. This will be merged with the existing runtime configuration. When Nuxt runs on Nitro and Nitro has already been initialized, it will also trigger an HMR event to reload the Nitro runtime config.",
+  "text": "Il est également possible de mettre à jour la configuration runtime. Elle sera fusionnée avec la configuration runtime existante. Lorsque Nuxt s'exécute sur Nitro et que Nitro a déjà été initialisé, un événement HMR sera également déclenché pour recharger le runtime config de Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "11ea2d7f88f77b5e",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Il est également possible de mettre à jour la configuration runtime. Elle sera fusionnée avec la configuration runtime existante. Lorsque Nuxt s'exécute sur Nitro et que Nitro a déjà été initialisé, un événement HMR sera également déclenché pour recharger le runtime config de Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

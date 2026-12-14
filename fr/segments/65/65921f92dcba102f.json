@@ -1,0 +1,14 @@
+{
+  "hash": "65921f92dcba102f",
+  "source": "{0}: a message, an {1} to wrap, or the {2}details{/2} of the error. A {3} is returned unchanged.",
+  "text": "{0} : un message, une {1} à encapsuler, ou les {2}détails{/2} de l'erreur. Une {3} est renvoyée telle quelle.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : un message, une {1} à encapsuler, ou les {2}détails{/2} de l'erreur. Une {3} est renvoyée telle quelle."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

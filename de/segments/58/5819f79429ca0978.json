@@ -1,0 +1,14 @@
+{
+  "hash": "5819f79429ca0978",
+  "source": "A string is sent as the response body as it is.",
+  "text": "Ein String wird unverändert als Body der Antwort gesendet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein String wird unverändert als Body der Antwort gesendet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "af6132d4abe151cb",
+  "source": "You can also use {0} inside a directory to structure your code differently, which is useful to create API namespaces:",
+  "text": "Du kannst innerhalb eines Verzeichnisses auch {0} verwenden, um deinen Code anders zu strukturieren. Das ist nützlich, um API-Namespaces zu erstellen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst innerhalb eines Verzeichnisses auch {0} verwenden, um deinen Code anders zu strukturieren. Das ist nützlich, um API-Namespaces zu erstellen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

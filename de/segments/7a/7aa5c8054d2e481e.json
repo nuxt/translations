@@ -1,0 +1,14 @@
+{
+  "hash": "7aa5c8054d2e481e",
+  "source": "Nitro provides a key-value storage layer built on {0}unstorage{/0}. You read and write keys with the same API whichever driver stores them, so you can keep data in memory in development and in Redis or a platform KV store in production.",
+  "text": "Nitro bietet eine Schlüssel-Wert-Speicherschicht auf Basis von {0}unstorage{/0}. Du liest und schreibst Schlüssel mit derselben API, unabhängig davon, welcher Treiber sie speichert. So kannst du Daten in der Entwicklung im Arbeitsspeicher und in der Produktion in Redis oder einem KV-Store der Plattform halten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro bietet eine Schlüssel-Wert-Speicherschicht auf Basis von {0}unstorage{/0}. Du liest und schreibst Schlüssel mit derselben API, unabhängig davon, welcher Treiber sie speichert. So kannst du Daten in der Entwicklung im Arbeitsspeicher und in der Produktion in Redis oder einem KV-Store der Plattform halten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

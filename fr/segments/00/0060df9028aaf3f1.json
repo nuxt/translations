@@ -1,0 +1,14 @@
+{
+  "hash": "0060df9028aaf3f1",
+  "source": "The dynamic segments the server builder matched for the request. Read them with {0}.",
+  "text": "Les segments dynamiques que le server builder a fait correspondre à la requête. Lisez-les avec {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les segments dynamiques que le server builder a fait correspondre à la requête. Lisez-les avec {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

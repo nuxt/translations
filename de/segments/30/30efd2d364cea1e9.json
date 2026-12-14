@@ -1,0 +1,14 @@
+{
+  "hash": "30efd2d364cea1e9",
+  "source": "The hook is called with the error and a context with the request {0}, when there is one, and {1} that say where the error came from:",
+  "text": "Der Hook wird mit dem Fehler und einem Kontext aufgerufen, der – sofern vorhanden – die Anfrage {0} sowie {1} enthält, die angeben, woher der Fehler stammt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Hook wird mit dem Fehler und einem Kontext aufgerufen, der – sofern vorhanden – die Anfrage {0} sowie {1} enthält, die angeben, woher der Fehler stammt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

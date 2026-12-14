@@ -1,0 +1,14 @@
+{
+  "hash": "a411400a549e8932",
+  "source": "With the default server builder, server middleware also runs for the request that opens a {0}WebSocket{/0} connection. Middleware that reads the request runs for these requests too. Check the {1} header to handle them differently:",
+  "text": "Avec le builder serveur par défaut, le middleware serveur s'exécute aussi pour la requête qui ouvre une connexion {0}WebSocket{/0}. Un middleware qui lit la requête s'exécute donc aussi pour ces requêtes. Vérifiez l'en-tête {1} pour les traiter différemment :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec le builder serveur par défaut, le middleware serveur s'exécute aussi pour la requête qui ouvre une connexion {0}WebSocket{/0}. Un middleware qui lit la requête s'exécute donc aussi pour ces requêtes. Vérifiez l'en-tête {1} pour les traiter différemment :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

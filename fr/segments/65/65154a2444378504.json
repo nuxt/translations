@@ -1,0 +1,14 @@
+{
+  "hash": "65154a2444378504",
+  "source": "Features that exist only on Nitro, such as KV storage, caching, tasks and WebSockets, come from {0} imports on Nitro v3, and from imports such as {1} or {2} on Nitro v2 (each feature's page, starting from the {3}Nitro guide{/3}, lists its imports). Code that uses them runs only under a Nitro server builder.",
+  "text": "Les fonctionnalités qui n'existent que sur Nitro, comme le stockage KV, le cache, les tâches et les WebSockets, proviennent d'imports {0} sur Nitro v3, et d'imports tels que {1} ou {2} sur Nitro v2 (la page de chaque fonctionnalité, à partir du {3}guide Nitro{/3}, liste ses imports). Le code qui les utilise ne s'exécute qu'avec un server builder Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fonctionnalités qui n'existent que sur Nitro, comme le stockage KV, le cache, les tâches et les WebSockets, proviennent d'imports {0} sur Nitro v3, et d'imports tels que {1} ou {2} sur Nitro v2 (la page de chaque fonctionnalité, à partir du {3}guide Nitro{/3}, liste ses imports). Le code qui les utilise ne s'exécute qu'avec un server builder Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

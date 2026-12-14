@@ -1,0 +1,14 @@
+{
+  "hash": "1fe7131a5efd2d4f",
+  "source": "Nitro's own runtime hooks, such as {0}, {1} and {2}, are not part of {3}. Register them with {4} from {5} on Nitro v3, or with {6} from {7} on Nitro v2, as listed in {8}Nitro App Hooks{/8}.",
+  "text": "Les hooks d'exécution propres à Nitro, tels que {0}, {1} et {2}, ne font pas partie de {3}. Enregistrez-les avec {4} depuis {5} sur Nitro v3, ou avec {6} depuis {7} sur Nitro v2, comme indiqué dans {8}Nitro App Hooks{/8}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les hooks d'exécution propres à Nitro, tels que {0}, {1} et {2}, ne font pas partie de {3}. Enregistrez-les avec {4} depuis {5} sur Nitro v3, ou avec {6} depuis {7} sur Nitro v2, comme indiqué dans {8}Nitro App Hooks{/8}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "51f62915bd05a8ed",
+  "source": "With SSR enabled, {0} builds the SSR renderer, and the server handlers that modules register with a {1}{2} variant{/1}, without a separate server runtime. A module handler registered without a {3} variant doesn't run. It doesn't support server middleware, server plugins or the {4} directory.",
+  "text": "Lorsque le SSR est activé, {0} construit le moteur de rendu SSR ainsi que les handlers serveur que les modules enregistrent avec une {1}variante {2}{/1}, sans runtime serveur distinct. Un handler de module enregistré sans variante {3} ne s'exécute pas. Il ne prend pas en charge les middleware serveur, les plugins serveur ni le répertoire {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque le SSR est activé, {0} construit le moteur de rendu SSR ainsi que les handlers serveur que les modules enregistrent avec une {1}variante {2}{/1}, sans runtime serveur distinct. Un handler de module enregistré sans variante {3} ne s'exécute pas. Il ne prend pas en charge les middleware serveur, les plugins serveur ni le répertoire {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

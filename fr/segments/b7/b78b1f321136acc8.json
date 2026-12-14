@@ -1,0 +1,14 @@
+{
+  "hash": "b78b1f321136acc8",
+  "source": "Import {0} from {1}.",
+  "text": "Importez {0} depuis {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importez {0} depuis {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

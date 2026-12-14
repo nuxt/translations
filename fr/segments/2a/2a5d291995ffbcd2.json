@@ -1,0 +1,14 @@
+{
+  "hash": "2a5d291995ffbcd2",
+  "source": "Lifetime in seconds of both the cookie and the sealed value. A sealed value is still accepted for up to 60 seconds past it, to allow for clock skew. The expiry is fixed in each value when it is sealed, so changing {0} does not affect sessions already issued: to invalidate those, change the {1}, or {2} when sealing with the default secret. Unset or {3} leaves the sealed value without an expiry and the cookie without {4}, so use {5} to end a session. A {6} overrides the lifetime of the cookie only, so the sealed value keeps this one.",
+  "text": "Durée de vie en secondes du cookie et de la valeur scellée. Une valeur scellée reste acceptée jusqu'à 60 secondes après son expiration, pour tenir compte du décalage d'horloge. L'expiration est fixée dans chaque valeur au moment où elle est scellée : modifier {0} n'affecte donc pas les sessions déjà émises. Pour les invalider, changez {1}, ou {2} lorsque vous scellez avec le secret par défaut. Si cette option n'est pas définie ou vaut {3}, la valeur scellée n'a pas d'expiration et le cookie n'a pas de {4} : utilisez donc {5} pour mettre fin à une session. Un {6} remplace uniquement la durée de vie du cookie, la valeur scellée conserve donc celle-ci.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Durée de vie en secondes du cookie et de la valeur scellée. Une valeur scellée reste acceptée jusqu'à 60 secondes après son expiration, pour tenir compte du décalage d'horloge. L'expiration est fixée dans chaque valeur au moment où elle est scellée : modifier {0} n'affecte donc pas les sessions déjà émises. Pour les invalider, changez {1}, ou {2} lorsque vous scellez avec le secret par défaut. Si cette option n'est pas définie ou vaut {3}, la valeur scellée n'a pas d'expiration et le cookie n'a pas de {4} : utilisez donc {5} pour mettre fin à une session. Un {6} remplace uniquement la durée de vie du cookie, la valeur scellée conserve donc celle-ci."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "5167f9b2cb0743d2",
+  "source": "This option enables decorator syntax across the Vue app and, when Nuxt runs on Nitro, server code.",
+  "text": "Diese Option aktiviert die Decorator-Syntax in der Vue-App und, wenn Nuxt auf Nitro läuft, im Servercode.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "bca6b2dfd7182508",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Diese Option aktiviert die Decorator-Syntax in der Vue-App und, wenn Nuxt auf Nitro läuft, im Servercode."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5ea5ff412245087d",
+  "source": "The options under {0} are written into the server build when you build your app. To pass credentials or other values at runtime, mount the driver in a server plugin instead.",
+  "text": "Les options sous {0} sont écrites dans le build du serveur lorsque vous compilez votre application. Pour transmettre des identifiants ou d'autres valeurs à l'exécution, montez plutôt le driver dans un plugin serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les options sous {0} sont écrites dans le build du serveur lorsque vous compilez votre application. Pour transmettre des identifiants ou d'autres valeurs à l'exécution, montez plutôt le driver dans un plugin serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

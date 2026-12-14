@@ -1,0 +1,14 @@
+{
+  "hash": "4104b423b70ea4fe",
+  "source": "A task is a piece of server code that runs on demand or on a schedule rather than in response to a request to a route, such as a database migration or a cleanup job. Nuxt registers each file in {0} as a Nitro task.",
+  "text": "Ein Task ist Servercode, der auf Abruf oder nach einem Zeitplan läuft, statt als Reaktion auf eine Anfrage an eine Route, zum Beispiel eine Datenbankmigration oder ein Bereinigungsjob. Nuxt registriert jede Datei in {0} als Nitro-Task.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Task ist Servercode, der auf Abruf oder nach einem Zeitplan läuft, statt als Reaktion auf eine Anfrage an eine Route, zum Beispiel eine Datenbankmigration oder ein Bereinigungsjob. Nuxt registriert jede Datei in {0} als Nitro-Task."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

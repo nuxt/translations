@@ -1,0 +1,14 @@
+{
+  "hash": "c400e9deff003ac9",
+  "source": "Nitro can generate an {0}OpenAPI{/0} document that describes your server routes, and serve it with an interactive UI.",
+  "text": "Nitro peut générer un document {0}OpenAPI{/0} qui décrit vos routes serveur, et le servir avec une interface interactive.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro peut générer un document {0}OpenAPI{/0} qui décrit vos routes serveur, et le servir avec une interface interactive."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

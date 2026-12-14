@@ -1,0 +1,14 @@
+{
+  "hash": "5cf0461c9ac8516c",
+  "source": "a known file extension, such as the {0} in {1}, which keeps it as part of the route ({2})",
+  "text": "d'une extension de fichier connue, comme {0} dans {1}, qui la conserve dans la route ({2})",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "d'une extension de fichier connue, comme {0} dans {1}, qui la conserve dans la route ({2})"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

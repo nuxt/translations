@@ -1,0 +1,14 @@
+{
+  "hash": "bb9567a366a4d555",
+  "source": "a {0} is sent with its own status, headers and body",
+  "text": "un objet {0} est envoyé avec son propre statut, ses propres en-têtes et son propre corps",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "un objet {0} est envoyé avec son propre statut, ses propres en-têtes et son propre corps"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

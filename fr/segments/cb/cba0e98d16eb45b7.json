@@ -1,0 +1,14 @@
+{
+  "hash": "cba0e98d16eb45b7",
+  "source": "Nitro reads the top-level {0}, so {1} in server routes returns the same config as in the Vue app during server rendering. In the browser, the Vue app only receives {2} and {3}. {4} is deprecated: Nuxt merges it into {5}, and its values win.",
+  "text": "Nitro lit le {0} de premier niveau, donc {1} dans les routes serveur renvoie la même configuration que dans l'application Vue pendant le rendu côté serveur. Dans le navigateur, l'application Vue ne reçoit que {2} et {3}. {4} est obsolète : Nuxt le fusionne dans {5}, et ses valeurs l'emportent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro lit le {0} de premier niveau, donc {1} dans les routes serveur renvoie la même configuration que dans l'application Vue pendant le rendu côté serveur. Dans le navigateur, l'application Vue ne reçoit que {2} et {3}. {4} est obsolète : Nuxt le fusionne dans {5}, et ses valeurs l'emportent."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

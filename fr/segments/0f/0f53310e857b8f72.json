@@ -1,0 +1,14 @@
+{
+  "hash": "0f53310e857b8f72",
+  "source": "Files in {0} are Nitro server assets: they are bundled with your server, and your server code can read them at runtime. Use them for files the server needs but should not serve directly, such as email templates or data files.",
+  "text": "Les fichiers de {0} sont des assets serveur de Nitro : ils sont inclus dans le bundle de votre serveur, et le code de votre serveur peut les lire à l'exécution. Utilisez-les pour les fichiers dont le serveur a besoin mais qu'il ne doit pas servir directement, comme des templates d'e-mails ou des fichiers de données.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers de {0} sont des assets serveur de Nitro : ils sont inclus dans le bundle de votre serveur, et le code de votre serveur peut les lire à l'exécution. Utilisez-les pour les fichiers dont le serveur a besoin mais qu'il ne doit pas servir directement, comme des templates d'e-mails ou des fichiers de données."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "f68e6051c829442b",
+  "source": "You can use the {0} key in {1} to set Nitro options directly. Its type comes from the server builder in use: Nitro v3 options with {2}, and Nitro v2 options with {3}. {4} only reads {5}, {6} and {7}.",
+  "text": "Vous pouvez utiliser la clé {0} dans {1} pour définir directement les options de Nitro. Son type dépend du server builder utilisé : les options de Nitro v3 avec {2}, et celles de Nitro v2 avec {3}. {4} ne lit que {5}, {6} et {7}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vous pouvez utiliser la clé {0} dans {1} pour définir directement les options de Nitro. Son type dépend du server builder utilisé : les options de Nitro v3 avec {2}, et celles de Nitro v2 avec {3}. {4} ne lit que {5}, {6} et {7}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

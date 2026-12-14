@@ -1,0 +1,14 @@
+{
+  "hash": "e8001d1f37f1a77e",
+  "source": "{0}: called with {1} when a schema rejects the input or a validator function returns {2}, but not when a validator function throws. Return the {3}, {4} and {5} of the error to reject with instead.",
+  "text": "{0} : appelée avec {1} lorsqu'un schéma rejette l'entrée ou qu'une fonction de validation retourne {2}, mais pas lorsqu'une fonction de validation lève une exception. Retournez les {3}, {4} et {5} de l'erreur avec lesquels rejeter à la place.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : appelée avec {1} lorsqu'un schéma rejette l'entrée ou qu'une fonction de validation retourne {2}, mais pas lorsqu'une fonction de validation lève une exception. Retournez les {3}, {4} et {5} de l'erreur avec lesquels rejeter à la place."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

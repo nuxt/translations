@@ -1,0 +1,15 @@
+{
+  "hash": "b49f0796cf0214dd",
+  "source": "**{0}Storage{/0}.** {1} comes from {2}, and so does the driver configuration behind it.",
+  "text": "**{0}Storage{/0}.** {1} stammt aus {2}, ebenso die zugehörige Treiberkonfiguration.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c53843dae1278ea4",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}Storage{/0}.** {1} stammt aus {2}, ebenso die zugehörige Treiberkonfiguration."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

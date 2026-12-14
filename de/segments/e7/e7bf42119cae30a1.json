@@ -1,0 +1,14 @@
+{
+  "hash": "e7bf42119cae30a1",
+  "source": "Tasks only run on the Nitro server builders. {0} does not run them.",
+  "text": "Tasks laufen nur mit den Nitro-Server-Buildern. {0} führt sie nicht aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Tasks laufen nur mit den Nitro-Server-Buildern. {0} führt sie nicht aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

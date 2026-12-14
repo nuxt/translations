@@ -1,0 +1,14 @@
+{
+  "hash": "7cc65b292114b42a",
+  "source": "In the Vue app, {0} from {1} creates the same error, to show the error page or to handle on the client.",
+  "text": "In der Vue-App erstellt {0} aus {1} denselben Fehler, um die Fehlerseite anzuzeigen oder ihn auf dem Client zu behandeln.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In der Vue-App erstellt {0} aus {1} denselben Fehler, um die Fehlerseite anzuzeigen oder ihn auf dem Client zu behandeln."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

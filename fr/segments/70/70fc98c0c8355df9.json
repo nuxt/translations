@@ -1,0 +1,14 @@
+{
+  "hash": "70fc98c0c8355df9",
+  "source": "{0}: Specifies whether it is a middleware handler.",
+  "text": "{0} : indique s'il s'agit d'un gestionnaire middleware.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : indique s'il s'agit d'un gestionnaire middleware."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

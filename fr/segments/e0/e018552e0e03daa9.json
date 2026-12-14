@@ -1,0 +1,14 @@
+{
+  "hash": "e018552e0e03daa9",
+  "source": "The server runtime hooks modules declare. Augment it to declare a hook, then call it with {0}.",
+  "text": "Les hooks d'exécution du serveur que déclarent les modules. Étendez ce type pour déclarer un hook, puis appelez-le avec {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les hooks d'exécution du serveur que déclarent les modules. Étendez ce type pour déclarer un hook, puis appelez-le avec {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

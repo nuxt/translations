@@ -1,0 +1,14 @@
+{
+  "hash": "915edfd9e825c588",
+  "source": "Projects on Nitro v2 use {0}, which is installed alongside {1} rather than shipped with Nuxt. There is also an experimental {2} built on the Vite Environment API.",
+  "text": "Les projets sous Nitro v2 utilisent {0}, qui s'installe en complément de {1} plutôt que d'être livré avec Nuxt. Il existe également un {2} expérimental reposant sur l'API Vite Environment.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les projets sous Nitro v2 utilisent {0}, qui s'installe en complément de {1} plutôt que d'être livré avec Nuxt. Il existe également un {2} expérimental reposant sur l'API Vite Environment."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

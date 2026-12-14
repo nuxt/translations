@@ -1,0 +1,14 @@
+{
+  "hash": "4e4888d5411db60f",
+  "source": "{0}: defines Nitro tasks, which run on demand or on a schedule.",
+  "text": "{0} : définit des tâches Nitro, qui s'exécutent à la demande ou selon un calendrier.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : définit des tâches Nitro, qui s'exécutent à la demande ou selon un calendrier."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

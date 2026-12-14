@@ -1,0 +1,14 @@
+{
+  "hash": "94d3e9940fdee991",
+  "source": "Files in {0} are registered as server routes prefixed with {1}. To add server routes without the prefix, use the {2} directory instead.",
+  "text": "Les fichiers de {0} sont enregistrés comme des routes serveur préfixées par {1}. Pour ajouter des routes serveur sans ce préfixe, utilisez plutôt le répertoire {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers de {0} sont enregistrés comme des routes serveur préfixées par {1}. Pour ajouter des routes serveur sans ce préfixe, utilisez plutôt le répertoire {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

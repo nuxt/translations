@@ -1,0 +1,14 @@
+{
+  "hash": "d03495130d94e19e",
+  "source": "The {0} is generated when the session is created, and stays the same across updates.",
+  "text": "Die {0} wird beim Erstellen der Session generiert und bleibt über Aktualisierungen hinweg gleich.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0} wird beim Erstellen der Session generiert und bleibt über Aktualisierungen hinweg gleich."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

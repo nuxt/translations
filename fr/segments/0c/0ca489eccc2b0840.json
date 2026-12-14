@@ -1,0 +1,14 @@
+{
+  "hash": "0ca489eccc2b0840",
+  "source": "Only the files directly in {0} are scanned. To auto-import a utility from a subdirectory, re-export it from a file at the top level:",
+  "text": "Seuls les fichiers situés directement dans {0} sont analysés. Pour importer automatiquement un utilitaire depuis un sous-répertoire, réexportez-le depuis un fichier à la racine :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Seuls les fichiers situés directement dans {0} sont analysés. Pour importer automatiquement un utilitaire depuis un sous-répertoire, réexportez-le depuis un fichier à la racine :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

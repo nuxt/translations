@@ -1,0 +1,14 @@
+{
+  "hash": "4c79d397ecdeb253",
+  "source": "Call {0} from {1} in your server code. It returns the {2} connection, or the connection whose name you pass:",
+  "text": "Rufe {0} aus {1} in deinem Servercode auf. Die Funktion gibt die Verbindung {2} zurück oder die Verbindung, deren Namen du übergibst:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Rufe {0} aus {1} in deinem Servercode auf. Die Funktion gibt die Verbindung {2} zurück oder die Verbindung, deren Namen du übergibst:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

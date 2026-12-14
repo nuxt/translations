@@ -1,0 +1,14 @@
+{
+  "hash": "5eaf7ab83d055312",
+  "source": "Redirect the request. It sets the status and the {0} header, and returns the body to respond with, so return its result from the handler.",
+  "text": "Leitet die Anfrage um. Die Funktion setzt den Status und den {0}-Header und gibt den Body für die Antwort zurück. Gib daher ihr Ergebnis aus dem Handler zurück.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Leitet die Anfrage um. Die Funktion setzt den Status und den {0}-Header und gibt den Body für die Antwort zurück. Gib daher ihr Ergebnis aus dem Handler zurück."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

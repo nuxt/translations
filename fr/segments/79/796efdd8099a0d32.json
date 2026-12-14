@@ -1,0 +1,14 @@
+{
+  "hash": "796efdd8099a0d32",
+  "source": "{0}SQL databases{/0}",
+  "text": "{0}Bases de données SQL{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Bases de données SQL{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

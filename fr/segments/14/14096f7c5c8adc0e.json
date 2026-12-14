@@ -1,0 +1,14 @@
+{
+  "hash": "14096f7c5c8adc0e",
+  "source": "A plugin that only registers render hooks runs under any server builder as a {0}renderer plugin{/0}.",
+  "text": "Un plugin qui se contente d'enregistrer des hooks de rendu s'exécute avec n'importe quel builder de serveur en tant que {0}plugin de rendu{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un plugin qui se contente d'enregistrer des hooks de rendu s'exécute avec n'importe quel builder de serveur en tant que {0}plugin de rendu{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

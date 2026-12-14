@@ -1,0 +1,15 @@
+{
+  "hash": "22bd1973dfa4a83a",
+  "source": "Define the server directory of your Nuxt application, where server routes, middleware and plugins are kept.",
+  "text": "Définit le répertoire serveur de votre application Nuxt, où sont conservés les routes serveur, middleware et plugins.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "5e88645e59adf316",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définit le répertoire serveur de votre application Nuxt, où sont conservés les routes serveur, middleware et plugins."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

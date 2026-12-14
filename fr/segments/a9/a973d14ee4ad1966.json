@@ -1,0 +1,14 @@
+{
+  "hash": "a973d14ee4ad1966",
+  "source": "The Nuxt renderer calls hooks while it renders a page, such as {0} to change the HTML before it is sent. Register them with {1} from {2}:",
+  "text": "Le renderer de Nuxt appelle des hooks pendant le rendu d'une page, tels que {0} pour modifier le HTML avant son envoi. Enregistrez-les avec {1} depuis {2} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le renderer de Nuxt appelle des hooks pendant le rendu d'une page, tels que {0} pour modifier le HTML avant son envoi. Enregistrez-les avec {1} depuis {2} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

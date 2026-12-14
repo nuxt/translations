@@ -1,0 +1,14 @@
+{
+  "hash": "efe16beff28ef371",
+  "source": "The {0} route rule accepts the same options, apart from the ones that take a function.",
+  "text": "La règle de route {0} accepte les mêmes options, à l'exception de celles qui prennent une fonction.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La règle de route {0} accepte les mêmes options, à l'exception de celles qui prennent une fonction."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

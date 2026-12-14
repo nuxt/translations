@@ -1,0 +1,15 @@
+{
+  "hash": "826e6ae0d63bc406",
+  "source": "Code in the {0} directory cannot import Vue app code or server code.",
+  "text": "Code im Verzeichnis {0} darf weder Vue-App-Code noch Server-Code importieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "8802ad4e2512a2b8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Code im Verzeichnis {0} darf weder Vue-App-Code noch Server-Code importieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

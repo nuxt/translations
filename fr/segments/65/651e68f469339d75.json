@@ -1,0 +1,14 @@
+{
+  "hash": "651e68f469339d75",
+  "source": "The return type of each handler types the response of {0}, {1} and {2} calls to its route and method, so {3} above resolves to {4}. A route that your server builder doesn't report, such as one on an external API, can be declared by augmenting the {5} interface.",
+  "text": "Le type de retour de chaque handler type la réponse des appels {0}, {1} et {2} vers sa route et sa méthode, de sorte que {3} ci-dessus est résolu en {4}. Une route que votre server builder ne signale pas, comme une route d'une API externe, peut être déclarée en augmentant l'interface {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le type de retour de chaque handler type la réponse des appels {0}, {1} et {2} vers sa route et sa méthode, de sorte que {3} ci-dessus est résolu en {4}. Une route que votre server builder ne signale pas, comme une route d'une API externe, peut être déclarée en augmentant l'interface {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

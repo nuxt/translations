@@ -1,0 +1,14 @@
+{
+  "hash": "ecd2b97f8a86c36b",
+  "source": "The handler's return type is preserved exactly. Its serialized form, in which a {0} becomes a string, for example, is what types {1}{2} and {3}{/1} calls to the route, and {4} for a {5} call to it, so annotate the value you return rather than the handler.",
+  "text": "Le type de retour du gestionnaire est préservé à l'identique. C'est sa forme sérialisée, dans laquelle un {0} devient par exemple une chaîne de caractères, qui type {1}{2} et les appels {3}{/1} vers la route, ainsi que {4} pour un appel {5}. Annotez donc la valeur que vous renvoyez plutôt que le gestionnaire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le type de retour du gestionnaire est préservé à l'identique. C'est sa forme sérialisée, dans laquelle un {0} devient par exemple une chaîne de caractères, qui type {1}{2} et les appels {3}{/1} vers la route, ainsi que {4} pour un appel {5}. Annotez donc la valeur que vous renvoyez plutôt que le gestionnaire."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

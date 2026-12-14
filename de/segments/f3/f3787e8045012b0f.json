@@ -1,0 +1,14 @@
+{
+  "hash": "f3787e8045012b0f",
+  "source": "A promise for the validated query. Input a schema rejects fails with a {0} whose {1} lists the issues, unless {2} returns other details.",
+  "text": "Ein Promise für den validierten Query. Eingaben, die ein Schema ablehnt, schlagen mit einem {0} fehl, dessen {1} die Probleme auflistet, sofern {2} keine anderen Details zurückgibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Promise für den validierten Query. Eingaben, die ein Schema ablehnt, schlagen mit einem {0} fehl, dessen {1} die Probleme auflistet, sofern {2} keine anderen Details zurückgibt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

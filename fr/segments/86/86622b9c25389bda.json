@@ -1,0 +1,14 @@
+{
+  "hash": "86622b9c25389bda",
+  "source": "The origins allowed: {0} for any, a list of exact origins or patterns, or a function deciding for each origin. Patterns are tested unanchored, so anchor and escape them, and leave out the {1} and {2} flags, which make {3} depend on the previous match.",
+  "text": "Les origines autorisées : {0} pour toutes, une liste d'origines exactes ou de motifs, ou une fonction qui décide pour chaque origine. Les motifs sont testés sans ancrage ; ancrez-les donc et échappez-les, et omettez les indicateurs {1} et {2}, qui font dépendre {3} de la correspondance précédente.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les origines autorisées : {0} pour toutes, une liste d'origines exactes ou de motifs, ou une fonction qui décide pour chaque origine. Les motifs sont testés sans ancrage ; ancrez-les donc et échappez-les, et omettez les indicateurs {1} et {2}, qui font dépendre {3} de la correspondance précédente."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

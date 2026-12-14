@@ -1,0 +1,14 @@
+{
+  "hash": "914b1503eb4a51de",
+  "source": "Server code is written against web standards and the {0} utilities rather than against a particular HTTP framework, so the same code runs under each server builder that serves it. {1} doesn't serve the {2} directory, so handlers there need a Nitro server builder.",
+  "text": "Le code serveur est écrit selon les standards du web et les utilitaires {0} plutôt que pour un framework HTTP particulier, de sorte que le même code s'exécute avec chaque server builder qui le sert. {1} ne sert pas le répertoire {2} ; les handlers qui s'y trouvent nécessitent donc un server builder Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le code serveur est écrit selon les standards du web et les utilitaires {0} plutôt que pour un framework HTTP particulier, de sorte que le même code s'exécute avec chaque server builder qui le sert. {1} ne sert pas le répertoire {2} ; les handlers qui s'y trouvent nécessitent donc un server builder Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "888aed17820c6db5",
+  "source": "On the server, where an error is thrown decides the response:",
+  "text": "Côté serveur, l'endroit où l'erreur est levée détermine la réponse :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Côté serveur, l'endroit où l'erreur est levée détermine la réponse :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

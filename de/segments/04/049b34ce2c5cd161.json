@@ -1,0 +1,14 @@
+{
+  "hash": "049b34ce2c5cd161",
+  "source": "Nitro accepts WebSocket connections through {0}crossws{/0}.",
+  "text": "Nitro nimmt WebSocket-Verbindungen über {0}crossws{/0} an.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro nimmt WebSocket-Verbindungen über {0}crossws{/0} an."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

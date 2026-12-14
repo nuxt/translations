@@ -1,0 +1,14 @@
+{
+  "hash": "5de48d30c2652b70",
+  "source": "Nitro reads the top-level {0}. {1} is deprecated: a route set there replaces the same route in {2}.",
+  "text": "Nitro lit le {0} de premier niveau. {1} est obsolète : une route définie à cet endroit remplace la même route dans {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro lit le {0} de premier niveau. {1} est obsolète : une route définie à cet endroit remplace la même route dans {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

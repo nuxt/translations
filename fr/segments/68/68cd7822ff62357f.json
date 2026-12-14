@@ -1,0 +1,14 @@
+{
+  "hash": "68cd7822ff62357f",
+  "source": "Read every cookie sent with the request, keyed by name.",
+  "text": "Lisez tous les cookies envoyés avec la requête, indexés par nom.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lisez tous les cookies envoyés avec la requête, indexés par nom."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

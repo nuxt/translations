@@ -1,0 +1,14 @@
+{
+  "hash": "bee349ab1684a1b8",
+  "source": "Part of the cache key. Set it for functions created in a loop or a factory, which share their source.",
+  "text": "Teil des Cache-Schlüssels. Setze ihn für Funktionen, die in einer Schleife oder einer Factory erstellt werden und sich ihren Quellcode teilen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Teil des Cache-Schlüssels. Setze ihn für Funktionen, die in einer Schleife oder einer Factory erstellt werden und sich ihren Quellcode teilen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

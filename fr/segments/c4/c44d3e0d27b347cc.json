@@ -1,0 +1,14 @@
+{
+  "hash": "c44d3e0d27b347cc",
+  "source": "Use the server/utils/ directory to auto-import your utility functions throughout your server code.",
+  "text": "Utilisez le répertoire server/utils/ pour importer automatiquement vos fonctions utilitaires dans tout votre code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire server/utils/ pour importer automatiquement vos fonctions utilitaires dans tout votre code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "d4f365a3ae4517ac",
+  "source": "The incoming request, with its {0}, {1} and body.",
+  "text": "Die eingehende Anfrage mit {0}, {1} und Body.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die eingehende Anfrage mit {0}, {1} und Body."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

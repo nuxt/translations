@@ -1,0 +1,14 @@
+{
+  "hash": "f11a20b1dbd178fb",
+  "source": "Alongside the Vue app, a Nuxt application can include a server. With a Nitro server builder (the default), files in the {0} directory become API routes, server routes and server middleware, with hot module replacement in development. The experimental {1} doesn't serve this directory.",
+  "text": "Neben der Vue-App kann eine Nuxt-Anwendung auch einen Server enthalten. Mit einem Nitro-Server-Builder (der Standardeinstellung) werden Dateien im Verzeichnis {0} zu API-Routen, Server-Routen und Server-Middleware, mit Hot Module Replacement in der Entwicklung. Der experimentelle {1} stellt dieses Verzeichnis nicht bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Neben der Vue-App kann eine Nuxt-Anwendung auch einen Server enthalten. Mit einem Nitro-Server-Builder (der Standardeinstellung) werden Dateien im Verzeichnis {0} zu API-Routen, Server-Routen und Server-Middleware, mit Hot Module Replacement in der Entwicklung. Der experimentelle {1} stellt dieses Verzeichnis nicht bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "21f33b58ccf82009",
+  "source": "If you author a module, see {0}Server Compatibility{/0} for writing server code that runs on every server builder.",
+  "text": "Wenn du ein Modul entwickelst, findest du unter {0}Server-Kompatibilität{/0}, wie du Servercode schreibst, der auf jedem Server-Builder läuft.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du ein Modul entwickelst, findest du unter {0}Server-Kompatibilität{/0}, wie du Servercode schreibst, der auf jedem Server-Builder läuft."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

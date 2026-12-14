@@ -1,0 +1,14 @@
+{
+  "hash": "ad47c60f54e03fb7",
+  "source": "It is the same as setting {0} and {1}. To respond with an error status, throw an error from {2} instead.",
+  "text": "Cela revient à définir {0} et {1}. Pour répondre avec un statut d'erreur, levez plutôt une erreur avec {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cela revient à définir {0} et {1}. Pour répondre avec un statut d'erreur, levez plutôt une erreur avec {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

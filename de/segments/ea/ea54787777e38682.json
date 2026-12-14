@@ -1,0 +1,14 @@
+{
+  "hash": "ea54787777e38682",
+  "source": "One request header, or {0} when the request does not have it. Header names are case-insensitive.",
+  "text": "Ein Anfrage-Header oder {0}, wenn die Anfrage ihn nicht enthält. Bei Header-Namen wird die Groß- und Kleinschreibung nicht beachtet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Anfrage-Header oder {0}, wenn die Anfrage ihn nicht enthält. Bei Header-Namen wird die Groß- und Kleinschreibung nicht beachtet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

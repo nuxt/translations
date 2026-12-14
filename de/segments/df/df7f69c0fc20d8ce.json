@@ -1,0 +1,14 @@
+{
+  "hash": "df7f69c0fc20d8ce",
+  "source": "Let {0} and {1} reach the handler and vary the key.",
+  "text": "{0} und {1} den Handler erreichen lassen und den Schlüssel variieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} den Handler erreichen lassen und den Schlüssel variieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

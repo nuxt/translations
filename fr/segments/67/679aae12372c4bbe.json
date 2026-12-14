@@ -1,0 +1,14 @@
+{
+  "hash": "679aae12372c4bbe",
+  "source": "Values interpolated into {0} are bound as parameters, so they are safe from SQL injection. {1} runs a raw SQL string, and {2} prepares a statement to run several times.",
+  "text": "Les valeurs interpolées dans {0} sont liées en tant que paramètres, elles sont donc protégées contre l'injection SQL. {1} exécute une chaîne SQL brute, et {2} prépare une requête à exécuter plusieurs fois.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les valeurs interpolées dans {0} sont liées en tant que paramètres, elles sont donc protégées contre l'injection SQL. {1} exécute une chaîne SQL brute, et {2} prépare une requête à exécuter plusieurs fois."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

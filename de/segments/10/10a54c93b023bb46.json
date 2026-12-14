@@ -1,0 +1,14 @@
+{
+  "hash": "10a54c93b023bb46",
+  "source": "The request then reaches the server route that matches it, such as a handler in {0}, and the value the handler returns becomes the response.",
+  "text": "Anschließend erreicht die Anfrage die passende Server-Route, etwa einen Handler in {0}, und der vom Handler zurückgegebene Wert wird zur Antwort.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Anschließend erreicht die Anfrage die passende Server-Route, etwa einen Handler in {0}, und der vom Handler zurückgegebene Wert wird zur Antwort."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

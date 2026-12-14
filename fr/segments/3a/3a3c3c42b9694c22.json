@@ -1,0 +1,14 @@
+{
+  "hash": "3a3c3c42b9694c22",
+  "source": "Headers set this way are also added to a {0} the handler returns, replacing a header of the same name, apart from {1}, which is appended. Under {2}, they are not added to a returned {3} whose status is {4} or above. To set a cookie, use {5}.",
+  "text": "Les en-têtes définis de cette manière sont également ajoutés à un {0} retourné par le gestionnaire, en remplaçant un en-tête du même nom, sauf pour {1}, qui est ajouté à la suite. Avec {2}, ils ne sont pas ajoutés à un {3} retourné dont le statut est {4} ou supérieur. Pour définir un cookie, utilisez {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes définis de cette manière sont également ajoutés à un {0} retourné par le gestionnaire, en remplaçant un en-tête du même nom, sauf pour {1}, qui est ajouté à la suite. Avec {2}, ils ne sont pas ajoutés à un {3} retourné dont le statut est {4} ou supérieur. Pour définir un cookie, utilisez {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

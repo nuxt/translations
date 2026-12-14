@@ -1,0 +1,14 @@
+{
+  "hash": "b303dbd8e0cfd681",
+  "source": "Server assets are specific to Nitro. With {0} (Nitro v2), read them with {1} from {2} instead. {3} does not provide them.",
+  "text": "Les assets serveur sont propres à Nitro. Avec {0} (Nitro v2), lisez-les plutôt avec {1} depuis {2}. {3} ne les fournit pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les assets serveur sont propres à Nitro. Avec {0} (Nitro v2), lisez-les plutôt avec {1} depuis {2}. {3} ne les fournit pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

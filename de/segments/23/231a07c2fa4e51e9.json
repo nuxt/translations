@@ -1,0 +1,14 @@
+{
+  "hash": "231a07c2fa4e51e9",
+  "source": "Handlers, return values and the {0}recipes{/0} for reading the request and building the response work the same way.",
+  "text": "Handler, Rückgabewerte und die {0}Rezepte{/0} zum Lesen der Anfrage und zum Erstellen der Antwort funktionieren genauso.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Handler, Rückgabewerte und die {0}Rezepte{/0} zum Lesen der Anfrage und zum Erstellen der Antwort funktionieren genauso."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

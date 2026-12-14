@@ -1,0 +1,14 @@
+{
+  "hash": "37cc1466e751cfa3",
+  "source": "Response headers only reach the browser for pages rendered at request time. A prerendered page or a static SPA (such as {0} with {1}) is written to disk, so set its headers in your hosting configuration instead.",
+  "text": "Antwort-Header erreichen den Browser nur bei Seiten, die zur Anfragezeit gerendert werden. Eine vorab gerenderte Seite oder eine statische SPA (etwa {0} mit {1}) wird auf die Festplatte geschrieben. Lege ihre Header daher stattdessen in der Konfiguration deines Hostings fest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Antwort-Header erreichen den Browser nur bei Seiten, die zur Anfragezeit gerendert werden. Eine vorab gerenderte Seite oder eine statische SPA (etwa {0} mit {1}) wird auf die Festplatte geschrieben. Lege ihre Header daher stattdessen in der Konfiguration deines Hostings fest."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

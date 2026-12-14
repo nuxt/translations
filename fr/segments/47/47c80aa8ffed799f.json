@@ -1,0 +1,14 @@
+{
+  "hash": "47c80aa8ffed799f",
+  "source": "Server assets are mounted in Nitro's KV storage under {0}. Read them with {1} from {2}:",
+  "text": "Les assets serveur sont montés dans le stockage KV de Nitro sous {0}. Lisez-les avec {1} depuis {2} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les assets serveur sont montés dans le stockage KV de Nitro sous {0}. Lisez-les avec {1} depuis {2} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

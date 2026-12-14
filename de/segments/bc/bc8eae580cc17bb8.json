@@ -1,0 +1,14 @@
+{
+  "hash": "bc8eae580cc17bb8",
+  "source": "Selected when the project installs {0} rather than {1}. Install it alongside {2}, as Nuxt doesn't ship it.",
+  "text": "Wird ausgewählt, wenn das Projekt {0} statt {1} installiert. Installiere es zusammen mit {2}, da Nuxt es nicht mitliefert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird ausgewählt, wenn das Projekt {0} statt {1} installiert. Installiere es zusammen mit {2}, da Nuxt es nicht mitliefert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

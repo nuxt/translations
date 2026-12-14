@@ -1,0 +1,14 @@
+{
+  "hash": "dd95fc2d7b6a7245",
+  "source": "*the server*, *server code*, *server routes*",
+  "text": "*le serveur*, *le code serveur*, *les routes serveur*",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "*le serveur*, *le code serveur*, *les routes serveur*"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "04ac93b5e0951276",
+  "source": "{0} runs a task, with the query parameters and the {1} property of a JSON request body as its payload",
+  "text": "{0} führt einen Task aus, wobei die Query-Parameter und die Eigenschaft {1} eines JSON-Anfragekörpers als Payload dienen",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} führt einen Task aus, wobei die Query-Parameter und die Eigenschaft {1} eines JSON-Anfragekörpers als Payload dienen"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

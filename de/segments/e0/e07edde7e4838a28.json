@@ -1,0 +1,14 @@
+{
+  "hash": "e07edde7e4838a28",
+  "source": "a {0}Scalar{/0} UI at {1}",
+  "text": "eine {0}Scalar{/0}-Benutzeroberfläche unter {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "eine {0}Scalar{/0}-Benutzeroberfläche unter {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

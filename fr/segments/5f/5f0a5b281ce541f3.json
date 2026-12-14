@@ -1,0 +1,14 @@
+{
+  "hash": "5f0a5b281ce541f3",
+  "source": "{0} The pages in this section cover features that exist only when Nuxt runs on {1}Nitro{/1}, the server engine behind the default server builder. They don't apply to {2}, which doesn't serve the {3} directory.",
+  "text": "{0} Les pages de cette section couvrent des fonctionnalités qui n'existent que lorsque Nuxt s'exécute sur {1}Nitro{/1}, le moteur serveur derrière le server builder par défaut. Elles ne s'appliquent pas à {2}, qui ne sert pas le répertoire {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} Les pages de cette section couvrent des fonctionnalités qui n'existent que lorsque Nuxt s'exécute sur {1}Nitro{/1}, le moteur serveur derrière le server builder par défaut. Elles ne s'appliquent pas à {2}, qui ne sert pas le répertoire {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

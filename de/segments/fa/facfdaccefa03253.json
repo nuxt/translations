@@ -1,0 +1,14 @@
+{
+  "hash": "facfdaccefa03253",
+  "source": "Mounting a {0} mount point in {1} selects the {2} driver automatically:",
+  "text": "Wenn du in {1} einen Mount-Punkt {0} einhängst, wird der Treiber {2} automatisch ausgewählt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du in {1} einen Mount-Punkt {0} einhängst, wird der Treiber {2} automatisch ausgewählt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

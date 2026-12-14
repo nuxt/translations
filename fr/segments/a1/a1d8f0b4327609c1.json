@@ -1,0 +1,14 @@
+{
+  "hash": "a1d8f0b4327609c1",
+  "source": "The session utilities keep a session's data in a cookie, sealed with a secret derived from the application's {0}, so a session needs no server storage and {1} is the only thing to set. They are not interchangeable with h3's session utilities of the same names.",
+  "text": "Les utilitaires de session conservent les données d'une session dans un cookie, scellé avec un secret dérivé de {0} de l'application, de sorte qu'une session ne nécessite aucun stockage côté serveur et que {1} est la seule chose à définir. Ils ne sont pas interchangeables avec les utilitaires de session de h3 portant les mêmes noms.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les utilitaires de session conservent les données d'une session dans un cookie, scellé avec un secret dérivé de {0} de l'application, de sorte qu'une session ne nécessite aucun stockage côté serveur et que {1} est la seule chose à définir. Ils ne sont pas interchangeables avec les utilitaires de session de h3 portant les mêmes noms."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

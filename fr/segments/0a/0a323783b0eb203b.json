@@ -1,0 +1,14 @@
+{
+  "hash": "0a323783b0eb203b",
+  "source": "Files in {0} define Nitro tasks, which run on demand or on a schedule.",
+  "text": "Les fichiers de {0} définissent des tâches Nitro, qui s'exécutent à la demande ou selon une planification.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers de {0} définissent des tâches Nitro, qui s'exécutent à la demande ou selon une planification."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

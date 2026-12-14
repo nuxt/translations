@@ -1,0 +1,14 @@
+{
+  "hash": "0a2b59fc3b2fdb8d",
+  "source": "{0} cannot be used in server routes. To redirect from a server route, return the result of {1} from {2}, which sets the redirect status and returns the body to send.",
+  "text": "{0} kann in Server-Routes nicht verwendet werden. Um aus einer Server-Route weiterzuleiten, gib das Ergebnis von {1} aus {2} zurück. Dadurch wird der Weiterleitungsstatus gesetzt und der Body zurückgegeben, der gesendet werden soll.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} kann in Server-Routes nicht verwendet werden. Um aus einer Server-Route weiterzuleiten, gib das Ergebnis von {1} aus {2} zurück. Dadurch wird der Weiterleitungsstatus gesetzt und der Body zurückgegeben, der gesendet werden soll."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

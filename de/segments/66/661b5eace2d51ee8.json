@@ -1,0 +1,15 @@
+{
+  "hash": "661b5eace2d51ee8",
+  "source": "When using the Vite builder or a Nitro server builder, you will need to install additional Babel packages as dev dependencies:",
+  "text": "Wenn du den Vite-Builder oder einen Nitro-Server-Builder verwendest, musst du zusätzliche Babel-Pakete als Entwicklungsabhängigkeiten installieren:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "4be8eea66d7095bd",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du den Vite-Builder oder einen Nitro-Server-Builder verwendest, musst du zusätzliche Babel-Pakete als Entwicklungsabhängigkeiten installieren:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

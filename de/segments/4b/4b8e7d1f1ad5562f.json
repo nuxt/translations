@@ -1,0 +1,14 @@
+{
+  "hash": "4b8e7d1f1ad5562f",
+  "source": "{0} does not end the response on its own: return its result from the handler. See the {1}differences from h3 v1{/1} when migrating.",
+  "text": "{0} beendet die Antwort nicht von selbst: Gib das Ergebnis aus dem Handler zurück. Beachte bei der Migration die {1}Unterschiede zu h3 v1{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} beendet die Antwort nicht von selbst: Gib das Ergebnis aus dem Handler zurück. Beachte bei der Migration die {1}Unterschiede zu h3 v1{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

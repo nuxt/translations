@@ -1,0 +1,14 @@
+{
+  "hash": "83ca763cc8d6edda",
+  "source": "A web-standard {0}, sent with its own status, with the headers set on {1} added to it. Under {2}, they are only added when its status is below {3}.",
+  "text": "Une {0} conforme aux standards du web, envoyée avec son propre statut, auquel sont ajoutés les en-têtes définis sur {1}. Sous {2}, ils ne sont ajoutés que si son statut est inférieur à {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une {0} conforme aux standards du web, envoyée avec son propre statut, auquel sont ajoutés les en-têtes définis sur {1}. Sous {2}, ils ne sont ajoutés que si son statut est inférieur à {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

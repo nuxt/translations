@@ -1,0 +1,14 @@
+{
+  "hash": "a6d49aa155a85e40",
+  "source": "On {0}, import {1} from {2}. The {3}, {4} and {5} options are the same.",
+  "text": "Importiere auf {0} {1} aus {2}. Die Optionen {3}, {4} und {5} sind dieselben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiere auf {0} {1} aus {2}. Die Optionen {3}, {4} und {5} sind dieselben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

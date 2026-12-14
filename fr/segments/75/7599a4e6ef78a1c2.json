@@ -1,0 +1,14 @@
+{
+  "hash": "7599a4e6ef78a1c2",
+  "source": "Read the URL, headers, client IP and route params of the request.",
+  "text": "Lisez l'URL, les en-têtes, l'IP du client et les paramètres de route de la requête.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lisez l'URL, les en-têtes, l'IP du client et les paramètres de route de la requête."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

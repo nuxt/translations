@@ -1,0 +1,14 @@
+{
+  "hash": "052ba55828a1f246",
+  "source": "{0} Caching is part of Nitro. On {1} (Nitro v2), the helpers have {2}other names and defaults{/2}. {3} doesn't serve the {4} directory, and doesn't apply the {5}, {6} and {7} route rules.",
+  "text": "{0} Caching ist Teil von Nitro. Auf {1} (Nitro v2) haben die Hilfsprogramme {2}andere Namen und Standardwerte{/2}. {3} liefert das Verzeichnis {4} nicht aus und wendet die Route-Rules {5}, {6} und {7} nicht an.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} Caching ist Teil von Nitro. Auf {1} (Nitro v2) haben die Hilfsprogramme {2}andere Namen und Standardwerte{/2}. {3} liefert das Verzeichnis {4} nicht aus und wendet die Route-Rules {5}, {6} und {7} nicht an."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

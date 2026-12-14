@@ -1,0 +1,14 @@
+{
+  "hash": "529751eb9dd18170",
+  "source": "A session holds data across requests in a cookie. The data is sealed with {0}iron{/0}, so it lives in the cookie rather than in server storage, and the client can neither read nor change it.",
+  "text": "Eine Session hält Daten über mehrere Anfragen hinweg in einem Cookie. Die Daten werden mit {0}iron{/0} versiegelt. Sie liegen also im Cookie und nicht im Server-Speicher, und der Client kann sie weder lesen noch ändern.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Session hält Daten über mehrere Anfragen hinweg in einem Cookie. Die Daten werden mit {0}iron{/0} versiegelt. Sie liegen also im Cookie und nicht im Server-Speicher, und der Client kann sie weder lesen noch ändern."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

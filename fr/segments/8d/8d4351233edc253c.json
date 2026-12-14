@@ -1,0 +1,14 @@
+{
+  "hash": "8d4351233edc253c",
+  "source": "The example assumes the app is served at the root. When your app is served under an {0}, the path of a request from a browser starts with it, so include the base URL in the prefix you check.",
+  "text": "L'exemple suppose que l'application est servie à la racine. Lorsque votre application est servie sous {0}, le chemin d'une requête provenant d'un navigateur commence par celui-ci, donc incluez l'URL de base dans le préfixe que vous vérifiez.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'exemple suppose que l'application est servie à la racine. Lorsque votre application est servie sous {0}, le chemin d'une requête provenant d'un navigateur commence par celui-ci, donc incluez l'URL de base dans le préfixe que vous vérifiez."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

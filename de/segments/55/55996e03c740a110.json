@@ -1,0 +1,14 @@
+{
+  "hash": "55996e03c740a110",
+  "source": "Use the server/routes/ directory to create server routes without the /api prefix.",
+  "text": "Verwende das Verzeichnis server/routes/, um Server-Routen ohne das Präfix /api zu erstellen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende das Verzeichnis server/routes/, um Server-Routen ohne das Präfix /api zu erstellen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

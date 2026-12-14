@@ -1,0 +1,14 @@
+{
+  "hash": "15e5f8e29cd1fe70",
+  "source": "Whether the response may be shared with credentials. Requires an {0} other than {1}.",
+  "text": "Ob die Antwort mit Anmeldedaten geteilt werden darf. Erfordert einen anderen {0} als {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ob die Antwort mit Anmeldedaten geteilt werden darf. Erfordert einen anderen {0} als {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

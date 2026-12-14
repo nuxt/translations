@@ -1,0 +1,14 @@
+{
+  "hash": "c6654f5a7e4a75c0",
+  "source": "Files in {0} are registered as server routes without a prefix. Use it for routes that are not part of your API, such as a generated {1} or {2}.",
+  "text": "Dateien in {0} werden als Server-Routen ohne Präfix registriert. Nutze das Verzeichnis für Routen, die nicht Teil deiner API sind, z. B. eine generierte {1} oder {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dateien in {0} werden als Server-Routen ohne Präfix registriert. Nutze das Verzeichnis für Routen, die nicht Teil deiner API sind, z. B. eine generierte {1} oder {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

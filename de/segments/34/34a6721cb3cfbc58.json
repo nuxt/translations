@@ -1,0 +1,14 @@
+{
+  "hash": "34a6721cb3cfbc58",
+  "source": "Encode the value. Defaults to {0}.",
+  "text": "Kodiert den Wert. Standardwert ist {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Kodiert den Wert. Standardwert ist {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

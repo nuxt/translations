@@ -1,0 +1,14 @@
+{
+  "hash": "0c73f6899115c2b1",
+  "source": "Called when an error occurs. See {0}Reporting Errors{/0}.",
+  "text": "Wird aufgerufen, wenn ein Fehler auftritt. Siehe {0}Fehler melden{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird aufgerufen, wenn ein Fehler auftritt. Siehe {0}Fehler melden{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

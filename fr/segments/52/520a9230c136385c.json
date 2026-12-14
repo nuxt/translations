@@ -1,0 +1,14 @@
+{
+  "hash": "520a9230c136385c",
+  "source": "Per-request state, including the matched route params and Nuxt's own state.",
+  "text": "L'état propre à chaque requête, y compris les paramètres de la route correspondante et l'état propre à Nuxt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'état propre à chaque requête, y compris les paramètres de la route correspondante et l'état propre à Nuxt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

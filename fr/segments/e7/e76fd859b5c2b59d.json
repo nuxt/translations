@@ -1,0 +1,14 @@
+{
+  "hash": "e76fd859b5c2b59d",
+  "source": "{0} defaults to {1}, so expired entries are served while they revalidate.",
+  "text": "{0} vaut {1} par défaut, donc les entrées expirées sont servies pendant leur revalidation.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} vaut {1} par défaut, donc les entrées expirées sont servies pendant leur revalidation."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

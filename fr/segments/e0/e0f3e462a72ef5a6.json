@@ -1,0 +1,14 @@
+{
+  "hash": "e0f3e462a72ef5a6",
+  "source": "The redirect for the route. Under {0} and {1}, it is an object with the target in {2} and the status in {3} (Nitro v3) or {4} (Nitro v2).",
+  "text": "La redirection de la route. Avec {0} et {1}, il s'agit d'un objet dont la cible figure dans {2} et le statut dans {3} (Nitro v3) ou {4} (Nitro v2).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La redirection de la route. Avec {0} et {1}, il s'agit d'un objet dont la cible figure dans {2} et le statut dans {3} (Nitro v3) ou {4} (Nitro v2)."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

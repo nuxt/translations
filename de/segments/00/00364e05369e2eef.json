@@ -1,0 +1,14 @@
+{
+  "hash": "00364e05369e2eef",
+  "source": "{0} to reject the input, with a {1} unless {2} returns other details.",
+  "text": "{0}, um die Eingabe abzulehnen, mit einem {1}, sofern {2} keine anderen Details zurückgibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, um die Eingabe abzulehnen, mit einem {1}, sofern {2} keine anderen Details zurückgibt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "ef2e9c0dbf3c58f8",
+  "source": "The session is not stored on the server, so a copy of the cookie stays valid until its sealed value expires, which it never does without {0}. To end existing copies at logout, keep server-side state, such as a revocation list, and check it when reading the session.",
+  "text": "Die Session wird nicht auf dem Server gespeichert. Eine Kopie des Cookies bleibt daher gültig, bis ihr versiegelter Wert abläuft, was ohne {0} nie geschieht. Um bestehende Kopien beim Abmelden zu beenden, halte serverseitigen Zustand vor, etwa eine Sperrliste, und prüfe ihn beim Lesen der Session.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Session wird nicht auf dem Server gespeichert. Eine Kopie des Cookies bleibt daher gültig, bis ihr versiegelter Wert abläuft, was ohne {0} nie geschieht. Um bestehende Kopien beim Abmelden zu beenden, halte serverseitigen Zustand vor, etwa eine Sperrliste, und prüfe ihn beim Lesen der Session."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "0b4a80b2d5798426",
+  "source": "Don't write to the {0} mount point.",
+  "text": "N'écrivez pas dans le point de montage {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "N'écrivez pas dans le point de montage {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e777c34d81b00143",
+  "source": "Any other JSON-serializable value, sent as JSON with the status and headers set on {0}.",
+  "text": "Jeden anderen JSON-serialisierbaren Wert, der als JSON mit dem auf {0} gesetzten Status und den dort gesetzten Headern gesendet wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeden anderen JSON-serialisierbaren Wert, der als JSON mit dem auf {0} gesetzten Status und den dort gesetzten Headern gesendet wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

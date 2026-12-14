@@ -1,0 +1,14 @@
+{
+  "hash": "1fa8138b2768090a",
+  "source": "The headers to copy from the incoming request. {0} copies {1} and {2}, a list copies the headers named, and {3} copies none. A header set in {4} is not overwritten.",
+  "text": "Die Header, die von der eingehenden Anfrage kopiert werden. {0} kopiert {1} und {2}, eine Liste kopiert die genannten Header und {3} kopiert keine. Ein in {4} gesetzter Header wird nicht überschrieben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Header, die von der eingehenden Anfrage kopiert werden. {0} kopiert {1} und {2}, eine Liste kopiert die genannten Header und {3} kopiert keine. Ein in {4} gesetzter Header wird nicht überschrieben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

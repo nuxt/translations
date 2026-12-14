@@ -1,0 +1,14 @@
+{
+  "hash": "3bf0494f56507057",
+  "source": "In the Vue app, {0} from {1} sets the status of the page being rendered.",
+  "text": "In der Vue-App legt {0} aus {1} den Status der Seite fest, die gerade gerendert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In der Vue-App legt {0} aus {1} den Status der Seite fest, die gerade gerendert wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

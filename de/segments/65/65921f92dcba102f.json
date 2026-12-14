@@ -1,0 +1,14 @@
+{
+  "hash": "65921f92dcba102f",
+  "source": "{0}: a message, an {1} to wrap, or the {2}details{/2} of the error. A {3} is returned unchanged.",
+  "text": "{0}: eine Nachricht, ein {1}, der umschlossen werden soll, oder die {2}Details{/2} des Fehlers. Ein {3} wird unverändert zurückgegeben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: eine Nachricht, ein {1}, der umschlossen werden soll, oder die {2}Details{/2} des Fehlers. Ein {3} wird unverändert zurückgegeben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

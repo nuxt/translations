@@ -1,0 +1,14 @@
+{
+  "hash": "8fa0f75858cb42c4",
+  "source": "This only covers the Vue app's client and server builds. Their hash is computed from source files within {0} and {1}, excluding {2} and {3}.",
+  "text": "Cela ne concerne que les builds client et serveur de l'application Vue. Leur hash est calculé à partir des fichiers sources présents dans {0} et {1}, à l'exclusion de {2} et {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cela ne concerne que les builds client et serveur de l'application Vue. Leur hash est calculé à partir des fichiers sources présents dans {0} et {1}, à l'exclusion de {2} et {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

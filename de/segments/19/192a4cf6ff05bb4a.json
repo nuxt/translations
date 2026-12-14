@@ -1,0 +1,14 @@
+{
+  "hash": "192a4cf6ff05bb4a",
+  "source": "Square brackets in a file or directory name define a route parameter, such as {0}. Read it with {1}:",
+  "text": "Eckige Klammern in einem Datei- oder Verzeichnisnamen definieren einen Routenparameter, zum Beispiel {0}. Lies ihn mit {1} aus:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eckige Klammern in einem Datei- oder Verzeichnisnamen definieren einen Routenparameter, zum Beispiel {0}. Lies ihn mit {1} aus:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e03710ea9bebce5b",
+  "source": "Enable the database layer with {0}:",
+  "text": "Aktiviere die Datenbankschicht mit {0}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Aktiviere die Datenbankschicht mit {0}:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

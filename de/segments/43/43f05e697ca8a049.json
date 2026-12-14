@@ -1,0 +1,14 @@
+{
+  "hash": "43f05e697ca8a049",
+  "source": "A request to the route that isn't a WebSocket upgrade receives a {0} response.",
+  "text": "Eine Anfrage an die Route, die kein WebSocket-Upgrade ist, erhält eine {0}-Antwort.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Anfrage an die Route, die kein WebSocket-Upgrade ist, erhält eine {0}-Antwort."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

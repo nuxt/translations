@@ -1,0 +1,14 @@
+{
+  "hash": "ab470a9c0b83d994",
+  "source": "By default, the session is sealed with a secret derived from the application's {0}, so {1} is the only thing to set.",
+  "text": "Par défaut, la session est scellée avec un secret dérivé de {0} de l'application, donc {1} est la seule chose à définir.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par défaut, la session est scellée avec un secret dérivé de {0} de l'application, donc {1} est la seule chose à définir."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

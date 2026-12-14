@@ -1,0 +1,14 @@
+{
+  "hash": "a0014bcd776dd96a",
+  "source": "Types exported from the files in {0} are auto-imported in your server code.",
+  "text": "Les types exportés depuis les fichiers de {0} sont importés automatiquement dans votre code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les types exportés depuis les fichiers de {0} sont importés automatiquement dans votre code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

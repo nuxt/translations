@@ -1,0 +1,14 @@
+{
+  "hash": "56d58110b4637f8d",
+  "source": "When {0} resolves from your app builder, the Nitro {1} builder uses that copy.",
+  "text": "Wenn {0} über deinen App-Builder aufgelöst wird, verwendet der Nitro-Builder {1} diese Kopie.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn {0} über deinen App-Builder aufgelöst wird, verwendet der Nitro-Builder {1} diese Kopie."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

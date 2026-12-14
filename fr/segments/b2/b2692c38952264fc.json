@@ -1,0 +1,14 @@
+{
+  "hash": "b2692c38952264fc",
+  "source": "A handler receives the request as a web-standard {0} on {1}, and can return a JSON-serializable value, a {2} or a {3}.",
+  "text": "Un gestionnaire reçoit la requête sous la forme d'un {0} conforme aux standards du web sur {1}, et peut retourner une valeur sérialisable en JSON, un {2} ou un {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un gestionnaire reçoit la requête sous la forme d'un {0} conforme aux standards du web sur {1}, et peut retourner une valeur sérialisable en JSON, un {2} ou un {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

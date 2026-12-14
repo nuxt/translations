@@ -1,0 +1,14 @@
+{
+  "hash": "ba4ef7a70fdea39c",
+  "source": "Whether the route is rendered on the server.",
+  "text": "Indique si la route est rendue côté serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique si la route est rendue côté serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

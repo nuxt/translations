@@ -1,0 +1,14 @@
+{
+  "hash": "4e5d1f428ad135c1",
+  "source": "If server code uses an export of a file in a subdirectory without importing it, the build warns with {0}.",
+  "text": "Wenn Server-Code einen Export aus einer Datei in einem Unterverzeichnis verwendet, ohne ihn zu importieren, warnt der Build mit {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn Server-Code einen Export aus einer Datei in einem Unterverzeichnis verwendet, ohne ihn zu importieren, warnt der Build mit {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

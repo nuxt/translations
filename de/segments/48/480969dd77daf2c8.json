@@ -1,0 +1,14 @@
+{
+  "hash": "480969dd77daf2c8",
+  "source": "Outside a plugin, {0} from {1} returns the same hooks. With {2}, use {3} from {4} instead.",
+  "text": "Außerhalb eines Plugins gibt {0} aus {1} dieselben Hooks zurück. Mit {2} verwendest du stattdessen {3} aus {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Außerhalb eines Plugins gibt {0} aus {1} dieselben Hooks zurück. Mit {2} verwendest du stattdessen {3} aus {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

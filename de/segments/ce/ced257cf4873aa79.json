@@ -1,0 +1,14 @@
+{
+  "hash": "ced257cf4873aa79",
+  "source": "A server route handler is a function that takes the request event and returns the response. The utilities on this page, and the rest of the {0}server reference{/0}, are imported from {1} and work under any {2}server builder{/2}.",
+  "text": "Ein Server-Route-Handler ist eine Funktion, die das Anfrage-Event entgegennimmt und die Antwort zurückgibt. Die Hilfsfunktionen auf dieser Seite sowie der Rest der {0}Server-Referenz{/0} werden aus {1} importiert und funktionieren mit jedem {2}Server-Builder{/2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Server-Route-Handler ist eine Funktion, die das Anfrage-Event entgegennimmt und die Antwort zurückgibt. Die Hilfsfunktionen auf dieser Seite sowie der Rest der {0}Server-Referenz{/0} werden aus {1} importiert und funktionieren mit jedem {2}Server-Builder{/2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "648d84e847159a16",
+  "source": "The route tree that {0}, {1} and {2} check paths against and resolve response types from. The routes the server builder reports are added to it through the generated types in {3}. Declare a route the builder cannot report, such as one a server plugin registers at runtime, by augmenting it:",
+  "text": "L'arbre de routes par rapport auquel {0}, {1} et {2} vérifient les chemins et résolvent les types de réponse. Les routes signalées par le builder serveur y sont ajoutées via les types générés dans {3}. Déclarez une route que le builder ne peut pas signaler, comme une route enregistrée à l'exécution par un plugin serveur, en l'ajoutant par augmentation :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'arbre de routes par rapport auquel {0}, {1} et {2} vérifient les chemins et résolvent les types de réponse. Les routes signalées par le builder serveur y sont ajoutées via les types générés dans {3}. Déclarez une route que le builder ne peut pas signaler, comme une route enregistrée à l'exécution par un plugin serveur, en l'ajoutant par augmentation :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

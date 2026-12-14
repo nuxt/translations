@@ -1,0 +1,14 @@
+{
+  "hash": "eb44c073d5f6c0f9",
+  "source": "POST /api/seed, in development only",
+  "text": "POST /api/seed, uniquement en développement",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "POST /api/seed, uniquement en développement"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

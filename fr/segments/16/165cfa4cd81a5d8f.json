@@ -1,0 +1,14 @@
+{
+  "hash": "165cfa4cd81a5d8f",
+  "source": "On Cloudflare, {0} needs Durable Objects, such as with the {1} preset. Without them, it logs a warning and the message doesn't reach other peers.",
+  "text": "Sur Cloudflare, {0} nécessite des Durable Objects, par exemple avec le preset {1}. Sans eux, un avertissement est consigné et le message n'atteint pas les autres peers.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sur Cloudflare, {0} nécessite des Durable Objects, par exemple avec le preset {1}. Sans eux, un avertissement est consigné et le message n'atteint pas les autres peers."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

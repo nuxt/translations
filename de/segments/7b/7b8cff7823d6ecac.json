@@ -1,0 +1,14 @@
+{
+  "hash": "7b8cff7823d6ecac",
+  "source": "Nuxt sets a number of Nitro options itself, described in {0}How Nuxt Configures Nitro{/0}. For every other option, see the {1}Nitro configuration reference{/1}.",
+  "text": "Nuxt setzt einige Nitro-Optionen selbst, wie unter {0}Wie Nuxt Nitro konfiguriert{/0} beschrieben. Alle anderen Optionen findest du in der {1}Nitro-Konfigurationsreferenz{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt setzt einige Nitro-Optionen selbst, wie unter {0}Wie Nuxt Nitro konfiguriert{/0} beschrieben. Alle anderen Optionen findest du in der {1}Nitro-Konfigurationsreferenz{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

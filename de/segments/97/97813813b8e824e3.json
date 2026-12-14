@@ -1,0 +1,14 @@
+{
+  "hash": "97813813b8e824e3",
+  "source": "The event every handler receives: the web-standard part of a request event, which every server runtime provides. Code that reads only these properties runs under any server builder.",
+  "text": "Das Event, das jeder Handler erhält: der Web-Standard-Teil eines Anfrage-Events, den jede Server-Laufzeitumgebung bereitstellt. Code, der nur diese Eigenschaften liest, läuft mit jedem Server-Builder.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Event, das jeder Handler erhält: der Web-Standard-Teil eines Anfrage-Events, den jede Server-Laufzeitumgebung bereitstellt. Code, der nur diese Eigenschaften liest, läuft mit jedem Server-Builder."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

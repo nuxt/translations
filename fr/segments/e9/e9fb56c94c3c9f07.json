@@ -1,0 +1,14 @@
+{
+  "hash": "e9fb56c94c3c9f07",
+  "source": "The shape shared by every HTTP error reachable in server code: those {0} constructs, and those the server runtime throws for itself, which are not {1} instances. It is what {2} narrows to.",
+  "text": "La forme commune à toutes les erreurs HTTP accessibles dans le code serveur : celles que {0} construit, et celles que le runtime serveur lance lui-même, qui ne sont pas des instances de {1}. C'est le type vers lequel {2} restreint.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La forme commune à toutes les erreurs HTTP accessibles dans le code serveur : celles que {0} construit, et celles que le runtime serveur lance lui-même, qui ne sont pas des instances de {1}. C'est le type vers lequel {2} restreint."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

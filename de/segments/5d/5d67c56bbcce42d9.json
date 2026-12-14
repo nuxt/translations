@@ -1,0 +1,14 @@
+{
+  "hash": "5d67c56bbcce42d9",
+  "source": "Call a server route of the app in-process from server code, with typed responses.",
+  "text": "Ruft eine Server-Route der App im selben Prozess aus Servercode auf, mit typisierten Antworten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ruft eine Server-Route der App im selben Prozess aus Servercode auf, mit typisierten Antworten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

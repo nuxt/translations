@@ -1,0 +1,14 @@
+{
+  "hash": "0e64ef78b8621047",
+  "source": "Files in {0} are bundled with the server, which can read them at runtime.",
+  "text": "Dateien in {0} werden mit dem Server gebündelt, der sie zur Laufzeit lesen kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dateien in {0} werden mit dem Server gebündelt, der sie zur Laufzeit lesen kann."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

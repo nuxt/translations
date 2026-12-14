@@ -1,0 +1,14 @@
+{
+  "hash": "3458e2a87e5c77d4",
+  "source": "Set {0} only behind a proxy you control that overwrites {1}. A proxy that appends to it leaves a value the client sent in first place.",
+  "text": "Setze {0} nur hinter einem Proxy, den du kontrollierst und der {1} überschreibt. Ein Proxy, der an den Header anhängt, lässt einen vom Client gesendeten Wert an erster Stelle stehen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Setze {0} nur hinter einem Proxy, den du kontrollierst und der {1} überschreibt. Ein Proxy, der an den Header anhängt, lässt einen vom Client gesendeten Wert an erster Stelle stehen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

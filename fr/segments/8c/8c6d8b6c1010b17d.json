@@ -1,0 +1,14 @@
+{
+  "hash": "8c6d8b6c1010b17d",
+  "source": "The Vue app is rendered by a catch-all handler, for the paths that no server route matches. So a server route takes precedence over a {0}page{/0} with the same path: {1} handles {2}, even if {3} exists.",
+  "text": "L'application Vue est rendue par un handler catch-all, pour les chemins qu'aucune route serveur ne correspond. Ainsi, une route serveur est prioritaire sur une {0}page{/0} ayant le même chemin : {1} gère {2}, même si {3} existe.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'application Vue est rendue par un handler catch-all, pour les chemins qu'aucune route serveur ne correspond. Ainsi, une route serveur est prioritaire sur une {0}page{/0} ayant le même chemin : {1} gère {2}, même si {3} existe."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

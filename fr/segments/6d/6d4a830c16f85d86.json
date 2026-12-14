@@ -1,0 +1,14 @@
+{
+  "hash": "6d4a830c16f85d86",
+  "source": "{0}: the {1}session configuration{/1}. Pass the same configuration everywhere the session is read or written.",
+  "text": "{0} : la {1}configuration de session{/1}. Passez la même configuration partout où la session est lue ou écrite.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : la {1}configuration de session{/1}. Passez la même configuration partout où la session est lue ou écrite."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

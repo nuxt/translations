@@ -1,0 +1,14 @@
+{
+  "hash": "e02b07329c77e5e4",
+  "source": "In server code, such as a server route, import {0} from {1} instead.",
+  "text": "Importiere {0} in Servercode, etwa in einer Server-Route, stattdessen aus {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiere {0} in Servercode, etwa in einer Server-Route, stattdessen aus {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a41d13a8427f4daa",
+  "source": "An error thrown from middleware does not refuse a WebSocket handshake. To refuse it, return or throw a {0} from the {1} hook of the WebSocket handler.",
+  "text": "Une erreur levée depuis un middleware ne refuse pas un handshake WebSocket. Pour le refuser, retournez ou levez une {0} depuis le hook {1} du handler WebSocket.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une erreur levée depuis un middleware ne refuse pas un handshake WebSocket. Pour le refuser, retournez ou levez une {0} depuis le hook {1} du handler WebSocket."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

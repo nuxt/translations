@@ -1,0 +1,14 @@
+{
+  "hash": "a44415dfee02445d",
+  "source": "By default, no forwarded header is trusted, because a client can send any value in one. The address is the one the server runtime reports for the connection, and {0} when it reports none.",
+  "text": "Standardmäßig wird keinem Forwarded-Header vertraut, weil ein Client darin beliebige Werte senden kann. Die Adresse ist die, die die Server-Runtime für die Verbindung meldet, und {0}, wenn sie keine meldet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig wird keinem Forwarded-Header vertraut, weil ein Client darin beliebige Werte senden kann. Die Adresse ist die, die die Server-Runtime für die Verbindung meldet, und {0}, wenn sie keine meldet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

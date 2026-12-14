@@ -1,0 +1,14 @@
+{
+  "hash": "d86a4ae0b1ee9e66",
+  "source": "The params, keyed by name. Without {0}, the values are percent-encoded, as they appear in the URL.",
+  "text": "Les paramètres, indexés par nom. Sans {0}, les valeurs sont encodées en pourcentage, telles qu'elles apparaissent dans l'URL.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les paramètres, indexés par nom. Sans {0}, les valeurs sont encodées en pourcentage, telles qu'elles apparaissent dans l'URL."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

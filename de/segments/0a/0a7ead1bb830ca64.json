@@ -1,0 +1,14 @@
+{
+  "hash": "0a7ead1bb830ca64",
+  "source": "Set {0} to change the routes, the title of the document, or to serve it in production:",
+  "text": "Setze {0}, um die Routen oder den Titel des Dokuments zu ändern oder um es in der Produktion bereitzustellen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Setze {0}, um die Routen oder den Titel des Dokuments zu ändern oder um es in der Produktion bereitzustellen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

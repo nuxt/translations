@@ -1,0 +1,14 @@
+{
+  "hash": "fb0d94b785c6c678",
+  "source": "Server plugins run once per server instance, so on a serverless platform they run on each cold start rather than on each request. With Nitro v3, an async plugin holds incoming requests until it has finished. Nitro v2 does not await async plugins.",
+  "text": "Les plugins serveur s'exécutent une fois par instance de serveur ; sur une plateforme serverless, ils s'exécutent donc à chaque démarrage à froid plutôt qu'à chaque requête. Avec Nitro v3, un plugin asynchrone retient les requêtes entrantes jusqu'à ce qu'il ait terminé. Nitro v2 n'attend pas les plugins asynchrones.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les plugins serveur s'exécutent une fois par instance de serveur ; sur une plateforme serverless, ils s'exécutent donc à chaque démarrage à froid plutôt qu'à chaque requête. Avec Nitro v3, un plugin asynchrone retient les requêtes entrantes jusqu'à ce qu'il ait terminé. Nitro v2 n'attend pas les plugins asynchrones."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

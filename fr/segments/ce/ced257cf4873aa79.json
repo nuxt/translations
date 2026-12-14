@@ -1,0 +1,14 @@
+{
+  "hash": "ced257cf4873aa79",
+  "source": "A server route handler is a function that takes the request event and returns the response. The utilities on this page, and the rest of the {0}server reference{/0}, are imported from {1} and work under any {2}server builder{/2}.",
+  "text": "Un gestionnaire de route serveur est une fonction qui prend l'événement de requête et renvoie la réponse. Les utilitaires de cette page, ainsi que le reste de la {0}référence serveur{/0}, sont importés depuis {1} et fonctionnent avec n'importe quel {2}server builder{/2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un gestionnaire de route serveur est une fonction qui prend l'événement de requête et renvoie la réponse. Les utilitaires de cette page, ainsi que le reste de la {0}référence serveur{/0}, sont importés depuis {1} et fonctionnent avec n'importe quel {2}server builder{/2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

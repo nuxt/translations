@@ -1,0 +1,14 @@
+{
+  "hash": "e577b1e202822969",
+  "source": "Server plugins are specific to Nitro. With {0} (Nitro v2), define them with {1} from {2} instead. {3} does not run them.",
+  "text": "Server-Plugins sind spezifisch für Nitro. Mit {0} (Nitro v2) definierst du sie stattdessen mit {1} aus {2}. {3} führt sie nicht aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Plugins sind spezifisch für Nitro. Mit {0} (Nitro v2) definierst du sie stattdessen mit {1} aus {2}. {3} führt sie nicht aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "6af2de7254e466a9",
+  "source": "On Nitro v3, {0} is applied as {1}, with a warning. Nitro v2 reads {2} and ignores {3}.",
+  "text": "Avec Nitro v3, {0} est appliqué comme {1}, avec un avertissement. Nitro v2 lit {2} et ignore {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v3, {0} est appliqué comme {1}, avec un avertissement. Nitro v2 lit {2} et ignore {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

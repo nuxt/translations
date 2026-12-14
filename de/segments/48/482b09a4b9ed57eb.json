@@ -1,0 +1,14 @@
+{
+  "hash": "482b09a4b9ed57eb",
+  "source": "How long an expired entry can be served with {0}, in seconds. Without it, an expired entry is served until the storage evicts it.",
+  "text": "Wie lange ein abgelaufener Eintrag mit {0} ausgeliefert werden kann, in Sekunden. Ohne diese Angabe wird ein abgelaufener Eintrag ausgeliefert, bis der Speicher ihn entfernt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wie lange ein abgelaufener Eintrag mit {0} ausgeliefert werden kann, in Sekunden. Ohne diese Angabe wird ein abgelaufener Eintrag ausgeliefert, bis der Speicher ihn entfernt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c2ff5b09543c9e80",
+  "source": "Before a request reaches its server route or page, it runs through the middleware in the {0} directory. Middleware can be used for tasks such as authentication, logging, or adding data to {1} for later handlers. A request that a {2} or {3} route rule handles never reaches server middleware, so {4}don't rely on middleware{/4} to protect those paths. {5} doesn't serve the {6} directory, so it runs no server middleware.",
+  "text": "Avant qu'une requête n'atteigne sa route serveur ou sa page, elle traverse les middleware du répertoire {0}. Les middleware peuvent servir à des tâches telles que l'authentification, la journalisation ou l'ajout de données à {1} pour les gestionnaires suivants. Une requête prise en charge par une règle de route {2} ou {3} n'atteint jamais les middleware serveur ; {4}ne comptez donc pas sur un middleware{/4} pour protéger ces chemins. {5} ne sert pas le répertoire {6}, il n'exécute donc aucun middleware serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avant qu'une requête n'atteigne sa route serveur ou sa page, elle traverse les middleware du répertoire {0}. Les middleware peuvent servir à des tâches telles que l'authentification, la journalisation ou l'ajout de données à {1} pour les gestionnaires suivants. Une requête prise en charge par une règle de route {2} ou {3} n'atteint jamais les middleware serveur ; {4}ne comptez donc pas sur un middleware{/4} pour protéger ces chemins. {5} ne sert pas le répertoire {6}, il n'exécute donc aucun middleware serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

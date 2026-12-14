@@ -1,0 +1,14 @@
+{
+  "hash": "677c1af22df8f6be",
+  "source": "Nitro only mounts the {0} directory of your project, not those of the layers it extends. To mount another directory, add it to {1} with a {2}, which becomes part of its storage key:",
+  "text": "Nitro bindet nur das Verzeichnis {0} deines Projekts ein, nicht die der Layer, die es erweitert. Um ein weiteres Verzeichnis einzubinden, füge es mit einem {2} zu {1} hinzu; dieser wird Teil des zugehörigen Storage-Schlüssels:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro bindet nur das Verzeichnis {0} deines Projekts ein, nicht die der Layer, die es erweitert. Um ein weiteres Verzeichnis einzubinden, füge es mit einem {2} zu {1} hinzu; dieser wird Teil des zugehörigen Storage-Schlüssels:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8975427473240118",
+  "source": "runs when the server starts",
+  "text": "wird beim Start des Servers ausgeführt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "wird beim Start des Servers ausgeführt"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

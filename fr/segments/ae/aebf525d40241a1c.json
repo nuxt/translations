@@ -1,0 +1,14 @@
+{
+  "hash": "aebf525d40241a1c",
+  "source": "WebSocket support is off by default. Enable it with {0}:",
+  "text": "La prise en charge des WebSockets est désactivée par défaut. Activez-la avec {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La prise en charge des WebSockets est désactivée par défaut. Activez-la avec {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "85ed807afef13877",
+  "source": "You can use this at runtime within a {0}Nuxt context{/0} to add more routes to prerender.",
+  "text": "Vous pouvez l'utiliser à l'exécution, dans un {0}contexte Nuxt{/0}, pour ajouter d'autres routes à prérendre.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "550d73d2c3a9b973",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vous pouvez l'utiliser à l'exécution, dans un {0}contexte Nuxt{/0}, pour ajouter d'autres routes à prérendre."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

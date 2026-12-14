@@ -1,0 +1,14 @@
+{
+  "hash": "2a480ceda756f183",
+  "source": "The environment suffix comes after the method suffix, if there is one:",
+  "text": "Das Umgebungs-Suffix steht nach dem Methoden-Suffix, falls es eines gibt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Umgebungs-Suffix steht nach dem Methoden-Suffix, falls es eines gibt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

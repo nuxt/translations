@@ -1,0 +1,14 @@
+{
+  "hash": "b2f95e4eed293054",
+  "source": "Avoid legacy handlers as much as you can. They need a Node.js request and response, so they fail on non-Node deployment presets and for in-process requests, such as {0} or {1} to your own routes during server rendering.",
+  "text": "Vermeide Legacy-Handler so weit wie möglich. Sie benötigen eine Node.js-Anfrage und -Antwort und schlagen daher bei Bereitstellungs-Presets ohne Node sowie bei prozessinternen Anfragen fehl, etwa mit {0} oder {1} an deine eigenen Routen während des Server-Renderings.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vermeide Legacy-Handler so weit wie möglich. Sie benötigen eine Node.js-Anfrage und -Antwort und schlagen daher bei Bereitstellungs-Presets ohne Node sowie bei prozessinternen Anfragen fehl, etwa mit {0} oder {1} an deine eigenen Routen während des Server-Renderings."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

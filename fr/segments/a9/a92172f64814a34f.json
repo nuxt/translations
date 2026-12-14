@@ -1,0 +1,14 @@
+{
+  "hash": "a92172f64814a34f",
+  "source": "A WebSocket handler is a server route, so it goes in {0} or {1}, and its file path sets its URL. Define it with {2} from {3}:",
+  "text": "Un handler WebSocket est une route serveur : placez-le donc dans {0} ou {1}, et le chemin de son fichier détermine son URL. Définissez-le avec {2} depuis {3} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un handler WebSocket est une route serveur : placez-le donc dans {0} ou {1}, et le chemin de son fichier détermine son URL. Définissez-le avec {2} depuis {3} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

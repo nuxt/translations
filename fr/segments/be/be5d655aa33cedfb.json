@@ -1,0 +1,14 @@
+{
+  "hash": "be5d655aa33cedfb",
+  "source": "To stream a file on Node.js, convert the file stream into a {0}:",
+  "text": "Pour diffuser un fichier en streaming sur Node.js, convertissez le flux du fichier en {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour diffuser un fichier en streaming sur Node.js, convertissez le flux du fichier en {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

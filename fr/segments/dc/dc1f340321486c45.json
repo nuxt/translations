@@ -1,0 +1,14 @@
+{
+  "hash": "dc1f340321486c45",
+  "source": "**The page renderer** as Nitro's renderer, so a request that no server route handles is rendered by the Vue app.",
+  "text": "**Le moteur de rendu des pages** comme renderer de Nitro, de sorte qu'une requête qu'aucune route serveur ne traite est rendue par l'application Vue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Le moteur de rendu des pages** comme renderer de Nitro, de sorte qu'une requête qu'aucune route serveur ne traite est rendue par l'application Vue."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

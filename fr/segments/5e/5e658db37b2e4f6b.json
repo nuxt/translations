@@ -1,0 +1,14 @@
+{
+  "hash": "5e658db37b2e4f6b",
+  "source": "To validate parameters, pass them to a {0}Standard Schema{/0}, such as a Zod, Valibot or ArkType schema:",
+  "text": "Pour valider les paramètres, passez-les à un {0}Standard Schema{/0}, tel qu'un schéma Zod, Valibot ou ArkType :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour valider les paramètres, passez-les à un {0}Standard Schema{/0}, tel qu'un schéma Zod, Valibot ou ArkType :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

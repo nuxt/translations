@@ -1,0 +1,14 @@
+{
+  "hash": "9885f979b087dacf",
+  "source": "{0}: the request event the call is made for. The headers to forward are read from it.",
+  "text": "{0}: das Anfrage-Event, für das der Aufruf erfolgt. Die weiterzuleitenden Header werden daraus gelesen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: das Anfrage-Event, für das der Aufruf erfolgt. Die weiterzuleitenden Header werden daraus gelesen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

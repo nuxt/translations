@@ -1,0 +1,14 @@
+{
+  "hash": "2f6262512fbc251a",
+  "source": "Middleware should only inspect or extend the request, or throw an error. It should not return anything.",
+  "text": "Un middleware doit uniquement inspecter ou étendre la requête, ou lever une erreur. Il ne doit rien retourner.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un middleware doit uniquement inspecter ou étendre la requête, ou lever une erreur. Il ne doit rien retourner."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

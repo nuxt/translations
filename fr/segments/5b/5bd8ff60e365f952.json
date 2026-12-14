@@ -1,0 +1,14 @@
+{
+  "hash": "5bd8ff60e365f952",
+  "source": "What a validator function passed to {0} or {1} returns.",
+  "text": "Ce que retourne une fonction de validation passée à {0} ou {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ce que retourne une fonction de validation passée à {0} ou {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

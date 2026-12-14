@@ -1,0 +1,14 @@
+{
+  "hash": "9a91e5dcd2d2fec2",
+  "source": "Nuxt also registers the plugins in the {0} directory of each {1}layer{/1} your project extends. They run after your project's own plugins.",
+  "text": "Nuxt registriert außerdem die Plugins im Verzeichnis {0} jedes {1}Layers{/1}, den dein Projekt erweitert. Sie werden nach den eigenen Plugins deines Projekts ausgeführt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt registriert außerdem die Plugins im Verzeichnis {0} jedes {1}Layers{/1}, den dein Projekt erweitert. Sie werden nach den eigenen Plugins deines Projekts ausgeführt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

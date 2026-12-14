@@ -1,0 +1,14 @@
+{
+  "hash": "047311d83a600cdf",
+  "source": "With the default server builder, a plugin can be {0}. The plugins after it, and every incoming request, wait until it has resolved. With {1}, a promise returned by a plugin is not awaited.",
+  "text": "Mit dem Standard-Server-Builder kann ein Plugin {0} sein. Die darauf folgenden Plugins und alle eingehenden Anfragen warten, bis es abgeschlossen ist. Mit {1} wird auf ein von einem Plugin zurückgegebenes Promise nicht gewartet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit dem Standard-Server-Builder kann ein Plugin {0} sein. Die darauf folgenden Plugins und alle eingehenden Anfragen warten, bis es abgeschlossen ist. Mit {1} wird auf ein von einem Plugin zurückgegebenes Promise nicht gewartet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

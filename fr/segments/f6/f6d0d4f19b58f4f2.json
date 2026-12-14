@@ -1,0 +1,14 @@
+{
+  "hash": "f6d0d4f19b58f4f2",
+  "source": "Partition the cookie by top-level site.",
+  "text": "Partitionne le cookie par site de premier niveau.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Partitionne le cookie par site de premier niveau."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

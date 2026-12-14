@@ -1,0 +1,14 @@
+{
+  "hash": "7e877dbc55bb8eb4",
+  "source": "Calling {0} while the same task is running in the same server process usually returns the result of the run in progress. This is not a lock: other server instances can run the task at the same time, and so can two calls made before the task has started. If a task must never run twice at once, coordinate it outside the server process, such as with a database lock. Running a task that does not exist throws a {1} error.",
+  "text": "Ruft man {0} auf, während derselbe Task im selben Serverprozess bereits läuft, wird in der Regel das Ergebnis des laufenden Durchlaufs zurückgegeben. Das ist keine Sperre: Andere Serverinstanzen können den Task gleichzeitig ausführen, ebenso zwei Aufrufe, die erfolgen, bevor der Task gestartet ist. Wenn ein Task niemals zweimal gleichzeitig laufen darf, koordiniere ihn außerhalb des Serverprozesses, etwa mit einer Datenbanksperre. Das Ausführen eines nicht vorhandenen Tasks löst einen {1}-Fehler aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ruft man {0} auf, während derselbe Task im selben Serverprozess bereits läuft, wird in der Regel das Ergebnis des laufenden Durchlaufs zurückgegeben. Das ist keine Sperre: Andere Serverinstanzen können den Task gleichzeitig ausführen, ebenso zwei Aufrufe, die erfolgen, bevor der Task gestartet ist. Wenn ein Task niemals zweimal gleichzeitig laufen darf, koordiniere ihn außerhalb des Serverprozesses, etwa mit einer Datenbanksperre. Das Ausführen eines nicht vorhandenen Tasks löst einen {1}-Fehler aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

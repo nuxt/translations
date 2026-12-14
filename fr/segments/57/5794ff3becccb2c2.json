@@ -1,0 +1,14 @@
+{
+  "hash": "5794ff3becccb2c2",
+  "source": "Set a cookie on the response, as a {0} header on {1}.",
+  "text": "Définissez un cookie dans la réponse, sous la forme d'un en-tête {0} sur {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définissez un cookie dans la réponse, sous la forme d'un en-tête {0} sur {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

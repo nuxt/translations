@@ -1,0 +1,14 @@
+{
+  "hash": "70e9ce60e312ac10",
+  "source": "So that one user's response can't be served to another, a cached handler sees less of the request than a normal one:",
+  "text": "Damit die Antwort einer nutzenden Person nicht an eine andere ausgeliefert wird, sieht ein gecachter Handler weniger von der Anfrage als ein normaler:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Damit die Antwort einer nutzenden Person nicht an eine andere ausgeliefert wird, sieht ein gecachter Handler weniger von der Anfrage als ein normaler:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

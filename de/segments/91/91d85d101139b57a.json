@@ -1,0 +1,14 @@
+{
+  "hash": "91d85d101139b57a",
+  "source": "On Nitro v3, {0} from {1} does the same in one call.",
+  "text": "In Nitro v3 erledigt {0} aus {1} dasselbe in einem Aufruf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In Nitro v3 erledigt {0} aus {1} dasselbe in einem Aufruf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

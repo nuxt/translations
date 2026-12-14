@@ -1,0 +1,14 @@
+{
+  "hash": "4a570937c5566da9",
+  "source": "True when evaluated in a server bundle built by Nitro. False on the client, and not set under server builders that do not use Nitro.",
+  "text": "„true“, wenn der Ausdruck in einem von Nitro erzeugten Server-Bundle ausgewertet wird. Auf dem Client ist der Wert „false“. Bei Server-Buildern, die Nitro nicht verwenden, ist er nicht gesetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "„true“, wenn der Ausdruck in einem von Nitro erzeugten Server-Bundle ausgewertet wird. Auf dem Client ist der Wert „false“. Bei Server-Buildern, die Nitro nicht verwenden, ist er nicht gesetzt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

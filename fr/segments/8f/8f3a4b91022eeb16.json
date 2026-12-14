@@ -1,0 +1,14 @@
+{
+  "hash": "8f3a4b91022eeb16",
+  "source": "With this config, set {0}, {1} and {2} in the environment of your production server.",
+  "text": "Avec cette configuration, définissez {0}, {1} et {2} dans l'environnement de votre serveur de production.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec cette configuration, définissez {0}, {1} et {2} dans l'environnement de votre serveur de production."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

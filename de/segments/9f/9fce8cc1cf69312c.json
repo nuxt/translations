@@ -1,0 +1,14 @@
+{
+  "hash": "9fce8cc1cf69312c",
+  "source": "An error thrown in a server route or server middleware returns a JSON error response with the error's status code, while an error thrown while a page renders returns the {0}error page{/0}. With {1} disabled, the request headers decide the format instead, as in Nuxt 4.",
+  "text": "Ein Fehler, der in einer Server-Route oder Server-Middleware auftritt, gibt eine JSON-Fehlerantwort mit dem Statuscode des Fehlers zurück, während ein Fehler beim Rendern einer Seite die {0}Fehlerseite{/0} zurückgibt. Ist {1} deaktiviert, entscheiden stattdessen die Anfrage-Header über das Format, wie in Nuxt 4.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Fehler, der in einer Server-Route oder Server-Middleware auftritt, gibt eine JSON-Fehlerantwort mit dem Statuscode des Fehlers zurück, während ein Fehler beim Rendern einer Seite die {0}Fehlerseite{/0} zurückgibt. Ist {1} deaktiviert, entscheiden stattdessen die Anfrage-Header über das Format, wie in Nuxt 4."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "341a789817eb73c9",
+  "source": "The {0} and {1} must match those the cookie was set with, or the original cookie survives alongside the expired one.",
+  "text": "Le {0} et le {1} doivent correspondre à ceux avec lesquels le cookie a été défini, sinon le cookie d'origine subsiste à côté du cookie expiré.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le {0} et le {1} doivent correspondre à ceux avec lesquels le cookie a été défini, sinon le cookie d'origine subsiste à côté du cookie expiré."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

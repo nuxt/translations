@@ -1,0 +1,14 @@
+{
+  "hash": "97224208c1365ed2",
+  "source": "To respond with an error, throw one created with {0}. To redirect, return the result of {1}.",
+  "text": "Pour répondre par une erreur, levez-en une créée avec {0}. Pour rediriger, renvoyez le résultat de {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour répondre par une erreur, levez-en une créée avec {0}. Pour rediriger, renvoyez le résultat de {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

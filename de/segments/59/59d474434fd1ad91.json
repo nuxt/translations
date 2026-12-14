@@ -1,0 +1,14 @@
+{
+  "hash": "59d474434fd1ad91",
+  "source": "Nitro can cache the response of a server route, the result of a function, or every response that matches a route rule. All three share the same options and the same {0}cache storage{/0}.",
+  "text": "Nitro kann die Antwort einer Server-Route, das Ergebnis einer Funktion oder jede Antwort zwischenspeichern, die zu einer Route-Rule passt. Alle drei Varianten nutzen dieselben Optionen und denselben {0}Cache-Speicher{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro kann die Antwort einer Server-Route, das Ergebnis einer Funktion oder jede Antwort zwischenspeichern, die zu einer Route-Rule passt. Alle drei Varianten nutzen dieselben Optionen und denselben {0}Cache-Speicher{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

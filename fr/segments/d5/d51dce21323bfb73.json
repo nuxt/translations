@@ -1,0 +1,15 @@
+{
+  "hash": "d51dce21323bfb73",
+  "source": "If set to {0}, the type will be added to the Node context, which covers {1} and modules.",
+  "text": "Si la valeur est {0}, le type sera ajouté au contexte Node, qui couvre {1} et les modules.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "02f315b9670cf7c3",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si la valeur est {0}, le type sera ajouté au contexte Node, qui couvre {1} et les modules."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

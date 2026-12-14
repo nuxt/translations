@@ -1,0 +1,15 @@
+{
+  "hash": "a2b7a87f2369f3e9",
+  "source": "{0} allows you to create a server endpoint that returns mocked data. It can come in handy if you want to test a component that makes requests to API to display some data.",
+  "text": "{0} vous permet de créer un endpoint serveur qui retourne des données mockées. Cela peut être utile si vous souhaitez tester un composant qui effectue des requêtes vers une API pour afficher des données.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "48458fb95f518de5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} vous permet de créer un endpoint serveur qui retourne des données mockées. Cela peut être utile si vous souhaitez tester un composant qui effectue des requêtes vers une API pour afficher des données."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

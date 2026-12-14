@@ -1,0 +1,14 @@
+{
+  "hash": "b45c8ea88ecef9f8",
+  "source": "The route rules that apply to the request. A server builder without a route rule matcher resolves none, so treat every rule as optional.",
+  "text": "Die Route-Rules, die für die Anfrage gelten. Ein Server-Builder ohne Route-Rule-Matcher löst keine auf. Behandle daher jede Regel als optional.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Route-Rules, die für die Anfrage gelten. Ein Server-Builder ohne Route-Rule-Matcher löst keine auf. Behandle daher jede Regel als optional."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

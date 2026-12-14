@@ -1,0 +1,14 @@
+{
+  "hash": "bb4132ac4b8cfe3c",
+  "source": "The IP address of the client, or {0} when it cannot be determined.",
+  "text": "Die IP-Adresse des Clients oder {0}, wenn sie sich nicht ermitteln lässt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die IP-Adresse des Clients oder {0}, wenn sie sich nicht ermitteln lässt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3f1150cec58c3b97",
+  "source": "The utilities in {0} are not tied to Nitro, and server routes and server middleware run on both Nitro server builders. Some features exist only on Nitro:",
+  "text": "Die Hilfsfunktionen in {0} sind nicht an Nitro gebunden, und Server-Routen sowie Server-Middleware laufen auf beiden Nitro-Server-Buildern. Einige Funktionen gibt es nur in Nitro:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Hilfsfunktionen in {0} sind nicht an Nitro gebunden, und Server-Routen sowie Server-Middleware laufen auf beiden Nitro-Server-Buildern. Einige Funktionen gibt es nur in Nitro:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

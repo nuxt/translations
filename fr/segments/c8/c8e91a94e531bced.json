@@ -1,0 +1,14 @@
+{
+  "hash": "c8e91a94e531bced",
+  "source": "Use the server/middleware/ directory to run code on every request, before the server routes and pages.",
+  "text": "Utilisez le répertoire server/middleware/ pour exécuter du code à chaque requête, avant les routes serveur et les pages.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire server/middleware/ pour exécuter du code à chaque requête, avant les routes serveur et les pages."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

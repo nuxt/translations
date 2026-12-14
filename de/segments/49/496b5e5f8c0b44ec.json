@@ -1,0 +1,14 @@
+{
+  "hash": "496b5e5f8c0b44ec",
+  "source": "With the default server builder, {0} resolves to {1} when the request has no body, as with a {2} request. With {3}, it throws a {4} error for any method other than {5}, {6}, {7} and {8}.",
+  "text": "Beim Standard-Server-Builder liefert {0} {1}, wenn die Anfrage keinen Body hat, wie bei einer {2}-Anfrage. Mit {3} wird bei jeder Methode außer {5}, {6}, {7} und {8} ein {4}-Fehler ausgelöst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Beim Standard-Server-Builder liefert {0} {1}, wenn die Anfrage keinen Body hat, wie bei einer {2}-Anfrage. Mit {3} wird bei jeder Methode außer {5}, {6}, {7} und {8} ein {4}-Fehler ausgelöst."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "61cf6f8cfbb48915",
+  "source": "Read and write a sealed session cookie, and derive secrets from {0}.",
+  "text": "Lit et écrit un cookie de session scellé, et dérive des secrets à partir de {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c0acda082b2ad7c4",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lit et écrit un cookie de session scellé, et dérive des secrets à partir de {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

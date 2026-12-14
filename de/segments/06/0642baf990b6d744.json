@@ -1,0 +1,14 @@
+{
+  "hash": "0642baf990b6d744",
+  "source": "Suffix a file name with an {0}HTTP method{/0} ({1}, {2}, {3}, {4}, {5}, {6}, {7}, {8} or {9}) to handle only requests with that method:",
+  "text": "Hänge an einen Dateinamen eine {0}HTTP-Methode{/0} ({1}, {2}, {3}, {4}, {5}, {6}, {7}, {8} oder {9}) als Suffix an, um nur Anfragen mit dieser Methode zu verarbeiten:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Hänge an einen Dateinamen eine {0}HTTP-Methode{/0} ({1}, {2}, {3}, {4}, {5}, {6}, {7}, {8} oder {9}) als Suffix an, um nur Anfragen mit dieser Methode zu verarbeiten:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

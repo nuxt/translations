@@ -1,0 +1,14 @@
+{
+  "hash": "78ae3ffb283b532f",
+  "source": "The exports of the files in {0} are auto-imported in your server code: server routes, middleware, plugins and other utilities. They are not available in the Vue app.",
+  "text": "Les exports des fichiers de {0} sont importés automatiquement dans votre code serveur : routes serveur, middleware, plugins et autres utilitaires. Ils ne sont pas disponibles dans l'application Vue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les exports des fichiers de {0} sont importés automatiquement dans votre code serveur : routes serveur, middleware, plugins et autres utilitaires. Ils ne sont pas disponibles dans l'application Vue."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

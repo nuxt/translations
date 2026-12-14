@@ -1,0 +1,14 @@
+{
+  "hash": "d285d453476c3882",
+  "source": "The {0} header is removed, and {1} is dropped from the response. List the cookies to keep with {2}.",
+  "text": "L'en-tête {0} est supprimé et {1} est retiré de la réponse. Listez les cookies à conserver avec {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'en-tête {0} est supprimé et {1} est retiré de la réponse. Listez les cookies à conserver avec {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

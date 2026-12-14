@@ -1,0 +1,15 @@
+{
+  "hash": "6ad74b72c20bfa83",
+  "source": "These hooks are available for {0}server plugins{/0} to hook into Nitro's runtime behavior. Other server builders do not call them.",
+  "text": "Ces hooks sont disponibles pour les {0}plugins serveur{/0} afin de s'intégrer au comportement d'exécution de Nitro. Les autres builders de serveur ne les appellent pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "f8a642578de03ca5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ces hooks sont disponibles pour les {0}plugins serveur{/0} afin de s'intégrer au comportement d'exécution de Nitro. Les autres builders de serveur ne les appellent pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

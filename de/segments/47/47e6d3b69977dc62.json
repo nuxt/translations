@@ -1,0 +1,14 @@
+{
+  "hash": "47e6d3b69977dc62",
+  "source": "{0}: runs code on each request that reaches your server routes or pages, before they handle it.",
+  "text": "{0}: führt bei jeder Anfrage, die deine Server-Routen oder Seiten erreicht, Code aus, bevor diese sie verarbeiten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: führt bei jeder Anfrage, die deine Server-Routen oder Seiten erreicht, Code aus, bevor diese sie verarbeiten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

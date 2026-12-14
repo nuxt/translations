@@ -1,0 +1,14 @@
+{
+  "hash": "af416bbcfc38525f",
+  "source": "Nested Router {0}",
+  "text": "Routeur imbriqué {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routeur imbriqué {0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

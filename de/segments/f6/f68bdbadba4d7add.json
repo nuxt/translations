@@ -1,0 +1,14 @@
+{
+  "hash": "f68bdbadba4d7add",
+  "source": "Experimental. Does not serve the {0} directory.",
+  "text": "Experimentell. Stellt das Verzeichnis {0} nicht bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Experimentell. Stellt das Verzeichnis {0} nicht bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

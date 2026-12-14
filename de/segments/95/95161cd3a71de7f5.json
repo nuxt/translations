@@ -1,0 +1,15 @@
+{
+  "hash": "95161cd3a71de7f5",
+  "source": "Use the {0}{1} command{/0} to build your application and pre-render it by crawling its links. This command is similar to {2} with the {3} option set to {4}, or running {5}.",
+  "text": "Verwende den Befehl {0}{1}{/0}, um deine Anwendung zu erzeugen und durch das Verfolgen ihrer Links vorab zu rendern. Dieser Befehl ähnelt {2} mit der Option {3}, die auf {4} gesetzt ist, oder dem Ausführen von {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "10ee9b88fe2185a6",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende den Befehl {0}{1}{/0}, um deine Anwendung zu erzeugen und durch das Verfolgen ihrer Links vorab zu rendern. Dieser Befehl ähnelt {2} mit der Option {3}, die auf {4} gesetzt ist, oder dem Ausführen von {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

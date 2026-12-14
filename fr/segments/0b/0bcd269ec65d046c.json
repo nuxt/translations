@@ -1,0 +1,14 @@
+{
+  "hash": "0bcd269ec65d046c",
+  "source": "In addition, any changes to the source files covered by the hash (within {0} and {1}, apart from {2} and {3}) will trigger a rebuild of the Vue client/server bundle. When Nuxt runs on Nitro, Nitro still builds on a cache hit, to prerender and to emit the server output.",
+  "text": "De plus, toute modification des fichiers sources couverts par le hash (dans {0} et {1}, à l'exception de {2} et {3}) déclenchera une recompilation du bundle client/serveur de Vue. Lorsque Nuxt s'exécute sur Nitro, Nitro effectue tout de même un build en cas de cache hit, afin de prérendre et de produire la sortie serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "De plus, toute modification des fichiers sources couverts par le hash (dans {0} et {1}, à l'exception de {2} et {3}) déclenchera une recompilation du bundle client/serveur de Vue. Lorsque Nuxt s'exécute sur Nitro, Nitro effectue tout de même un build en cas de cache hit, afin de prérendre et de produire la sortie serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c4e9fd3be05236c9",
+  "source": "Cached handlers, cached functions and caching route rules don't store their entries in KV storage unless you mount a {0} mount point. See {1}Cache Storage{/1}.",
+  "text": "Les handlers en cache, les fonctions en cache et les règles de route de mise en cache ne stockent pas leurs entrées dans le stockage KV, sauf si vous montez un point de montage {0}. Consultez {1}Stockage du cache{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les handlers en cache, les fonctions en cache et les règles de route de mise en cache ne stockent pas leurs entrées dans le stockage KV, sauf si vous montez un point de montage {0}. Consultez {1}Stockage du cache{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

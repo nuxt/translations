@@ -1,0 +1,15 @@
+{
+  "hash": "8b46486e5fb75286",
+  "source": "{0}: adds functions that are auto-imported in your server code.",
+  "text": "{0} : ajoute des fonctions qui sont importées automatiquement dans votre code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a8450a5e3a812473",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : ajoute des fonctions qui sont importées automatiquement dans votre code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

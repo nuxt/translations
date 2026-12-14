@@ -1,0 +1,14 @@
+{
+  "hash": "af8b9659ca93b4ad",
+  "source": "Read the body once per request. Whether a second read of it succeeds depends on the server builder. For other formats, read the body from {0} directly, with {1}, {2} or {3}.",
+  "text": "Lies den Body pro Anfrage nur einmal aus. Ob ein zweites Auslesen gelingt, hängt vom Server-Builder ab. Für andere Formate liest du den Body direkt aus {0} mit {1}, {2} oder {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lies den Body pro Anfrage nur einmal aus. Ob ein zweites Auslesen gelingt, hängt vom Server-Builder ab. Für andere Formate liest du den Body direkt aus {0} mit {1}, {2} oder {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

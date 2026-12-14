@@ -1,0 +1,14 @@
+{
+  "hash": "3f59691e32645db5",
+  "source": "Only the helpers are affected. The exports of {0}, {1}, {2}{3} and {4}{/2} are still auto-imported in server code.",
+  "text": "Seuls les helpers sont concernés. Les exports de {0}, {1}, {2}{3} et {4}{/2} sont toujours importés automatiquement dans le code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Seuls les helpers sont concernés. Les exports de {0}, {1}, {2}{3} et {4}{/2} sont toujours importés automatiquement dans le code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

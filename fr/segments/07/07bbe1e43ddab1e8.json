@@ -1,0 +1,14 @@
+{
+  "hash": "07bbe1e43ddab1e8",
+  "source": "{0}: The route under which the handler is available. A segment written as {1} matches one path segment and makes it available as the {2} param, {3} matches the rest of the path, and {4} matches the rest of the path and makes it available as the {5} param.",
+  "text": "{0} : la route sous laquelle le gestionnaire est disponible. Un segment écrit {1} correspond à un segment de chemin et le rend disponible en tant que paramètre {2}, {3} correspond au reste du chemin, et {4} correspond au reste du chemin et le rend disponible en tant que paramètre {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : la route sous laquelle le gestionnaire est disponible. Un segment écrit {1} correspond à un segment de chemin et le rend disponible en tant que paramètre {2}, {3} correspond au reste du chemin, et {4} correspond au reste du chemin et le rend disponible en tant que paramètre {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

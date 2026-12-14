@@ -1,0 +1,14 @@
+{
+  "hash": "ecd2b97f8a86c36b",
+  "source": "The handler's return type is preserved exactly. Its serialized form, in which a {0} becomes a string, for example, is what types {1}{2} and {3}{/1} calls to the route, and {4} for a {5} call to it, so annotate the value you return rather than the handler.",
+  "text": "Der Rückgabetyp des Handlers bleibt exakt erhalten. Seine serialisierte Form, in der zum Beispiel ein {0} zu einem String wird, bestimmt die Typen von {1}{2} und {3}{/1}-Aufrufen der Route sowie von {4} bei einem {5}-Aufruf. Annotiere deshalb den Wert, den du zurückgibst, und nicht den Handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Rückgabetyp des Handlers bleibt exakt erhalten. Seine serialisierte Form, in der zum Beispiel ein {0} zu einem String wird, bestimmt die Typen von {1}{2} und {3}{/1}-Aufrufen der Route sowie von {4} bei einem {5}-Aufruf. Annotiere deshalb den Wert, den du zurückgibst, und nicht den Handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

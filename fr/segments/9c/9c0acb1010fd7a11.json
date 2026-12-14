@@ -1,0 +1,14 @@
+{
+  "hash": "9c0acb1010fd7a11",
+  "source": "On Nitro v3, a route pattern can contain only one catch-all ({0}, {1}, or a named parameter with {2} or {3}, such as {4}), and the build fails otherwise.",
+  "text": "Avec Nitro v3, un motif de route ne peut contenir qu'un seul catch-all ({0}, {1}, ou un paramètre nommé avec {2} ou {3}, tel que {4}), sinon le build échoue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v3, un motif de route ne peut contenir qu'un seul catch-all ({0}, {1}, ou un paramètre nommé avec {2} ou {3}, tel que {4}), sinon le build échoue."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

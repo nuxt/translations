@@ -1,0 +1,14 @@
+{
+  "hash": "243861ce8706784e",
+  "source": "With Nitro v3 and the default app builder ({0}), Nitro builds as an environment of the Vite build. With other app builders, and always with Nitro v2, it runs a build of its own after the app build.",
+  "text": "Mit Nitro v3 und dem Standard-App-Builder ({0}) wird Nitro als Environment des Vite-Builds erzeugt. Mit anderen App-Buildern und immer mit Nitro v2 führt Nitro nach dem Build der App einen eigenen Build aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit Nitro v3 und dem Standard-App-Builder ({0}) wird Nitro als Environment des Vite-Builds erzeugt. Mit anderen App-Buildern und immer mit Nitro v2 führt Nitro nach dem Build der App einen eigenen Build aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

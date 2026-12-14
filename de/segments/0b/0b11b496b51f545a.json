@@ -1,0 +1,14 @@
+{
+  "hash": "0b11b496b51f545a",
+  "source": "For example, you can define a custom handler utility that wraps the original handler and performs additional operations before returning the final response:",
+  "text": "Du kannst zum Beispiel eine eigene Handler-Hilfsfunktion definieren, die den ursprünglichen Handler umschließt und zusätzliche Operationen ausführt, bevor sie die endgültige Antwort zurückgibt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst zum Beispiel eine eigene Handler-Hilfsfunktion definieren, die den ursprünglichen Handler umschließt und zusätzliche Operationen ausführt, bevor sie die endgültige Antwort zurückgibt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

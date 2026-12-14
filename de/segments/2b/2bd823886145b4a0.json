@@ -1,0 +1,14 @@
+{
+  "hash": "2bd823886145b4a0",
+  "source": "/api/debug, in development only",
+  "text": "/api/debug, nur in der Entwicklung",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "/api/debug, nur in der Entwicklung"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

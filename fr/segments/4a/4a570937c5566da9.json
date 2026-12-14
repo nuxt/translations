@@ -1,0 +1,14 @@
+{
+  "hash": "4a570937c5566da9",
+  "source": "True when evaluated in a server bundle built by Nitro. False on the client, and not set under server builders that do not use Nitro.",
+  "text": "Vaut true lorsqu'il est évalué dans un bundle serveur construit par Nitro. Vaut false côté client, et n'est pas défini avec les builders serveur qui n'utilisent pas Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vaut true lorsqu'il est évalué dans un bundle serveur construit par Nitro. Vaut false côté client, et n'est pas défini avec les builders serveur qui n'utilisent pas Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "e22d76e29267bc05",
+  "source": "Register hooks that run when the server shuts down.",
+  "text": "Hooks registrieren, die beim Herunterfahren des Servers ausgeführt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "5d3ffda95c34d3d9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Hooks registrieren, die beim Herunterfahren des Servers ausgeführt werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

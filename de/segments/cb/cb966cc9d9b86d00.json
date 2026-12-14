@@ -1,0 +1,14 @@
+{
+  "hash": "cb966cc9d9b86d00",
+  "source": "The handler, typed as an {0}.",
+  "text": "Der Handler, typisiert als {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Handler, typisiert als {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

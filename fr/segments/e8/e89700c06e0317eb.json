@@ -1,0 +1,14 @@
+{
+  "hash": "e89700c06e0317eb",
+  "source": "Returns the cache key from the arguments.",
+  "text": "Renvoie la clé de cache à partir des arguments.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Renvoie la clé de cache à partir des arguments."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "dd6744d54aa8bdb2",
+  "source": "To read and write a cookie from the Vue app, use {0}. For a session that holds data across requests, see {1}Sessions{/1}.",
+  "text": "Um ein Cookie aus der Vue-App zu lesen und zu schreiben, verwende {0}. Informationen zu einer Sitzung, die Daten über mehrere Anfragen hinweg speichert, findest du unter {1}Sessions{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um ein Cookie aus der Vue-App zu lesen und zu schreiben, verwende {0}. Informationen zu einer Sitzung, die Daten über mehrere Anfragen hinweg speichert, findest du unter {1}Sessions{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

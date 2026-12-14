@@ -1,0 +1,14 @@
+{
+  "hash": "a464a6055a38ef0a",
+  "source": "set with the NUXT_ADMIN_TOKEN environment variable",
+  "text": "défini avec la variable d'environnement NUXT_ADMIN_TOKEN",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "défini avec la variable d'environnement NUXT_ADMIN_TOKEN"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

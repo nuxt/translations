@@ -1,0 +1,14 @@
+{
+  "hash": "ea25343542c62c77",
+  "source": "{0} is the incoming web-standard {1}. Read its method, headers and body with the standard APIs, such as {2} or {3}.",
+  "text": "{0} ist die eingehende {1} nach Web-Standard. Lies Methode, Header und Body mit den Standard-APIs, etwa mit {2} oder {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist die eingehende {1} nach Web-Standard. Lies Methode, Header und Body mit den Standard-APIs, etwa mit {2} oder {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

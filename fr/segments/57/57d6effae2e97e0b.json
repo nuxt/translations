@@ -1,0 +1,14 @@
+{
+  "hash": "57d6effae2e97e0b",
+  "source": "The HTTP status, from {0} to {1}. Defaults to {2}.",
+  "text": "Le statut HTTP, de {0} à {1}. Vaut {2} par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le statut HTTP, de {0} à {1}. Vaut {2} par défaut."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

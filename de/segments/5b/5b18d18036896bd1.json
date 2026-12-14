@@ -1,0 +1,14 @@
+{
+  "hash": "5b18d18036896bd1",
+  "source": "A handler responds by returning a value, and may be {0}. It can return:",
+  "text": "Ein Handler antwortet, indem er einen Wert zurückgibt, und kann {0} sein. Er kann Folgendes zurückgeben:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Handler antwortet, indem er einen Wert zurückgibt, und kann {0} sein. Er kann Folgendes zurückgeben:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "9702ad8d039d3afb",
+  "source": "Like {0}, it creates and seals a new session when there is none to read.",
+  "text": "Comme {0}, elle crée et scelle une nouvelle session lorsqu'il n'y en a aucune à lire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Comme {0}, elle crée et scelle une nouvelle session lorsqu'il n'y en a aucune à lire."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

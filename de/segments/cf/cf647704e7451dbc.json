@@ -1,0 +1,15 @@
+{
+  "hash": "cf647704e7451dbc",
+  "source": "Called when the dev middleware is being registered on the server builder's dev server.",
+  "text": "Wird aufgerufen, wenn die Entwicklungs-Middleware auf dem Entwicklungsserver des Server-Builders registriert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "92da0c6d41ec08b5",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird aufgerufen, wenn die Entwicklungs-Middleware auf dem Entwicklungsserver des Server-Builders registriert wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

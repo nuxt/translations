@@ -1,0 +1,14 @@
+{
+  "hash": "147e8ead970416f2",
+  "source": "The {0} alias can only be used within the {1} directory. Importing from {2} in the Vue app fails the build.",
+  "text": "Der Alias {0} kann nur innerhalb des Verzeichnisses {1} verwendet werden. Ein Import aus {2} in der Vue-App lässt den Build fehlschlagen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Alias {0} kann nur innerhalb des Verzeichnisses {1} verwendet werden. Ein Import aus {2} in der Vue-App lässt den Build fehlschlagen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

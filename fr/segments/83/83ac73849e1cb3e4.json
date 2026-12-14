@@ -1,0 +1,14 @@
+{
+  "hash": "83ac73849e1cb3e4",
+  "source": "Only {0} and {1} requests are cached. Other methods call the handler directly.",
+  "text": "Seules les requêtes {0} et {1} sont mises en cache. Les autres méthodes appellent directement le handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Seules les requêtes {0} et {1} sont mises en cache. Les autres méthodes appellent directement le handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

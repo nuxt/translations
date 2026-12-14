@@ -1,0 +1,14 @@
+{
+  "hash": "4b411483b3d8f997",
+  "source": "A request that matches no server route goes to the Nuxt renderer, which renders the Vue app in the steps that follow.",
+  "text": "Eine Anfrage, die zu keiner Server-Route passt, geht an den Nuxt-Renderer, der die Vue-App in den folgenden Schritten rendert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Anfrage, die zu keiner Server-Route passt, geht an den Nuxt-Renderer, der die Vue-App in den folgenden Schritten rendert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

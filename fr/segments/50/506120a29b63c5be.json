@@ -1,0 +1,14 @@
+{
+  "hash": "506120a29b63c5be",
+  "source": "The experimental {0} builder does not serve the {1} directory, and warns when a project has one.",
+  "text": "Le builder expérimental {0} ne prend pas en charge le répertoire {1} et affiche un avertissement lorsqu'un projet en contient un.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le builder expérimental {0} ne prend pas en charge le répertoire {1} et affiche un avertissement lorsqu'un projet en contient un."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4b411483b3d8f997",
+  "source": "A request that matches no server route goes to the Nuxt renderer, which renders the Vue app in the steps that follow.",
+  "text": "Une requête qui ne correspond à aucune route serveur est envoyée au moteur de rendu Nuxt, qui effectue le rendu de l'application Vue dans les étapes suivantes.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une requête qui ne correspond à aucune route serveur est envoyée au moteur de rendu Nuxt, qui effectue le rendu de l'application Vue dans les étapes suivantes."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

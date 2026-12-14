@@ -1,0 +1,14 @@
+{
+  "hash": "0127ba37da4dfd4b",
+  "source": "The {0} route rule is read by the Vercel and Netlify presets, which cache the response on their CDN. Other presets don't cache an {1} route on the server, so use {2} or {3} there.",
+  "text": "La règle de route {0} est lue par les presets Vercel et Netlify, qui mettent la réponse en cache sur leur CDN. Les autres presets ne mettent pas en cache une route {1} sur le serveur, utilisez donc {2} ou {3} dans ce cas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La règle de route {0} est lue par les presets Vercel et Netlify, qui mettent la réponse en cache sur leur CDN. Les autres presets ne mettent pas en cache une route {1} sur le serveur, utilisez donc {2} ou {3} dans ce cas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "375a125888af7008",
+  "source": "Expiry date.",
+  "text": "Ablaufdatum.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ablaufdatum."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "107ce059ed3882fb",
+  "source": "{0} is a shorthand for {1}. {2} uses the default {3} of one second, so prefer a number. {4} turns caching off for routes that a broader rule caches.",
+  "text": "{0} ist eine Kurzform für {1}. {2} verwendet den Standardwert {3} von einer Sekunde, daher ist eine Zahl vorzuziehen. {4} schaltet das Caching für Routen aus, die eine allgemeinere Regel cacht.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist eine Kurzform für {1}. {2} verwendet den Standardwert {3} von einer Sekunde, daher ist eine Zahl vorzuziehen. {4} schaltet das Caching für Routen aus, die eine allgemeinere Regel cacht."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "bc5e27c90a7bbc99",
+  "source": "A server builder turns the app build into a deployable server: it sets up the SSR renderer, serves your server routes, and writes the production output. You select one with the {0} option.",
+  "text": "Ein Server-Builder wandelt den Build der App in einen bereitstellbaren Server um: Er richtet den SSR-Renderer ein, stellt deine Server-Routen bereit und schreibt die Ausgabe für die Produktion. Du wählst ihn mit der Option {0} aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Server-Builder wandelt den Build der App in einen bereitstellbaren Server um: Er richtet den SSR-Renderer ein, stellt deine Server-Routen bereit und schreibt die Ausgabe für die Produktion. Du wählst ihn mit der Option {0} aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

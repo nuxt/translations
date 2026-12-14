@@ -1,0 +1,14 @@
+{
+  "hash": "094b20ecd0728f1a",
+  "source": "File paths are compared as strings, so {0} runs before {1}. Pad the numbers with zeros to keep them in order.",
+  "text": "Les chemins de fichiers sont comparés comme des chaînes de caractères, donc {0} s'exécute avant {1}. Complétez les nombres avec des zéros pour conserver l'ordre.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les chemins de fichiers sont comparés comme des chaînes de caractères, donc {0} s'exécute avant {1}. Complétez les nombres avec des zéros pour conserver l'ordre."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

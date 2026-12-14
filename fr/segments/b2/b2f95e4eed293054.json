@@ -1,0 +1,14 @@
+{
+  "hash": "b2f95e4eed293054",
+  "source": "Avoid legacy handlers as much as you can. They need a Node.js request and response, so they fail on non-Node deployment presets and for in-process requests, such as {0} or {1} to your own routes during server rendering.",
+  "text": "Évitez autant que possible les handlers hérités. Ils nécessitent une requête et une réponse Node.js, et échouent donc sur les presets de déploiement non Node et pour les requêtes en cours de processus, comme {0} ou {1} vers vos propres routes pendant le rendu côté serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Évitez autant que possible les handlers hérités. Ils nécessitent une requête et une réponse Node.js, et échouent donc sur les presets de déploiement non Node et pour les requêtes en cours de processus, comme {0} ou {1} vers vos propres routes pendant le rendu côté serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

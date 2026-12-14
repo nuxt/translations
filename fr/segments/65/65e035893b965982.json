@@ -1,0 +1,14 @@
+{
+  "hash": "65e035893b965982",
+  "source": "{0}Renderer plugins{/0}",
+  "text": "{0}Plugins de rendu{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Plugins de rendu{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

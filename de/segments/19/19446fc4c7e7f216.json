@@ -1,0 +1,15 @@
+{
+  "hash": "19446fc4c7e7f216",
+  "source": "By default a path that Nuxt does not handle is typed as {0}, since server middleware, a {1} proxy or a catch-all handler can answer it. Enable {2} to make an unrecognized path an error instead.",
+  "text": "Standardmäßig wird ein Pfad, den Nuxt nicht verarbeitet, als {0} typisiert, da ihn eine Server-Middleware, ein {1}-Proxy oder ein Catch-all-Handler beantworten kann. Aktiviere {2}, damit ein nicht erkannter Pfad stattdessen einen Fehler auslöst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "77793b4e285dfee3",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig wird ein Pfad, den Nuxt nicht verarbeitet, als {0} typisiert, da ihn eine Server-Middleware, ein {1}-Proxy oder ein Catch-all-Handler beantworten kann. Aktiviere {2}, damit ein nicht erkannter Pfad stattdessen einen Fehler auslöst."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

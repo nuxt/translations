@@ -1,0 +1,14 @@
+{
+  "hash": "6e702a056f5945c9",
+  "source": "A server builder that provides no in-process fetch rejects with a {0}. {1}, {2} and {3} all provide one.",
+  "text": "Un builder serveur qui ne fournit pas de fetch en interne est rejeté avec une {0}. {1}, {2} et {3} en fournissent tous un.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un builder serveur qui ne fournit pas de fetch en interne est rejeté avec une {0}. {1}, {2} et {3} en fournissent tous un."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "248f700ac9e2e9ac",
+  "source": "**{0}Tasks{/0}.** {1} and {2} come from {3}.",
+  "text": "**{0}Tasks{/0}.** {1} und {2} stammen aus {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d8e57b29ea95f03d",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}Tasks{/0}.** {1} und {2} stammen aus {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

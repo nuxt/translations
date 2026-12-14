@@ -1,0 +1,14 @@
+{
+  "hash": "04b35dc10cc5db4d",
+  "source": "A hash of the arguments, or the request method, origin and path for a handler",
+  "text": "Ein Hash der Argumente oder, bei einem Handler, Methode, Origin und Pfad der Anfrage",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Hash der Argumente oder, bei einem Handler, Methode, Origin und Pfad der Anfrage"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

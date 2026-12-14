@@ -1,0 +1,14 @@
+{
+  "hash": "11910a414154e1b0",
+  "source": "In Nuxt 5, the helpers that {0}, Nitro and h3 provide, such as {1}, {2} and {3}, are not auto-imported. Import them explicitly:",
+  "text": "Dans Nuxt 5, les helpers fournis par {0}, Nitro et h3, tels que {1}, {2} et {3}, ne sont pas importés automatiquement. Importez-les explicitement :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans Nuxt 5, les helpers fournis par {0}, Nitro et h3, tels que {1}, {2} et {3}, ne sont pas importés automatiquement. Importez-les explicitement :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "dce48382e638b24a",
+  "source": "Server middleware doesn't run for the upgrade request.",
+  "text": "Server-Middleware wird für die Upgrade-Anfrage nicht ausgeführt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Middleware wird für die Upgrade-Anfrage nicht ausgeführt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

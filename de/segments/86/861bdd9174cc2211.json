@@ -1,0 +1,14 @@
+{
+  "hash": "861bdd9174cc2211",
+  "source": "Not available, as {0} isn't served",
+  "text": "Nicht verfügbar, da {0} nicht ausgeliefert wird",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nicht verfügbar, da {0} nicht ausgeliefert wird"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

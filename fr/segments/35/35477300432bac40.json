@@ -1,0 +1,14 @@
+{
+  "hash": "35477300432bac40",
+  "source": "The Nitro {0} and {1} builders are experimental. The {2} builder requires running Nitro with Bun.",
+  "text": "Les builders {0} et {1} de Nitro sont expérimentaux. Le builder {2} nécessite d'exécuter Nitro avec Bun.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les builders {0} et {1} de Nitro sont expérimentaux. Le builder {2} nécessite d'exécuter Nitro avec Bun."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

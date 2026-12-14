@@ -1,0 +1,14 @@
+{
+  "hash": "54496636807462e7",
+  "source": "**An error while a page renders**, for example in a plugin, a route middleware or a component, returns the {0}error page{/0} with the error's status code. Nuxt renders it itself, without the Nitro error handler.",
+  "text": "**Une erreur pendant le rendu d'une page**, par exemple dans un plugin, un middleware de route ou un composant, renvoie la {0}page d'erreur{/0} avec le code de statut de l'erreur. Nuxt la rend lui-même, sans passer par le gestionnaire d'erreurs de Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Une erreur pendant le rendu d'une page**, par exemple dans un plugin, un middleware de route ou un composant, renvoie la {0}page d'erreur{/0} avec le code de statut de l'erreur. Nuxt la rend lui-même, sans passer par le gestionnaire d'erreurs de Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

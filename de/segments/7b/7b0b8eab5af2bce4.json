@@ -1,0 +1,14 @@
+{
+  "hash": "7b0b8eab5af2bce4",
+  "source": "The query string is removed, so {0} returns an empty object. List the parameters to keep with {1}, or set it to {2} to keep them all.",
+  "text": "Der Query-String wird entfernt, daher gibt {0} ein leeres Objekt zurück. Mit {1} legst du fest, welche Parameter erhalten bleiben, oder setzt es auf {2}, um alle zu behalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Query-String wird entfernt, daher gibt {0} ein leeres Objekt zurück. Mit {1} legst du fest, welche Parameter erhalten bleiben, oder setzt es auf {2}, um alle zu behalten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

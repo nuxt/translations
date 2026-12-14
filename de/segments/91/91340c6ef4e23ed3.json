@@ -1,0 +1,14 @@
+{
+  "hash": "91340c6ef4e23ed3",
+  "source": "Your own exports from files directly in {0} and {1}, and types in {2} and {3}, are still auto-imported in server code. Set {4} to {5} to turn this off.",
+  "text": "Deine eigenen Exporte aus Dateien direkt in {0} und {1} sowie Typen in {2} und {3} werden im Servercode weiterhin automatisch importiert. Setze {4} auf {5}, um das zu deaktivieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Deine eigenen Exporte aus Dateien direkt in {0} und {1} sowie Typen in {2} und {3} werden im Servercode weiterhin automatisch importiert. Setze {4} auf {5}, um das zu deaktivieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "da4cbd4b161f9b0b",
+  "source": "{0}: called before the response is sent, with the {1} and the event",
+  "text": "{0} : appelé avant l'envoi de la réponse, avec {1} et l'événement",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : appelé avant l'envoi de la réponse, avec {1} et l'événement"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

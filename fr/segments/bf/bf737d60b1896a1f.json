@@ -1,0 +1,14 @@
+{
+  "hash": "bf737d60b1896a1f",
+  "source": "Use the server/api/ directory to create API routes, prefixed with /api.",
+  "text": "Utilisez le répertoire server/api/ pour créer des routes d'API, préfixées par /api.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire server/api/ pour créer des routes d'API, préfixées par /api."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

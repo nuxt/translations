@@ -1,0 +1,14 @@
+{
+  "hash": "5643ec03a94e5302",
+  "source": "Given the example above, the feed is served at {0}. The extension does not set the {1} of the response, so set it in the handler.",
+  "text": "Avec l'exemple ci-dessus, le flux est servi à l'adresse {0}. L'extension ne définit pas le {1} de la réponse ; définissez-le donc dans le handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec l'exemple ci-dessus, le flux est servi à l'adresse {0}. L'extension ne définit pas le {1} de la réponse ; définissez-le donc dans le handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e30fe414432d9764",
+  "source": "Enable OpenAPI generation with {0}:",
+  "text": "Aktiviere die OpenAPI-Erzeugung mit {0}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Aktiviere die OpenAPI-Erzeugung mit {0}:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

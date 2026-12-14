@@ -1,0 +1,14 @@
+{
+  "hash": "47cdbcd364569a7e",
+  "source": "Register a {0}renderer plugin{/0} from a local module. It runs under any server builder.",
+  "text": "Enregistrez un {0}plugin de rendu{/0} depuis un module local. Il s'exécute avec n'importe quel constructeur de serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Enregistrez un {0}plugin de rendu{/0} depuis un module local. Il s'exécute avec n'importe quel constructeur de serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

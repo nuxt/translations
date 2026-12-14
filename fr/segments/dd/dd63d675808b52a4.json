@@ -1,0 +1,14 @@
+{
+  "hash": "dd63d675808b52a4",
+  "source": "Development-only server handlers registered with the configured {0}.",
+  "text": "Gestionnaires de serveur destinés uniquement au développement, enregistrés avec le {0} configuré.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gestionnaires de serveur destinés uniquement au développement, enregistrés avec le {0} configuré."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

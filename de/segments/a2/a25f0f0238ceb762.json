@@ -1,0 +1,14 @@
+{
+  "hash": "a25f0f0238ceb762",
+  "source": "Server builders: {0}@nuxt/nitro-server{/0} (powered by {1}Nitro{/1}), {2}@nuxt/nitropack-server{/2} and {3}@nuxt/vite-server{/3}",
+  "text": "Server-Builder: {0}@nuxt/nitro-server{/0} (basiert auf {1}Nitro{/1}), {2}@nuxt/nitropack-server{/2} und {3}@nuxt/vite-server{/3}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Builder: {0}@nuxt/nitro-server{/0} (basiert auf {1}Nitro{/1}), {2}@nuxt/nitropack-server{/2} und {3}@nuxt/vite-server{/3}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

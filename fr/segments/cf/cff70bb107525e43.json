@@ -1,0 +1,14 @@
+{
+  "hash": "cff70bb107525e43",
+  "source": "On Nitro v3, {0}server middleware{/0} runs for the upgrade request, as it does for any other request, and an error it throws refuses the handshake with the error response. To decide whether to accept a connection, use the {1} hook of the handler. It receives the upgrade request, and returning or throwing a {2} with an error status refuses the handshake with that response:",
+  "text": "Avec Nitro v3, le {0}middleware serveur{/0} s'exécute pour la requête de mise à niveau, comme pour toute autre requête, et une erreur qu'il lève refuse le handshake avec la réponse d'erreur. Pour décider d'accepter ou non une connexion, utilisez le hook {1} du handler. Il reçoit la requête de mise à niveau, et renvoyer ou lever une {2} avec un statut d'erreur refuse le handshake avec cette réponse :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v3, le {0}middleware serveur{/0} s'exécute pour la requête de mise à niveau, comme pour toute autre requête, et une erreur qu'il lève refuse le handshake avec la réponse d'erreur. Pour décider d'accepter ou non une connexion, utilisez le hook {1} du handler. Il reçoit la requête de mise à niveau, et renvoyer ou lever une {2} avec un statut d'erreur refuse le handshake avec cette réponse :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

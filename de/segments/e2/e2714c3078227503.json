@@ -1,0 +1,14 @@
+{
+  "hash": "e2714c3078227503",
+  "source": "The Vue app and the server are bundled separately and run in different contexts. Code that both need belongs in the {0} directory.",
+  "text": "Die Vue-App und der Server werden getrennt gebündelt und laufen in unterschiedlichen Kontexten. Code, den beide benötigen, gehört in das Verzeichnis {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Vue-App und der Server werden getrennt gebündelt und laufen in unterschiedlichen Kontexten. Code, den beide benötigen, gehört in das Verzeichnis {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

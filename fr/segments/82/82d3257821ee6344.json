@@ -1,0 +1,15 @@
+{
+  "hash": "82d3257821ee6344",
+  "source": "The {0} directory contains the server code of the Nuxt application. It contains the following subdirectories:",
+  "text": "Le répertoire {0} contient le code serveur de l'application Nuxt. Il contient les sous-répertoires suivants :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "0570a823eca381e4",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le répertoire {0} contient le code serveur de l'application Nuxt. Il contient les sous-répertoires suivants :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

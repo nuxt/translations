@@ -1,0 +1,14 @@
+{
+  "hash": "892f9b6c23a9a979",
+  "source": "One file per entry in {0} ({1} by default), on Node.js-compatible presets",
+  "text": "Un fichier par entrée dans {0} ({1} par défaut), sur les presets compatibles avec Node.js",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un fichier par entrée dans {0} ({1} par défaut), sur les presets compatibles avec Node.js"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

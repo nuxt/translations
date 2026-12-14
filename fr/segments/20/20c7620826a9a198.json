@@ -1,0 +1,15 @@
+{
+  "hash": "20c7620826a9a198",
+  "source": "The {0} directory allows you to share code that can be used in both the Vue app and the server.",
+  "text": "Le répertoire {0} vous permet de partager du code utilisable à la fois dans l'application Vue et dans le serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ac71c9e09c64fa77",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le répertoire {0} vous permet de partager du code utilisable à la fois dans l'application Vue et dans le serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

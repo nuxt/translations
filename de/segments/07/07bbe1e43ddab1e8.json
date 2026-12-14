@@ -1,0 +1,14 @@
+{
+  "hash": "07bbe1e43ddab1e8",
+  "source": "{0}: The route under which the handler is available. A segment written as {1} matches one path segment and makes it available as the {2} param, {3} matches the rest of the path, and {4} matches the rest of the path and makes it available as the {5} param.",
+  "text": "{0}: Die Route, unter der der Handler verfügbar ist. Ein Segment der Form {1} passt auf ein einzelnes Pfadsegment und stellt es als Parameter {2} bereit, {3} passt auf den Rest des Pfads, und {4} passt auf den Rest des Pfads und stellt ihn als Parameter {5} bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: Die Route, unter der der Handler verfügbar ist. Ein Segment der Form {1} passt auf ein einzelnes Pfadsegment und stellt es als Parameter {2} bereit, {3} passt auf den Rest des Pfads, und {4} passt auf den Rest des Pfads und stellt ihn als Parameter {5} bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

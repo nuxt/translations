@@ -1,0 +1,14 @@
+{
+  "hash": "bf0b07d44743384c",
+  "source": "A {0} is streamed as the body.",
+  "text": "Ein {0} wird als Body gestreamt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0} wird als Body gestreamt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8037dc9a3caa0ded",
+  "source": "With {0}, {1} builds the SPA document through renderer plugins only. To change that document, register the hooks from a {2}.",
+  "text": "Avec {0}, {1} construit le document SPA uniquement via des plugins de renderer. Pour modifier ce document, enregistrez les hooks depuis un {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0}, {1} construit le document SPA uniquement via des plugins de renderer. Pour modifier ce document, enregistrez les hooks depuis un {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

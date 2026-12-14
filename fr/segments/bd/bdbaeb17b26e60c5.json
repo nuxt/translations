@@ -1,0 +1,14 @@
+{
+  "hash": "bdbaeb17b26e60c5",
+  "source": "With {0}, route rules also match a request whose path differs only in casing.",
+  "text": "Avec {0}, les règles de route correspondent aussi à une requête dont le chemin ne diffère que par la casse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0}, les règles de route correspondent aussi à une requête dont le chemin ne diffère que par la casse."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

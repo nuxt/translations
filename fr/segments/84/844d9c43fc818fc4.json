@@ -1,0 +1,14 @@
+{
+  "hash": "844d9c43fc818fc4",
+  "source": "The experimental {0} builder does not run server middleware. It warns about the files and keeps serving your pages, so checks such as authentication in {1} do not apply there.",
+  "text": "Le builder expérimental {0} n'exécute pas les middleware serveur. Il avertit au sujet des fichiers et continue de servir vos pages, de sorte que les vérifications telles que l'authentification dans {1} ne s'y appliquent pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le builder expérimental {0} n'exécute pas les middleware serveur. Il avertit au sujet des fichiers et continue de servir vos pages, de sorte que les vérifications telles que l'authentification dans {1} ne s'y appliquent pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4e7a60b3090bdc27",
+  "source": "Run a task from your server code with {0}, passing an optional payload:",
+  "text": "Exécutez une tâche depuis votre code serveur avec {0}, en passant éventuellement un payload (charge utile) :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Exécutez une tâche depuis votre code serveur avec {0}, en passant éventuellement un payload (charge utile) :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

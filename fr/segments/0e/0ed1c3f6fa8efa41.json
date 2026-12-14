@@ -1,0 +1,14 @@
+{
+  "hash": "0ed1c3f6fa8efa41",
+  "source": "With another app builder, Nitro bundles the server with {0}Rolldown{/0} by default. Select another Nitro builder with {1} (or the {2} environment variable): {3}, {4}, {5} or {6}. For example, to build your app with {7}Rsbuild{/7} (with {8} installed) and your server with {9}Rspack{/9}:",
+  "text": "Avec un autre builder d'application, Nitro construit le bundle du serveur avec {0}Rolldown{/0} par défaut. Sélectionnez un autre builder Nitro avec {1} (ou la variable d'environnement {2}) : {3}, {4}, {5} ou {6}. Par exemple, pour compiler votre application avec {7}Rsbuild{/7} (avec {8} installé) et votre serveur avec {9}Rspack{/9} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec un autre builder d'application, Nitro construit le bundle du serveur avec {0}Rolldown{/0} par défaut. Sélectionnez un autre builder Nitro avec {1} (ou la variable d'environnement {2}) : {3}, {4}, {5} ou {6}. Par exemple, pour compiler votre application avec {7}Rsbuild{/7} (avec {8} installé) et votre serveur avec {9}Rspack{/9} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

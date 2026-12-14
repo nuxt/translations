@@ -1,0 +1,14 @@
+{
+  "hash": "d9eb8722f9c2be23",
+  "source": "The Nitro builder bundles your server. This section applies to Nitro v3. On {0}, Nitro v2 always bundles the server with Rollup, in a build separate from your app, and has no {1} option.",
+  "text": "Der Nitro-Builder bündelt deinen Server. Dieser Abschnitt gilt für Nitro v3. Unter {0} bündelt Nitro v2 den Server immer mit Rollup, in einem vom Build deiner App getrennten Build, und hat keine Option {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Nitro-Builder bündelt deinen Server. Dieser Abschnitt gilt für Nitro v3. Unter {0} bündelt Nitro v2 den Server immer mit Rollup, in einem vom Build deiner App getrennten Build, und hat keine Option {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

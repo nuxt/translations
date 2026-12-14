@@ -1,0 +1,14 @@
+{
+  "hash": "26940c0655021d68",
+  "source": "A task registered with a {0} in {1} takes precedence over a task file with the same name.",
+  "text": "Une tâche enregistrée avec un {0} dans {1} est prioritaire sur un fichier de tâche du même nom.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une tâche enregistrée avec un {0} dans {1} est prioritaire sur un fichier de tâche du même nom."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

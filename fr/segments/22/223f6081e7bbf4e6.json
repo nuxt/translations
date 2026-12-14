@@ -1,0 +1,15 @@
+{
+  "hash": "223f6081e7bbf4e6",
+  "source": "Nuxt builds the server with a server builder. The default, {0}, is powered by {1}Nitro{/1} v3. Nitro was originally created for Nuxt, and is now an independent project that other frameworks use, and that can be used on its own.",
+  "text": "Nuxt construit le serveur avec un server builder. Celui par défaut, {0}, est propulsé par {1}Nitro{/1} v3. Nitro a été créé à l'origine pour Nuxt, et est maintenant un projet indépendant que d'autres frameworks utilisent, et qui peut être utilisé seul.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "707d7e39d9017569",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt construit le serveur avec un server builder. Celui par défaut, {0}, est propulsé par {1}Nitro{/1} v3. Nitro a été créé à l'origine pour Nuxt, et est maintenant un projet indépendant que d'autres frameworks utilisent, et qui peut être utilisé seul."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

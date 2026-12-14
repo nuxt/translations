@@ -1,0 +1,14 @@
+{
+  "hash": "efe4a3a4d17cb65d",
+  "source": "Set each cookie once per response. Under {0} and {1}, setting a cookie again with the same name, path and domain replaces the {2} header written before. Under {3}, each call appends a header of its own.",
+  "text": "Définissez chaque cookie une seule fois par réponse. Avec {0} et {1}, définir à nouveau un cookie ayant le même nom, le même chemin et le même domaine remplace l'en-tête {2} écrit précédemment. Avec {3}, chaque appel ajoute un en-tête distinct.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définissez chaque cookie une seule fois par réponse. Avec {0} et {1}, définir à nouveau un cookie ayant le même nom, le même chemin et le même domaine remplace l'en-tête {2} écrit précédemment. Avec {3}, chaque appel ajoute un en-tête distinct."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

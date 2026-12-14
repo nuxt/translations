@@ -1,0 +1,14 @@
+{
+  "hash": "dc8d66afca8bb159",
+  "source": "Server middleware runs on the server.",
+  "text": "Le middleware serveur s'exécute sur le serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le middleware serveur s'exécute sur le serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

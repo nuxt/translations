@@ -1,0 +1,14 @@
+{
+  "hash": "bee349ab1684a1b8",
+  "source": "Part of the cache key. Set it for functions created in a loop or a factory, which share their source.",
+  "text": "Fait partie de la clé de cache. Définissez-le pour les fonctions créées dans une boucle ou une factory, qui partagent le même code source.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fait partie de la clé de cache. Définissez-le pour les fonctions créées dans une boucle ou une factory, qui partagent le même code source."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8d86121ad9231943",
+  "source": "{0}: the path, relative to {1}.",
+  "text": "{0}: der Pfad, relativ zu {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: der Pfad, relativ zu {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

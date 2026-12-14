@@ -1,0 +1,14 @@
+{
+  "hash": "5eaacf4f56bc050c",
+  "source": "Cookies that reach the handler and vary the key. Don't list cookies that hold per-user secrets.",
+  "text": "Cookies, die den Handler erreichen und den Schlüssel variieren. Führe keine Cookies auf, die nutzerspezifische Geheimnisse enthalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cookies, die den Handler erreichen und den Schlüssel variieren. Führe keine Cookies auf, die nutzerspezifische Geheimnisse enthalten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

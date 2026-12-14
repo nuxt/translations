@@ -1,0 +1,14 @@
+{
+  "hash": "49a4a9692552b8e4",
+  "source": "Other request headers are removed unless you list them in {0}.",
+  "text": "Les autres en-têtes de requête sont supprimés, sauf si vous les listez dans {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les autres en-têtes de requête sont supprimés, sauf si vous les listez dans {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

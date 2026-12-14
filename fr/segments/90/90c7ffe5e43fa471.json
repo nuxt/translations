@@ -1,0 +1,14 @@
+{
+  "hash": "90c7ffe5e43fa471",
+  "source": "A page under a {0}, {1} or {2} rule is rendered without streaming. A page under a {3} or {4} rule also renders without the query string, cookies and request headers that the rule doesn't keep, so the Vue app sees the same request whichever user fills the cache. For example, {5} doesn't see a cookie that isn't listed in {6} while the page renders on the server. Nitro doesn't apply this filter to an {7} rule, so check what your platform caches before putting a page that depends on cookies under one. Only successful responses are stored, so an error page isn't cached.",
+  "text": "Une page soumise à une règle {0}, {1} ou {2} est rendue sans streaming. Une page soumise à une règle {3} ou {4} est également rendue sans la chaîne de requête, les cookies et les en-têtes de requête que la règle ne conserve pas, de sorte que l'application Vue voit la même requête quel que soit l'utilisateur qui remplit le cache. Par exemple, {5} ne voit pas un cookie qui n'est pas listé dans {6} pendant que la page est rendue sur le serveur. Nitro n'applique pas ce filtre à une règle {7} : vérifiez donc ce que votre plateforme met en cache avant d'y placer une page qui dépend des cookies. Seules les réponses réussies sont stockées, donc une page d'erreur n'est pas mise en cache.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une page soumise à une règle {0}, {1} ou {2} est rendue sans streaming. Une page soumise à une règle {3} ou {4} est également rendue sans la chaîne de requête, les cookies et les en-têtes de requête que la règle ne conserve pas, de sorte que l'application Vue voit la même requête quel que soit l'utilisateur qui remplit le cache. Par exemple, {5} ne voit pas un cookie qui n'est pas listé dans {6} pendant que la page est rendue sur le serveur. Nitro n'applique pas ce filtre à une règle {7} : vérifiez donc ce que votre plateforme met en cache avant d'y placer une page qui dépend des cookies. Seules les réponses réussies sont stockées, donc une page d'erreur n'est pas mise en cache."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

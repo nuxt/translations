@@ -1,0 +1,14 @@
+{
+  "hash": "f2ef98ead04fba67",
+  "source": "If middleware returns a value other than {0}, the value is sent as the response, and neither the remaining middleware nor the server route runs. To reject a request, throw an error instead:",
+  "text": "Gibt eine Middleware einen anderen Wert als {0} zurück, wird dieser Wert als Antwort gesendet, und weder die übrige Middleware noch die Server-Route wird ausgeführt. Um eine Anfrage abzulehnen, löse stattdessen einen Fehler aus:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gibt eine Middleware einen anderen Wert als {0} zurück, wird dieser Wert als Antwort gesendet, und weder die übrige Middleware noch die Server-Route wird ausgeführt. Um eine Anfrage abzulehnen, löse stattdessen einen Fehler aus:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

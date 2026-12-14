@@ -1,0 +1,14 @@
+{
+  "hash": "7abb41fab0cbe658",
+  "source": "Define a request handler. A file in {0}, {1} or {2} default-exports the result.",
+  "text": "Definiert einen Anfrage-Handler. Eine Datei in {0}, {1} oder {2} exportiert das Ergebnis als Default-Export.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Definiert einen Anfrage-Handler. Eine Datei in {0}, {1} oder {2} exportiert das Ergebnis als Default-Export."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

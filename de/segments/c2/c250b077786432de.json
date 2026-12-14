@@ -1,0 +1,14 @@
+{
+  "hash": "c250b077786432de",
+  "source": "Register the {0} hook on {1} inside {2} from {3}.",
+  "text": "Registriere den Hook {0} auf {1} innerhalb von {2} aus {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Registriere den Hook {0} auf {1} innerhalb von {2} aus {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

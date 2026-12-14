@@ -1,0 +1,14 @@
+{
+  "hash": "f0dc422176604eee",
+  "source": "In production, the server builder builds your app and server into one {0} directory, which runs without your project's {1}. The default server builder is powered by {2}Nitro{/2}, whose presets let you deploy this output to Node.js, serverless platforms, workers and the edge, or as a purely static site.",
+  "text": "In der Produktion erzeugt der Server-Builder deine App und den Server in einem einzigen {0}-Verzeichnis, das ohne die {1} deines Projekts läuft. Der Standard-Server-Builder basiert auf {2}Nitro{/2}. Dessen Presets ermöglichen es, diese Ausgabe auf Node.js, Serverless-Plattformen, Workern und dem Edge oder als rein statische Website bereitzustellen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In der Produktion erzeugt der Server-Builder deine App und den Server in einem einzigen {0}-Verzeichnis, das ohne die {1} deines Projekts läuft. Der Standard-Server-Builder basiert auf {2}Nitro{/2}. Dessen Presets ermöglichen es, diese Ausgabe auf Node.js, Serverless-Plattformen, Workern und dem Edge oder als rein statische Website bereitzustellen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

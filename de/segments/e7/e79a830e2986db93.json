@@ -1,0 +1,14 @@
+{
+  "hash": "e79a830e2986db93",
+  "source": "Read the query string and the request body in server code, optionally validated with a schema.",
+  "text": "Lies den Query-String und den Body der Anfrage im Servercode aus und validiere sie optional mit einem Schema.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lies den Query-String und den Body der Anfrage im Servercode aus und validiere sie optional mit einem Schema."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

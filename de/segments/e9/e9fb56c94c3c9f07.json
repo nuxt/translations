@@ -1,0 +1,14 @@
+{
+  "hash": "e9fb56c94c3c9f07",
+  "source": "The shape shared by every HTTP error reachable in server code: those {0} constructs, and those the server runtime throws for itself, which are not {1} instances. It is what {2} narrows to.",
+  "text": "Die Struktur, die jeder HTTP-Fehler im Servercode gemeinsam hat: sowohl die, die {0} erstellt, als auch die, die die Server-Runtime selbst auslöst und die keine {1}-Instanzen sind. Auf diesen Typ grenzt {2} ein.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Struktur, die jeder HTTP-Fehler im Servercode gemeinsam hat: sowohl die, die {0} erstellt, als auch die, die die Server-Runtime selbst auslöst und die keine {1}-Instanzen sind. Auf diesen Typ grenzt {2} ein."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

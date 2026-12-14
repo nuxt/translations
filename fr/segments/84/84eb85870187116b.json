@@ -1,0 +1,14 @@
+{
+  "hash": "84eb85870187116b",
+  "source": "Import these names from {0}. In Nuxt 5, they are only auto-imported in server code when {1} or {2} is enabled (see the {3}upgrade guide{/3}). An explicit import keeps the file working whichever is set, and is what a module should do.",
+  "text": "Importez ces noms depuis {0}. Dans Nuxt 5, ils ne sont importés automatiquement dans le code serveur que lorsque {1} ou {2} est activé (voir le {3}guide de mise à niveau{/3}). Un import explicite permet au fichier de fonctionner quelle que soit l'option définie, et c'est ce que doit faire un module.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importez ces noms depuis {0}. Dans Nuxt 5, ils ne sont importés automatiquement dans le code serveur que lorsque {1} ou {2} est activé (voir le {3}guide de mise à niveau{/3}). Un import explicite permet au fichier de fonctionner quelle que soit l'option définie, et c'est ce que doit faire un module."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

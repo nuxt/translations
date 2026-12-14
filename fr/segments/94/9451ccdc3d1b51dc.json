@@ -1,0 +1,14 @@
+{
+  "hash": "9451ccdc3d1b51dc",
+  "source": "Wrap a handler in {0} from {1} to cache its response:",
+  "text": "Enveloppez un handler dans {0} depuis {1} pour mettre sa réponse en cache :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Enveloppez un handler dans {0} depuis {1} pour mettre sa réponse en cache :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

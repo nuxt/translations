@@ -1,0 +1,15 @@
+{
+  "hash": "03871673a8ed0979",
+  "source": "Called when the server shuts down.",
+  "text": "Wird aufgerufen, wenn der Server heruntergefahren wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "3e494b04a36568d8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wird aufgerufen, wenn der Server heruntergefahren wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

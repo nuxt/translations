@@ -1,0 +1,14 @@
+{
+  "hash": "5794ff3becccb2c2",
+  "source": "Set a cookie on the response, as a {0} header on {1}.",
+  "text": "Setzt ein Cookie in der Antwort, und zwar als {0}-Header auf {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Setzt ein Cookie in der Antwort, und zwar als {0}-Header auf {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

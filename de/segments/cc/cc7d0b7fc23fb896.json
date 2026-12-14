@@ -1,0 +1,14 @@
+{
+  "hash": "cc7d0b7fc23fb896",
+  "source": "To change the response sent for an error, write an error handler with {0} from {1}. Return a {2} to send it, or return nothing to pass the error on:",
+  "text": "Um die für einen Fehler gesendete Antwort zu ändern, schreibe mit {0} aus {1} einen Error-Handler. Gib eine {2} zurück, um sie zu senden, oder gib nichts zurück, um den Fehler weiterzureichen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um die für einen Fehler gesendete Antwort zu ändern, schreibe mit {0} aus {1} einen Error-Handler. Gib eine {2} zurück, um sie zu senden, oder gib nichts zurück, um den Fehler weiterzureichen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

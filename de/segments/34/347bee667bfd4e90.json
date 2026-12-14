@@ -1,0 +1,14 @@
+{
+  "hash": "347bee667bfd4e90",
+  "source": "With the official server builders, during server-side rendering, {0} and {1} calls to a path on your own server, such as {2}, run the matching handler in-process rather than making an HTTP request. In the browser, the same call makes a regular HTTP request.",
+  "text": "Bei den offiziellen Server-Buildern führen Aufrufe von {0} und {1} an einen Pfad auf deinem eigenen Server, wie {2}, während des serverseitigen Renderings den passenden Handler im selben Prozess aus, anstatt eine HTTP-Anfrage zu senden. Im Browser sendet derselbe Aufruf eine normale HTTP-Anfrage.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bei den offiziellen Server-Buildern führen Aufrufe von {0} und {1} an einen Pfad auf deinem eigenen Server, wie {2}, während des serverseitigen Renderings den passenden Handler im selben Prozess aus, anstatt eine HTTP-Anfrage zu senden. Im Browser sendet derselbe Aufruf eine normale HTTP-Anfrage."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

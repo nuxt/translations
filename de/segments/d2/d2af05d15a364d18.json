@@ -1,0 +1,14 @@
+{
+  "hash": "d2af05d15a364d18",
+  "source": "A promise for the {0}. It resolves for any status the route responds with, as {1} does, so check {2} before reading the body. A route that returns {3} responds with an empty body, so {4} rejects for it.",
+  "text": "Ein Promise für die {0}. Es wird bei jedem Status aufgelöst, mit dem die Route antwortet, so wie bei {1}. Prüfe daher {2}, bevor du den Body liest. Eine Route, die {3} zurückgibt, antwortet mit einem leeren Body, daher wird {4} dafür abgelehnt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Promise für die {0}. Es wird bei jedem Status aufgelöst, mit dem die Route antwortet, so wie bei {1}. Prüfe daher {2}, bevor du den Body liest. Eine Route, die {3} zurückgibt, antwortet mit einem leeren Body, daher wird {4} dafür abgelehnt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "144e554d682d8030",
+  "source": "Read the URL, headers, client IP and route params of the request in server code.",
+  "text": "Lies die URL, Header, Client-IP und Routenparameter der Anfrage im Servercode aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lies die URL, Header, Client-IP und Routenparameter der Anfrage im Servercode aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

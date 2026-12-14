@@ -1,0 +1,15 @@
+{
+  "hash": "d384a4195eafe3aa",
+  "source": "**Reaches the client**: mutations from Nuxt plugins, server plugins and route middleware, which run to completion before rendering begins, and from {0} before any {1}.",
+  "text": "**Atteint le client** : les modifications issues des plugins Nuxt, des plugins serveur et des middleware de route, qui s'exécutent entièrement avant le début du rendu, et de {0} avant tout {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b10a763a3420c9b6",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Atteint le client** : les modifications issues des plugins Nuxt, des plugins serveur et des middleware de route, qui s'exécutent entièrement avant le début du rendu, et de {0} avant tout {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

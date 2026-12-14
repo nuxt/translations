@@ -1,0 +1,14 @@
+{
+  "hash": "785b428498d89c54",
+  "source": "A server plugin, when the server starts",
+  "text": "Ein Server-Plugin beim Start des Servers",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Server-Plugin beim Start des Servers"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

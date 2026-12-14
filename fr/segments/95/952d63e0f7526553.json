@@ -1,0 +1,14 @@
+{
+  "hash": "952d63e0f7526553",
+  "source": "Install the package a driver depends on, such as {0} for the {1} driver. Then use the mount point in your handlers:",
+  "text": "Installez le package dont dépend un driver, comme {0} pour le driver {1}. Utilisez ensuite le point de montage dans vos handlers :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Installez le package dont dépend un driver, comme {0} pour le driver {1}. Utilisez ensuite le point de montage dans vos handlers :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

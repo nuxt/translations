@@ -1,0 +1,14 @@
+{
+  "hash": "1fa8138b2768090a",
+  "source": "The headers to copy from the incoming request. {0} copies {1} and {2}, a list copies the headers named, and {3} copies none. A header set in {4} is not overwritten.",
+  "text": "Les en-têtes à copier depuis la requête entrante. {0} copie {1} et {2}, une liste copie les en-têtes nommés, et {3} n'en copie aucun. Un en-tête défini dans {4} n'est pas écrasé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes à copier depuis la requête entrante. {0} copie {1} et {2}, une liste copie les en-têtes nommés, et {3} n'en copie aucun. Un en-tête défini dans {4} n'est pas écrasé."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

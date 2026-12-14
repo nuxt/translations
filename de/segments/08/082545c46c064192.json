@@ -1,0 +1,14 @@
+{
+  "hash": "082545c46c064192",
+  "source": "The options for {0}. Every option defaults to the most permissive value, so pass the ones to restrict.",
+  "text": "Die Optionen für {0}. Jede Option verwendet standardmäßig den permissivsten Wert, übergib daher die Optionen, die du einschränken möchtest.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Optionen für {0}. Jede Option verwendet standardmäßig den permissivsten Wert, übergib daher die Optionen, die du einschränken möchtest."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

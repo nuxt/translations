@@ -1,0 +1,14 @@
+{
+  "hash": "cb3445b7793e6559",
+  "source": "Nitro needs the {0} package, and installs it when your project doesn't have it.",
+  "text": "Nitro benötigt das Paket {0} und installiert es, falls dein Projekt es nicht enthält.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro benötigt das Paket {0} und installiert es, falls dein Projekt es nicht enthält."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1083ee971b66e842",
+  "source": "The server/ directory is used to register API routes, server routes, middleware and other server code for your application.",
+  "text": "Le répertoire server/ sert à enregistrer les routes d'API, les routes serveur, les middleware et le reste du code serveur de votre application.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le répertoire server/ sert à enregistrer les routes d'API, les routes serveur, les middleware et le reste du code serveur de votre application."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

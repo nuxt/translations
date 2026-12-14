@@ -1,0 +1,14 @@
+{
+  "hash": "7d054dca59f16654",
+  "source": "The protocol of the request, without the trailing colon, such as {0}.",
+  "text": "Le protocole de la requête, sans les deux-points finaux, comme {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le protocole de la requête, sans les deux-points finaux, comme {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

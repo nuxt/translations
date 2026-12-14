@@ -1,0 +1,14 @@
+{
+  "hash": "89656ef142bb90a8",
+  "source": "{0}: the {1}CORS options{/1}.",
+  "text": "{0}: die {1}CORS-Optionen{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: die {1}CORS-Optionen{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "d8ad358d05951d13",
+  "source": "Nitro v3 still accepts {0} and {1} for now, with a deprecation warning.",
+  "text": "Nitro v3 accepte encore {0} et {1} pour le moment, avec un avertissement de dépréciation.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro v3 accepte encore {0} et {1} pour le moment, avec un avertissement de dépréciation."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

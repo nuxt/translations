@@ -1,0 +1,14 @@
+{
+  "hash": "7e877dbc55bb8eb4",
+  "source": "Calling {0} while the same task is running in the same server process usually returns the result of the run in progress. This is not a lock: other server instances can run the task at the same time, and so can two calls made before the task has started. If a task must never run twice at once, coordinate it outside the server process, such as with a database lock. Running a task that does not exist throws a {1} error.",
+  "text": "Appeler {0} alors que la même tâche est en cours d'exécution dans le même processus serveur retourne généralement le résultat de l'exécution en cours. Ce n'est pas un verrou : d'autres instances du serveur peuvent exécuter la tâche en même temps, tout comme deux appels effectués avant le démarrage de la tâche. Si une tâche ne doit jamais s'exécuter deux fois simultanément, coordonnez-la en dehors du processus serveur, par exemple avec un verrou de base de données. Exécuter une tâche qui n'existe pas lève une erreur {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appeler {0} alors que la même tâche est en cours d'exécution dans le même processus serveur retourne généralement le résultat de l'exécution en cours. Ce n'est pas un verrou : d'autres instances du serveur peuvent exécuter la tâche en même temps, tout comme deux appels effectués avant le démarrage de la tâche. Si une tâche ne doit jamais s'exécuter deux fois simultanément, coordonnez-la en dehors du processus serveur, par exemple avec un verrou de base de données. Exécuter une tâche qui n'existe pas lève une erreur {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

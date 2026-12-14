@@ -1,0 +1,14 @@
+{
+  "hash": "362ff6d8d7d8b93e",
+  "source": "Read the cookies sent with a request, and set or delete cookies on the response, in server code.",
+  "text": "Lisez les cookies envoyés avec une requête, et définissez ou supprimez des cookies dans la réponse, dans le code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lisez les cookies envoyés avec une requête, et définissez ou supprimez des cookies dans la réponse, dans le code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

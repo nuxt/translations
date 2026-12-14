@@ -1,0 +1,14 @@
+{
+  "hash": "09fd1c3abdeb229d",
+  "source": "The session for the request, with the operations that write it back.",
+  "text": "La session de la requête, avec les opérations qui la réécrivent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La session de la requête, avec les opérations qui la réécrivent."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

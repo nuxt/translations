@@ -1,0 +1,14 @@
+{
+  "hash": "64dface54d8419e6",
+  "source": "server/plugins/",
+  "text": "server/plugins/",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "server/plugins/"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e858c8946044d01f",
+  "source": "Keys are separated with {0}. Pass a base to {1} to scope it to a prefix, so {2} reads the same key as {3}.",
+  "text": "Schlüssel werden mit {0} getrennt. Übergib {1} eine Basis, um ihn auf ein Präfix einzugrenzen, sodass {2} denselben Schlüssel liest wie {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Schlüssel werden mit {0} getrennt. Übergib {1} eine Basis, um ihn auf ein Präfix einzugrenzen, sodass {2} denselben Schlüssel liest wie {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5134424e30bdff23",
+  "source": "{0}, {1} and {2} don't exist. Request headers, including {3} and {4}, reach the handler and vary the key only when you list them in {5}.",
+  "text": "{0}, {1} et {2} n'existent pas. Les en-têtes de requête, y compris {3} et {4}, atteignent le gestionnaire et font varier la clé uniquement si vous les listez dans {5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} et {2} n'existent pas. Les en-têtes de requête, y compris {3} et {4}, atteignent le gestionnaire et font varier la clé uniquement si vous les listez dans {5}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

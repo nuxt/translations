@@ -1,0 +1,14 @@
+{
+  "hash": "587901801ba53e2e",
+  "source": "A module can change the Nitro configuration in the {0} hook, and reach the Nitro instance in the {1} hook or with {2}.",
+  "text": "Un module peut modifier la configuration de Nitro dans le hook {0} et accéder à l'instance de Nitro dans le hook {1} ou avec {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un module peut modifier la configuration de Nitro dans le hook {0} et accéder à l'instance de Nitro dans le hook {1} ou avec {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

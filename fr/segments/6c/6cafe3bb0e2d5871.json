@@ -1,0 +1,14 @@
+{
+  "hash": "6cafe3bb0e2d5871",
+  "source": "Define server route handlers with nuxt/server, and read the request event they receive.",
+  "text": "Définissez des gestionnaires de routes serveur avec nuxt/server et lisez l'événement de requête qu'ils reçoivent.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définissez des gestionnaires de routes serveur avec nuxt/server et lisez l'événement de requête qu'ils reçoivent."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

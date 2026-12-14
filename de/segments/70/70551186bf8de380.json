@@ -1,0 +1,14 @@
+{
+  "hash": "70551186bf8de380",
+  "source": "{0} and {1} don't exist, so a cached handler always sets a {2} header from {3} and {4} on a response it can cache.",
+  "text": "{0} und {1} existieren nicht, daher setzt ein gecachter Handler bei einer cachefähigen Antwort immer einen {2}-Header aus {3} und {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} existieren nicht, daher setzt ein gecachter Handler bei einer cachefähigen Antwort immer einen {2}-Header aus {3} und {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

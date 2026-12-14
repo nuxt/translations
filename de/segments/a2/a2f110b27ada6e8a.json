@@ -1,0 +1,14 @@
+{
+  "hash": "a2f110b27ada6e8a",
+  "source": "Server code runs in a different context from the Vue app, with its own auto-imports and types. Nuxt generates a {0} that covers the {1} directory, and the {2} at the root of your project references it. To change its options, use {3} in your {4}.",
+  "text": "Servercode läuft in einem anderen Kontext als die Vue-App, mit eigenen automatischen Importen und Typen. Nuxt erzeugt eine {0}, die das Verzeichnis {1} abdeckt, und die {2} im Stammverzeichnis deines Projekts verweist darauf. Um deren Optionen zu ändern, verwende {3} in deiner {4}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Servercode läuft in einem anderen Kontext als die Vue-App, mit eigenen automatischen Importen und Typen. Nuxt erzeugt eine {0}, die das Verzeichnis {1} abdeckt, und die {2} im Stammverzeichnis deines Projekts verweist darauf. Um deren Optionen zu ändern, verwende {3} in deiner {4}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

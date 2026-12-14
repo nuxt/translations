@@ -1,0 +1,14 @@
+{
+  "hash": "dade0bd6e61c9e8b",
+  "source": "Each file default-exports a handler defined with {0} from {1} ({2} is an alias). The handler receives the request event and returns the response:",
+  "text": "Jede Datei exportiert als Default-Export einen Handler, der mit {0} aus {1} definiert wird ({2} ist ein Alias). Der Handler erhält das Anfrage-Event und gibt die Antwort zurück:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jede Datei exportiert als Default-Export einen Handler, der mit {0} aus {1} definiert wird ({2} ist ein Alias). Der Handler erhält das Anfrage-Event und gibt die Antwort zurück:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

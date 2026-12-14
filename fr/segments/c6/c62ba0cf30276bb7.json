@@ -1,0 +1,15 @@
+{
+  "hash": "c62ba0cf30276bb7",
+  "source": "{0} - Allows you to define middleware that should or should not run for page paths within the Vue app (that is, not your server routes)",
+  "text": "{0} - Vous permet de définir les middleware qui doivent ou ne doivent pas s'exécuter pour les chemins de pages dans l'application Vue (c'est-à-dire pas vos routes serveur)",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "040206a3a60f4d18",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} - Vous permet de définir les middleware qui doivent ou ne doivent pas s'exécuter pour les chemins de pages dans l'application Vue (c'est-à-dire pas vos routes serveur)"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

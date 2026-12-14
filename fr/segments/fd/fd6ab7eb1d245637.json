@@ -1,0 +1,14 @@
+{
+  "hash": "fd6ab7eb1d245637",
+  "source": "With {0}, import {1} from {2} instead.",
+  "text": "Avec {0}, importez plutôt {1} depuis {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0}, importez plutôt {1} depuis {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

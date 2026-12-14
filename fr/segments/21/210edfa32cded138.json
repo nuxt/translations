@@ -1,0 +1,14 @@
+{
+  "hash": "210edfa32cded138",
+  "source": "Learn about {0}, {1} and the error types in server code.",
+  "text": "Découvrez {0}, {1} et les types d'erreurs dans le code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Découvrez {0}, {1} et les types d'erreurs dans le code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

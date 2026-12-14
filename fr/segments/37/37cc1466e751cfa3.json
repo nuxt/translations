@@ -1,0 +1,14 @@
+{
+  "hash": "37cc1466e751cfa3",
+  "source": "Response headers only reach the browser for pages rendered at request time. A prerendered page or a static SPA (such as {0} with {1}) is written to disk, so set its headers in your hosting configuration instead.",
+  "text": "Les en-têtes de réponse n'atteignent le navigateur que pour les pages rendues au moment de la requête. Une page prérendue ou une SPA statique (comme {0} avec {1}) est écrite sur le disque ; définissez donc ses en-têtes dans la configuration de votre hébergement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes de réponse n'atteignent le navigateur que pour les pages rendues au moment de la requête. Une page prérendue ou une SPA statique (comme {0} avec {1}) est écrite sur le disque ; définissez donc ses en-têtes dans la configuration de votre hébergement."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

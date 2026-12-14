@@ -1,0 +1,14 @@
+{
+  "hash": "e018552e0e03daa9",
+  "source": "The server runtime hooks modules declare. Augment it to declare a hook, then call it with {0}.",
+  "text": "Die Server-Runtime-Hooks, die Module deklarieren. Erweitere sie, um einen Hook zu deklarieren, und rufe ihn dann mit {0} auf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Server-Runtime-Hooks, die Module deklarieren. Erweitere sie, um einen Hook zu deklarieren, und rufe ihn dann mit {0} auf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

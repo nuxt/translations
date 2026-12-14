@@ -1,0 +1,15 @@
+{
+  "hash": "61c6e1866b37a770",
+  "source": "{0} resolves a secret for one purpose from {1}. It is what the session utilities use, and what a module should use in place of asking for a secret of its own.",
+  "text": "{0} résout un secret pour un usage donné à partir de {1}. C'est ce qu'utilisent les utilitaires de session, et ce qu'un module devrait utiliser plutôt que de demander son propre secret.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "58956ca17eef5954",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} résout un secret pour un usage donné à partir de {1}. C'est ce qu'utilisent les utilitaires de session, et ce qu'un module devrait utiliser plutôt que de demander son propre secret."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

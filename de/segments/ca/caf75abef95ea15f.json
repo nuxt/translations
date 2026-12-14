@@ -1,0 +1,14 @@
+{
+  "hash": "caf75abef95ea15f",
+  "source": "At runtime, environment variables prefixed with {0} override runtime config values. Variables prefixed with {1} are applied too, and win when both are set.",
+  "text": "Zur Laufzeit überschreiben Umgebungsvariablen mit dem Präfix {0} Werte der Laufzeitkonfiguration. Variablen mit dem Präfix {1} werden ebenfalls angewendet und haben Vorrang, wenn beide gesetzt sind.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Zur Laufzeit überschreiben Umgebungsvariablen mit dem Präfix {0} Werte der Laufzeitkonfiguration. Variablen mit dem Präfix {1} werden ebenfalls angewendet und haben Vorrang, wenn beide gesetzt sind."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

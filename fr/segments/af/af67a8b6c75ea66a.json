@@ -1,0 +1,14 @@
+{
+  "hash": "af67a8b6c75ea66a",
+  "source": "With the default server builder, a JSON body without a {0} property is used as the payload as it is.",
+  "text": "Avec le builder serveur par défaut, un corps JSON sans propriété {0} est utilisé tel quel comme payload.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec le builder serveur par défaut, un corps JSON sans propriété {0} est utilisé tel quel comme payload."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

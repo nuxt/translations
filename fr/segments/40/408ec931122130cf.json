@@ -1,0 +1,14 @@
+{
+  "hash": "408ec931122130cf",
+  "source": "Named app middleware to run ({0}) or skip ({1}).",
+  "text": "Middleware d'application nommés à exécuter ({0}) ou à ignorer ({1}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Middleware d'application nommés à exécuter ({0}) ou à ignorer ({1})."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

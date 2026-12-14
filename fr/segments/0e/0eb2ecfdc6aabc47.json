@@ -1,0 +1,14 @@
+{
+  "hash": "0eb2ecfdc6aabc47",
+  "source": "An alias of {0}. {1} is available from Nuxt 4.7, and {2} from Nuxt 4.6, so a module that supports Nuxt 4.6 uses {3}.",
+  "text": "Un alias de {0}. {1} est disponible à partir de Nuxt 4.7, et {2} à partir de Nuxt 4.6 ; un module qui prend en charge Nuxt 4.6 utilise donc {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un alias de {0}. {1} est disponible à partir de Nuxt 4.7, et {2} à partir de Nuxt 4.6 ; un module qui prend en charge Nuxt 4.6 utilise donc {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

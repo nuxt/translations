@@ -1,0 +1,14 @@
+{
+  "hash": "b7172e529bff783f",
+  "source": "**Public assets**: the {0} directory of every layer, and the client build under {1}, which is served with a one-year {2} in production.",
+  "text": "**Öffentliche Assets**: das Verzeichnis {0} jedes Layers und der Client-Build unter {1}, der in der Produktion mit einem {2} von einem Jahr ausgeliefert wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Öffentliche Assets**: das Verzeichnis {0} jedes Layers und der Client-Build unter {1}, der in der Produktion mit einem {2} von einem Jahr ausgeliefert wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

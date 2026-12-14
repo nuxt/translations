@@ -1,0 +1,14 @@
+{
+  "hash": "6a7d6d3ac3f2ffa8",
+  "source": "A plain path is taken to be written for Nitro. Pass a handler written against {0} as {1}: {2} only serves handlers registered that way, and does not serve middleware.",
+  "text": "Un chemin simple est considéré comme écrit pour Nitro. Passez un handler écrit pour {0} sous la forme {1} : {2} ne sert que les handlers enregistrés de cette manière, et ne sert pas les middleware.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un chemin simple est considéré comme écrit pour Nitro. Passez un handler écrit pour {0} sous la forme {1} : {2} ne sert que les handlers enregistrés de cette manière, et ne sert pas les middleware."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

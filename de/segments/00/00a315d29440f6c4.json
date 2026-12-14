@@ -1,0 +1,14 @@
+{
+  "hash": "00a315d29440f6c4",
+  "source": "Request headers that reach the handler and vary the key.",
+  "text": "Anfrage-Header, die den Handler erreichen und den Schlüssel variieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Anfrage-Header, die den Handler erreichen und den Schlüssel variieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

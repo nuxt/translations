@@ -1,0 +1,14 @@
+{
+  "hash": "04dde47dcb84e0cb",
+  "source": "Tasks are an experimental Nitro feature. Enable them in your {0}:",
+  "text": "Les tâches sont une fonctionnalité expérimentale de Nitro. Activez-les dans votre {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les tâches sont une fonctionnalité expérimentale de Nitro. Activez-les dans votre {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

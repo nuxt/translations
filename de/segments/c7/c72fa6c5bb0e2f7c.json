@@ -1,0 +1,14 @@
+{
+  "hash": "c72fa6c5bb0e2f7c",
+  "source": "The path the cookie is sent for. Defaults to {0}.",
+  "text": "Der Pfad, für den das Cookie gesendet wird. Standardwert ist {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Pfad, für den das Cookie gesendet wird. Standardwert ist {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

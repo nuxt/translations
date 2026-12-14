@@ -1,0 +1,14 @@
+{
+  "hash": "1c27cfd8f0d9d189",
+  "source": "Nuxt changes some Nitro defaults: {0} is {1}, so a route that fails to prerender fails the build (on Nitro v3, unless its status is listed in {2}), and {3} is four times the number of CPU cores.",
+  "text": "Nuxt modifie certaines valeurs par défaut de Nitro : {0} vaut {1}, de sorte qu'une route dont le prérendu échoue fait échouer le build (avec Nitro v3, sauf si son statut figure dans {2}), et {3} vaut quatre fois le nombre de cœurs du processeur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt modifie certaines valeurs par défaut de Nitro : {0} vaut {1}, de sorte qu'une route dont le prérendu échoue fait échouer le build (avec Nitro v3, sauf si son statut figure dans {2}), et {3} vaut quatre fois le nombre de cœurs du processeur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

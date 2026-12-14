@@ -1,0 +1,14 @@
+{
+  "hash": "f465ec5ca7e78395",
+  "source": "**KV mounts**: {0} and {1}, read-only mounts of your project root and server directory, in development and while prerendering. While prerendering, Nuxt also mounts {2} to cache data between prerendered pages. See {3}KV Storage{/3}.",
+  "text": "**Les montages KV** : {0} et {1}, des montages en lecture seule de la racine de votre projet et du répertoire serveur, en développement et pendant le prérendu. Pendant le prérendu, Nuxt monte aussi {2} pour mettre en cache des données entre les pages prérendues. Voir {3}Stockage KV{/3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Les montages KV** : {0} et {1}, des montages en lecture seule de la racine de votre projet et du répertoire serveur, en développement et pendant le prérendu. Pendant le prérendu, Nuxt monte aussi {2} pour mettre en cache des données entre les pages prérendues. Voir {3}Stockage KV{/3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

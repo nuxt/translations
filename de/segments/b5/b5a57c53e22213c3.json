@@ -1,0 +1,14 @@
+{
+  "hash": "b5a57c53e22213c3",
+  "source": "Nitro scans the directory set by the Nuxt {0} option ({1} by default) for API routes, routes, middleware, plugins and tasks. Nuxt adds the server directory of every {2}layer{/2} to Nitro's {3}, so layers can provide server code too.",
+  "text": "Nitro durchsucht das Verzeichnis, das mit der Nuxt-Option {0} festgelegt ist (standardmäßig {1}), nach API-Routen, Routen, Middleware, Plugins und Aufgaben. Nuxt fügt das Server-Verzeichnis jedes {2}Layers{/2} zu {3} von Nitro hinzu, sodass auch Layer Servercode bereitstellen können.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro durchsucht das Verzeichnis, das mit der Nuxt-Option {0} festgelegt ist (standardmäßig {1}), nach API-Routen, Routen, Middleware, Plugins und Aufgaben. Nuxt fügt das Server-Verzeichnis jedes {2}Layers{/2} zu {3} von Nitro hinzu, sodass auch Layer Servercode bereitstellen können."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e7798ca00701f75a",
+  "source": "A handler must be wrapped in {0} from {1} to receive a {2}. A bare function, or one wrapped by h3's {3}, receives the server runtime's own event instead.",
+  "text": "Un gestionnaire doit être enveloppé dans {0} depuis {1} pour recevoir un {2}. Une fonction simple, ou une fonction enveloppée par le {3} de h3, reçoit à la place l'événement propre au runtime serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un gestionnaire doit être enveloppé dans {0} depuis {1} pour recevoir un {2}. Une fonction simple, ou une fonction enveloppée par le {3} de h3, reçoit à la place l'événement propre au runtime serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

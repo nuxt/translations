@@ -1,0 +1,14 @@
+{
+  "hash": "eef284e0983bceac",
+  "source": "{0}: only while prerendering",
+  "text": "{0}: nur beim Vorab-Rendering",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: nur beim Vorab-Rendering"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

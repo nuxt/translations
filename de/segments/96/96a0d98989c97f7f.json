@@ -1,0 +1,14 @@
+{
+  "hash": "96a0d98989c97f7f",
+  "source": "Under {0}, {1} parses with h3 v1. An {2} body is parsed into an object as above, and an empty one resolves to an empty object rather than {3}. A {4} body resolves to its text. Any other body that is not valid JSON resolves to its text too, unless its {5} is exactly {6}. {7} parses as described above under every server builder.",
+  "text": "Unter {0} parst {1} mit h3 v1. Ein {2}-Body wird wie oben beschrieben in ein Objekt geparst, und ein leerer Body wird zu einem leeren Objekt statt zu {3} aufgelöst. Ein {4}-Body wird zu seinem Text aufgelöst. Auch jeder andere Body, der kein gültiges JSON ist, wird zu seinem Text aufgelöst, es sei denn, sein {5} ist genau {6}. {7} parst bei jedem Server-Builder wie oben beschrieben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Unter {0} parst {1} mit h3 v1. Ein {2}-Body wird wie oben beschrieben in ein Objekt geparst, und ein leerer Body wird zu einem leeren Objekt statt zu {3} aufgelöst. Ein {4}-Body wird zu seinem Text aufgelöst. Auch jeder andere Body, der kein gültiges JSON ist, wird zu seinem Text aufgelöst, es sei denn, sein {5} ist genau {6}. {7} parst bei jedem Server-Builder wie oben beschrieben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

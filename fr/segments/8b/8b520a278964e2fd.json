@@ -1,0 +1,14 @@
+{
+  "hash": "8b520a278964e2fd",
+  "source": "If server code uses one of them without importing it, the build warns with {0} and lists the imports to add. To auto-import them while you migrate, enable {1}:",
+  "text": "Si le code serveur utilise l'un d'eux sans l'importer, le build émet un avertissement avec {0} et liste les imports à ajouter. Pour les importer automatiquement pendant votre migration, activez {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si le code serveur utilise l'un d'eux sans l'importer, le build émet un avertissement avec {0} et liste les imports à ajouter. Pour les importer automatiquement pendant votre migration, activez {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

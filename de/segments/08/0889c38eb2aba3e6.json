@@ -1,0 +1,14 @@
+{
+  "hash": "0889c38eb2aba3e6",
+  "source": "With {0} disabled, page errors also go through the Nitro error handler, and the request headers decide the format: a server route error requested by a browser navigation returns the error page rather than JSON.",
+  "text": "Ist {0} deaktiviert, laufen Seitenfehler ebenfalls durch den Nitro-Error-Handler, und die Anfrage-Header bestimmen das Format: Ein Fehler in einer Server-Route, die per Browser-Navigation angefragt wird, liefert die Fehlerseite statt JSON.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ist {0} deaktiviert, laufen Seitenfehler ebenfalls durch den Nitro-Error-Handler, und die Anfrage-Header bestimmen das Format: Ein Fehler in einer Server-Route, die per Browser-Navigation angefragt wird, liefert die Fehlerseite statt JSON."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "fd9b2cab3f1f0a82",
+  "source": "The hooks of the renderer the plugin is called for. Only {0} is available.",
+  "text": "Die Hooks des Renderers, für den das Plugin aufgerufen wird. Nur {0} ist verfügbar.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Hooks des Renderers, für den das Plugin aufgerufen wird. Nur {0} ist verfügbar."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

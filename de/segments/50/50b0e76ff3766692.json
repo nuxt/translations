@@ -1,0 +1,14 @@
+{
+  "hash": "50b0e76ff3766692",
+  "source": "The URL of the request, as a new {0} on each call.",
+  "text": "Die URL der Anfrage, bei jedem Aufruf als neues {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die URL der Anfrage, bei jedem Aufruf als neues {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

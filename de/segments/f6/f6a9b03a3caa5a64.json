@@ -1,0 +1,15 @@
+{
+  "hash": "f6a9b03a3caa5a64",
+  "source": "Server Engine",
+  "text": "Server-Engine",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "fcf855dfb18d2dcb",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Engine"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

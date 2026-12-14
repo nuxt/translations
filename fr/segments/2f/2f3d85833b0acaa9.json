@@ -1,0 +1,14 @@
+{
+  "hash": "2f3d85833b0acaa9",
+  "source": "How Nuxt server code handles a request, which server builders can run it, and what a production build produces.",
+  "text": "Comment le code serveur de Nuxt traite une requête, quels server builders peuvent l'exécuter et ce que produit un build de production.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Comment le code serveur de Nuxt traite une requête, quels server builders peuvent l'exécuter et ce que produit un build de production."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

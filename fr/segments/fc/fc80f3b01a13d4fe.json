@@ -1,0 +1,14 @@
+{
+  "hash": "fc80f3b01a13d4fe",
+  "source": "The secret to seal with: a string of at least 32 characters, or a {0} of exactly 32 bytes. Defaults to a secret derived from {1} for the cookie name.",
+  "text": "Le secret avec lequel sceller : une chaîne d'au moins 32 caractères, ou un {0} d'exactement 32 octets. Par défaut, un secret dérivé de {1} pour le nom du cookie.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le secret avec lequel sceller : une chaîne d'au moins 32 caractères, ou un {0} d'exactement 32 octets. Par défaut, un secret dérivé de {1} pour le nom du cookie."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

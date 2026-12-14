@@ -1,0 +1,14 @@
+{
+  "hash": "bfdfc9f86be0f0c0",
+  "source": "Return {0} to resolve a fresh value.",
+  "text": "Renvoyez {0} pour résoudre une nouvelle valeur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Renvoyez {0} pour résoudre une nouvelle valeur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

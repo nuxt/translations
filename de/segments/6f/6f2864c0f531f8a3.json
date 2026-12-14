@@ -1,0 +1,14 @@
+{
+  "hash": "6f2864c0f531f8a3",
+  "source": "Nuxt scans the {0} directory to register the server routes, middleware and other server code of your application, and reloads them when they change in development.",
+  "text": "Nuxt durchsucht das Verzeichnis {0}, um die Server-Routen, die Middleware und den weiteren Servercode deiner Anwendung zu registrieren, und lädt sie in der Entwicklung neu, sobald sie sich ändern.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt durchsucht das Verzeichnis {0}, um die Server-Routen, die Middleware und den weiteren Servercode deiner Anwendung zu registrieren, und lädt sie in der Entwicklung neu, sobald sie sich ändern."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

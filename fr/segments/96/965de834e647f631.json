@@ -1,0 +1,14 @@
+{
+  "hash": "965de834e647f631",
+  "source": "{0}: the HTTP method. Defaults to {1}.",
+  "text": "{0} : la méthode HTTP. Vaut {1} par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : la méthode HTTP. Vaut {1} par défaut."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

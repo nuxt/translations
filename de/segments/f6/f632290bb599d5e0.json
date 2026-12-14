@@ -1,0 +1,14 @@
+{
+  "hash": "f632290bb599d5e0",
+  "source": "A file without a method suffix handles every method. With the default server builder, a {0} request is handled by the {1} handler when there is no {2} one, and the {3} suffix is supported too.",
+  "text": "Eine Datei ohne Methoden-Suffix verarbeitet jede Methode. Mit dem Standard-Server-Builder wird eine {0}-Anfrage vom {1}-Handler verarbeitet, wenn es keinen {2}-Handler gibt, und das Suffix {3} wird ebenfalls unterstützt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Datei ohne Methoden-Suffix verarbeitet jede Methode. Mit dem Standard-Server-Builder wird eine {0}-Anfrage vom {1}-Handler verarbeitet, wenn es keinen {2}-Handler gibt, und das Suffix {3} wird ebenfalls unterstützt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

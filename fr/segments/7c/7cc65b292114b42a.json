@@ -1,0 +1,14 @@
+{
+  "hash": "7cc65b292114b42a",
+  "source": "In the Vue app, {0} from {1} creates the same error, to show the error page or to handle on the client.",
+  "text": "Dans l'application Vue, {0} de {1} crée la même erreur, pour afficher la page d'erreur ou la gérer côté client.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans l'application Vue, {0} de {1} crée la même erreur, pour afficher la page d'erreur ou la gérer côté client."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

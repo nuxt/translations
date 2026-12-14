@@ -1,0 +1,15 @@
+{
+  "hash": "eeb73794f13d348a",
+  "source": "You can use this function to create an error object with additional metadata. It is usable in both the Vue app and server code, and is meant to be thrown. In server code, import it from {0} (see {1}Server Errors{/1}).",
+  "text": "Vous pouvez utiliser cette fonction pour créer un objet d'erreur avec des métadonnées supplémentaires. Elle est utilisable à la fois dans l'application Vue et dans le code serveur, et est destinée à être lancée (throw). Dans le code serveur, importez-la depuis {0} (voir {1}Server Errors{/1}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d5b334e23084e6b0",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Vous pouvez utiliser cette fonction pour créer un objet d'erreur avec des métadonnées supplémentaires. Elle est utilisable à la fois dans l'application Vue et dans le code serveur, et est destinée à être lancée (throw). Dans le code serveur, importez-la depuis {0} (voir {1}Server Errors{/1})."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

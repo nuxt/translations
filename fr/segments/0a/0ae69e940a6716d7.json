@@ -1,0 +1,14 @@
+{
+  "hash": "0ae69e940a6716d7",
+  "source": "Read the protocol from the first entry of {0}, when it is {1} or {2}.",
+  "text": "Lit le protocole à partir de la première entrée de {0}, lorsqu'elle vaut {1} ou {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lit le protocole à partir de la première entrée de {0}, lorsqu'elle vaut {1} ou {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

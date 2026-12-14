@@ -1,0 +1,14 @@
+{
+  "hash": "2e5fdd3e8d524517",
+  "source": "{0} writes your application to the {1} directory: the static assets in {2}, and the server in {3}. The server is standalone: its dependencies are bundled or copied into the output, so it runs without your project's {4}.",
+  "text": "{0} écrit votre application dans le répertoire {1} : les ressources statiques dans {2} et le serveur dans {3}. Le serveur est autonome : ses dépendances sont intégrées au bundle ou copiées dans la sortie, de sorte qu'il s'exécute sans le {4} de votre projet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} écrit votre application dans le répertoire {1} : les ressources statiques dans {2} et le serveur dans {3}. Le serveur est autonome : ses dépendances sont intégrées au bundle ou copiées dans la sortie, de sorte qu'il s'exécute sans le {4} de votre projet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

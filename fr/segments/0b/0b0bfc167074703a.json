@@ -1,0 +1,15 @@
+{
+  "hash": "0b0bfc167074703a",
+  "source": "The {0} directory is the directory that contains code shared between the Vue app and the server. This code can be used in both.",
+  "text": "Le répertoire {0} contient le code partagé entre l'application Vue et le serveur. Ce code peut être utilisé dans les deux.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "8226a199aba45ff7",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le répertoire {0} contient le code partagé entre l'application Vue et le serveur. Ce code peut être utilisé dans les deux."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

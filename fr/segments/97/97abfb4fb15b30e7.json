@@ -1,0 +1,14 @@
+{
+  "hash": "97abfb4fb15b30e7",
+  "source": "{0}Custom error handlers{/0} and the {1} runtime hook",
+  "text": "{0}Gestionnaires d'erreurs personnalisés{/0} et le hook d'exécution {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Gestionnaires d'erreurs personnalisés{/0} et le hook d'exécution {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

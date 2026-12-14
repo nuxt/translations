@@ -1,0 +1,14 @@
+{
+  "hash": "e8001d1f37f1a77e",
+  "source": "{0}: called with {1} when a schema rejects the input or a validator function returns {2}, but not when a validator function throws. Return the {3}, {4} and {5} of the error to reject with instead.",
+  "text": "{0}: wird mit {1} aufgerufen, wenn ein Schema die Eingabe ablehnt oder eine Validierungsfunktion {2} zurückgibt, jedoch nicht, wenn eine Validierungsfunktion einen Fehler wirft. Gib stattdessen {3}, {4} und {5} des Fehlers zurück, mit dem die Anfrage abgelehnt werden soll.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: wird mit {1} aufgerufen, wenn ein Schema die Eingabe ablehnt oder eine Validierungsfunktion {2} zurückgibt, jedoch nicht, wenn eine Validierungsfunktion einen Fehler wirft. Gib stattdessen {3}, {4} und {5} des Fehlers zurück, mit dem die Anfrage abgelehnt werden soll."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

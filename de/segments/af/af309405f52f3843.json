@@ -1,0 +1,14 @@
+{
+  "hash": "af309405f52f3843",
+  "source": "{0}: registers Nitro plugins, which run once when the server starts.",
+  "text": "{0}: registriert Nitro-Plugins, die einmalig beim Start des Servers ausgeführt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: registriert Nitro-Plugins, die einmalig beim Start des Servers ausgeführt werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

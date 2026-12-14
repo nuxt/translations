@@ -1,0 +1,14 @@
+{
+  "hash": "3e73f7ec8aa8ba41",
+  "source": "The type of the route rules {0} and {1} return: the rules Nuxt reads, combined with those the configured server builder declares.",
+  "text": "Le type des règles de route que renvoient {0} et {1} : les règles lues par Nuxt, combinées à celles que déclare le server builder configuré.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le type des règles de route que renvoient {0} et {1} : les règles lues par Nuxt, combinées à celles que déclare le server builder configuré."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

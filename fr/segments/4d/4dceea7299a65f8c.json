@@ -1,0 +1,14 @@
+{
+  "hash": "4dceea7299a65f8c",
+  "source": "Add an {0} header with the cache status. Pass a string to rename it.",
+  "text": "Ajoute un en-tête {0} indiquant l'état du cache. Passez une chaîne pour le renommer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ajoute un en-tête {0} indiquant l'état du cache. Passez une chaîne pour le renommer."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e1951b01f9f76c2d",
+  "source": "{0}Route metadata and OpenAPI generation{/0}",
+  "text": "{0}Métadonnées de route et génération OpenAPI{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Métadonnées de route et génération OpenAPI{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

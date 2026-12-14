@@ -1,0 +1,14 @@
+{
+  "hash": "58c8855c30b22237",
+  "source": "event.url.pathname is the request path: '/api/foo/bar/baz'",
+  "text": "event.url.pathname ist der Anfragepfad: '/api/foo/bar/baz'",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "event.url.pathname ist der Anfragepfad: '/api/foo/bar/baz'"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

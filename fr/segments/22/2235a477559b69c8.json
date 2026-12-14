@@ -1,0 +1,14 @@
+{
+  "hash": "2235a477559b69c8",
+  "source": "{0}route parameters{/0}, such as {1}",
+  "text": "les {0}paramètres de route{/0}, comme {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "les {0}paramètres de route{/0}, comme {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

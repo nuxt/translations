@@ -1,0 +1,14 @@
+{
+  "hash": "fc80f3b01a13d4fe",
+  "source": "The secret to seal with: a string of at least 32 characters, or a {0} of exactly 32 bytes. Defaults to a secret derived from {1} for the cookie name.",
+  "text": "Das Secret zum Versiegeln: ein String mit mindestens 32 Zeichen oder ein {0} mit genau 32 Bytes. Standardmäßig ein aus {1} abgeleitetes Secret für den Cookie-Namen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Secret zum Versiegeln: ein String mit mindestens 32 Zeichen oder ein {0} mit genau 32 Bytes. Standardmäßig ein aus {1} abgeleitetes Secret für den Cookie-Namen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

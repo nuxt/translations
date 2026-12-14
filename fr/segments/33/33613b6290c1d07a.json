@@ -1,0 +1,14 @@
+{
+  "hash": "33613b6290c1d07a",
+  "source": "A cached function has no {0} or {1} method.",
+  "text": "Une fonction mise en cache n'a pas de méthode {0} ni {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une fonction mise en cache n'a pas de méthode {0} ni {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

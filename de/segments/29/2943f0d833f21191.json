@@ -1,0 +1,14 @@
+{
+  "hash": "2943f0d833f21191",
+  "source": "Connector options are written into the server build when you build your app, and are not read from runtime config. An environment variable you read in {0} is read at build time, and its value ends up in the build output.",
+  "text": "Konnektoroptionen werden beim Erzeugen deiner App in den Server-Build geschrieben und nicht aus der Laufzeitkonfiguration gelesen. Eine Umgebungsvariable, die du in {0} liest, wird zur Build-Zeit gelesen, und ihr Wert landet in der Build-Ausgabe.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Konnektoroptionen werden beim Erzeugen deiner App in den Server-Build geschrieben und nicht aus der Laufzeitkonfiguration gelesen. Eine Umgebungsvariable, die du in {0} liest, wird zur Build-Zeit gelesen, und ihr Wert landet in der Build-Ausgabe."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

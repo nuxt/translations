@@ -1,0 +1,14 @@
+{
+  "hash": "f7bfe30261155479",
+  "source": "{0}: contains files bundled with the server, which server code can read at runtime.",
+  "text": "{0} : contient les fichiers intégrés au bundle du serveur, que le code serveur peut lire à l'exécution.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : contient les fichiers intégrés au bundle du serveur, que le code serveur peut lire à l'exécution."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

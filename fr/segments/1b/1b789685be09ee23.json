@@ -1,0 +1,14 @@
+{
+  "hash": "1b789685be09ee23",
+  "source": "Nuxt's own per-request state, used by the renderer and the server builder.",
+  "text": "L'état propre à Nuxt pour chaque requête, utilisé par le moteur de rendu et le server builder.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'état propre à Nuxt pour chaque requête, utilisé par le moteur de rendu et le server builder."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

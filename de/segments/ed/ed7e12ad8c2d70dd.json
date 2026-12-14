@@ -1,0 +1,14 @@
+{
+  "hash": "ed7e12ad8c2d70dd",
+  "source": "{0} WebSockets are part of Nitro. On {1} (Nitro v2), they use the {2}Nitro v2 names{/2}. {3} doesn't serve the {4} directory, so it can't accept WebSocket connections.",
+  "text": "{0}-WebSockets sind Teil von Nitro. Auf {1} (Nitro v2) verwenden sie die {2}Nitro-v2-Namen{/2}. {3} stellt das Verzeichnis {4} nicht bereit und kann daher keine WebSocket-Verbindungen annehmen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}-WebSockets sind Teil von Nitro. Auf {1} (Nitro v2) verwenden sie die {2}Nitro-v2-Namen{/2}. {3} stellt das Verzeichnis {4} nicht bereit und kann daher keine WebSocket-Verbindungen annehmen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

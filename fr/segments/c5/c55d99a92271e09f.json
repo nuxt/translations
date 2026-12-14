@@ -1,0 +1,14 @@
+{
+  "hash": "c55d99a92271e09f",
+  "source": "The domain the cookie is sent to.",
+  "text": "Le domaine auquel le cookie est envoyé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le domaine auquel le cookie est envoyé."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

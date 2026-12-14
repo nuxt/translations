@@ -1,0 +1,14 @@
+{
+  "hash": "1a8743c865b29e97",
+  "source": "{0}: adds types that are auto-imported in your server code.",
+  "text": "{0}: fügt Typen hinzu, die in deinem Servercode automatisch importiert werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: fügt Typen hinzu, die in deinem Servercode automatisch importiert werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

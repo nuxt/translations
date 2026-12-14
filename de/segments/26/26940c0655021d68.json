@@ -1,0 +1,14 @@
+{
+  "hash": "26940c0655021d68",
+  "source": "A task registered with a {0} in {1} takes precedence over a task file with the same name.",
+  "text": "Ein Task, der mit {0} in {1} registriert wurde, hat Vorrang vor einer Task-Datei mit demselben Namen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Task, der mit {0} in {1} registriert wurde, hat Vorrang vor einer Task-Datei mit demselben Namen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

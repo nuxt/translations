@@ -1,0 +1,14 @@
+{
+  "hash": "ee38a94687756eab",
+  "source": "The response headers exposed to the client. {0} has no effect with {1}.",
+  "text": "Les en-têtes de réponse exposés au client. {0} n'a aucun effet avec {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes de réponse exposés au client. {0} n'a aucun effet avec {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

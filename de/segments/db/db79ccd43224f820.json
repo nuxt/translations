@@ -1,0 +1,14 @@
+{
+  "hash": "db79ccd43224f820",
+  "source": "A module can pass {0} when it registers a handler with {1}. On Nitro v3, the metadata is attached to a handler that isn't middleware, and that handler can read it from {2}. It isn't merged into the OpenAPI document: to describe a route there, call {3} in the handler file, as in your own routes.",
+  "text": "Ein Modul kann {0} übergeben, wenn es einen Handler mit {1} registriert. In Nitro v3 werden die Metadaten an einen Handler angehängt, der keine Middleware ist, und dieser Handler kann sie aus {2} lesen. Sie werden nicht in das OpenAPI-Dokument übernommen: Um dort eine Route zu beschreiben, rufe {3} wie bei deinen eigenen Routen in der Handler-Datei auf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Modul kann {0} übergeben, wenn es einen Handler mit {1} registriert. In Nitro v3 werden die Metadaten an einen Handler angehängt, der keine Middleware ist, und dieser Handler kann sie aus {2} lesen. Sie werden nicht in das OpenAPI-Dokument übernommen: Um dort eine Route zu beschreiben, rufe {3} wie bei deinen eigenen Routen in der Handler-Datei auf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

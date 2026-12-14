@@ -1,0 +1,14 @@
+{
+  "hash": "deea5dcb1a2ef5fd",
+  "source": "The document lists your server routes, including the ones that modules register. Pages aren't included.",
+  "text": "Le document liste vos routes serveur, y compris celles que les modules enregistrent. Les pages ne sont pas incluses.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le document liste vos routes serveur, y compris celles que les modules enregistrent. Les pages ne sont pas incluses."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

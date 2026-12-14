@@ -1,0 +1,14 @@
+{
+  "hash": "aebda3c7f915877d",
+  "source": "Read the query string, validated with a {0}Standard Schema{/0} (such as Zod, Valibot or ArkType) or a validator function.",
+  "text": "Lit la chaîne de requête, validée avec un {0}Standard Schema{/0} (comme Zod, Valibot ou ArkType) ou une fonction de validation.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lit la chaîne de requête, validée avec un {0}Standard Schema{/0} (comme Zod, Valibot ou ArkType) ou une fonction de validation."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

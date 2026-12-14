@@ -1,0 +1,14 @@
+{
+  "hash": "49a4a9692552b8e4",
+  "source": "Other request headers are removed unless you list them in {0}.",
+  "text": "Andere Anfrage-Header werden entfernt, sofern du sie nicht in {0} aufführst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Andere Anfrage-Header werden entfernt, sofern du sie nicht in {0} aufführst."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

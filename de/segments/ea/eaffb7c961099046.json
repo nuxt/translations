@@ -1,0 +1,14 @@
+{
+  "hash": "eaffb7c961099046",
+  "source": "event.context.params._ is the matched part: 'bar/baz'",
+  "text": "event.context.params._ ist der übereinstimmende Teil: 'bar/baz'",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "event.context.params._ ist der übereinstimmende Teil: 'bar/baz'"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5f73d9129acc8f85",
+  "source": "With {0} and {1}, {2} does not crawl or render {3}. It writes only {4}, {5} and {6}, so your static host needs to serve {7} for other routes.",
+  "text": "Avec {0} et {1}, {2} n'explore ni ne rend {3}. Il écrit uniquement {4}, {5} et {6}, donc votre hébergeur statique doit servir {7} pour les autres routes.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0} et {1}, {2} n'explore ni ne rend {3}. Il écrit uniquement {4}, {5} et {6}, donc votre hébergeur statique doit servir {7} pour les autres routes."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

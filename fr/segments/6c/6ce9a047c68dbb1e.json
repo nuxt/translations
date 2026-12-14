@@ -1,0 +1,14 @@
+{
+  "hash": "6ce9a047c68dbb1e",
+  "source": "Whether the route is rendered without any scripts.",
+  "text": "Indique si la route est rendue sans aucun script.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique si la route est rendue sans aucun script."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

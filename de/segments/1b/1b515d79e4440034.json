@@ -1,0 +1,14 @@
+{
+  "hash": "1b515d79e4440034",
+  "source": "Setting {0} replaces the error handler that Nuxt registers. An error that your handlers pass on gets Nitro's default error response, and in development it isn't reported to the browser. With {1} disabled, page errors also go through the error handler, so your handler replaces how the error page is rendered too.",
+  "text": "Wenn du {0} setzt, ersetzt das den Error-Handler, den Nuxt registriert. Ein Fehler, den deine Handler weiterreichen, erhält die Standard-Fehlerantwort von Nitro und wird in der Entwicklung nicht an den Browser gemeldet. Ist {1} deaktiviert, laufen Seitenfehler ebenfalls durch den Error-Handler, sodass dein Handler auch das Rendern der Fehlerseite ersetzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du {0} setzt, ersetzt das den Error-Handler, den Nuxt registriert. Ein Fehler, den deine Handler weiterreichen, erhält die Standard-Fehlerantwort von Nitro und wird in der Entwicklung nicht an den Browser gemeldet. Ist {1} deaktiviert, laufen Seitenfehler ebenfalls durch den Error-Handler, sodass dein Handler auch das Rendern der Fehlerseite ersetzt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

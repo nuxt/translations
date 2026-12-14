@@ -1,0 +1,14 @@
+{
+  "hash": "9eca821f08257846",
+  "source": "Whether a caught value is an HTTP error carrying a status.",
+  "text": "Ob ein abgefangener Wert ein HTTP-Fehler mit einem Status ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ob ein abgefangener Wert ein HTTP-Fehler mit einem Status ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

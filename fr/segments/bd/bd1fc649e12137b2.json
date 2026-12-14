@@ -1,0 +1,14 @@
+{
+  "hash": "bd1fc649e12137b2",
+  "source": "The route rules for a path other than the one being requested.",
+  "text": "Les règles de route pour un chemin autre que celui demandé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les règles de route pour un chemin autre que celui demandé."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

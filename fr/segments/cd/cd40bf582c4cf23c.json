@@ -1,0 +1,14 @@
+{
+  "hash": "cd40bf582c4cf23c",
+  "source": "Keys are file paths relative to {0}, with {1} replaced with {2}. For example, {3} is read with {4}. Use {5} to list the files.",
+  "text": "Les clés sont les chemins des fichiers relatifs à {0}, avec {1} remplacé par {2}. Par exemple, {3} se lit avec {4}. Utilisez {5} pour lister les fichiers.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les clés sont les chemins des fichiers relatifs à {0}, avec {1} remplacé par {2}. Par exemple, {3} se lit avec {4}. Utilisez {5} pour lister les fichiers."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

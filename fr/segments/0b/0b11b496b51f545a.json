@@ -1,0 +1,14 @@
+{
+  "hash": "0b11b496b51f545a",
+  "source": "For example, you can define a custom handler utility that wraps the original handler and performs additional operations before returning the final response:",
+  "text": "Par exemple, vous pouvez définir un utilitaire de handler personnalisé qui enveloppe le handler d'origine et effectue des opérations supplémentaires avant de renvoyer la réponse finale :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par exemple, vous pouvez définir un utilitaire de handler personnalisé qui enveloppe le handler d'origine et effectue des opérations supplémentaires avant de renvoyer la réponse finale :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

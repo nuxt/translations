@@ -1,0 +1,14 @@
+{
+  "hash": "ce92276ad2e49e85",
+  "source": "The options for {0}: the options of {1}, plus the headers to forward from the incoming request.",
+  "text": "Les options de {0} : les options de {1}, plus les en-têtes à transmettre depuis la requête entrante.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les options de {0} : les options de {1}, plus les en-têtes à transmettre depuis la requête entrante."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

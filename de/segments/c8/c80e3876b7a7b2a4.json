@@ -1,0 +1,14 @@
+{
+  "hash": "c80e3876b7a7b2a4",
+  "source": "Each handler accepts the same {0}, {1} and {2} options as {3}, with the handler function itself as {4}. With Nitro v2 ({5}), each handler is mounted on its {6} as a prefix, and {7} and {8} are ignored. {9} does not serve development handlers.",
+  "text": "Jeder Handler akzeptiert dieselben Optionen {0}, {1} und {2} wie {3}, wobei die Handler-Funktion selbst als {4} übergeben wird. Bei Nitro v2 ({5}) wird jeder Handler mit seiner {6} als Präfix eingebunden, und {7} und {8} werden ignoriert. {9} stellt keine Entwicklungs-Handler bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Handler akzeptiert dieselben Optionen {0}, {1} und {2} wie {3}, wobei die Handler-Funktion selbst als {4} übergeben wird. Bei Nitro v2 ({5}) wird jeder Handler mit seiner {6} als Präfix eingebunden, und {7} und {8} werden ignoriert. {9} stellt keine Entwicklungs-Handler bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

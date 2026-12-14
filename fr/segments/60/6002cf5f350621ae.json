@@ -1,0 +1,14 @@
+{
+  "hash": "6002cf5f350621ae",
+  "source": "The {0} hook is declared as shown in {1}.",
+  "text": "Le hook {0} est déclaré comme indiqué dans {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le hook {0} est déclaré comme indiqué dans {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

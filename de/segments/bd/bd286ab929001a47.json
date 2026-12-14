@@ -1,0 +1,14 @@
+{
+  "hash": "bd286ab929001a47",
+  "source": "In server code, import {0} from {1} and throw it from a handler. The error response is sent with the error's {2}, {3} and {4}.",
+  "text": "Importiere im Servercode {0} aus {1} und wirf den Fehler in einem Handler. Die Fehlerantwort wird mit {2}, {3} und {4} des Fehlers gesendet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiere im Servercode {0} aus {1} und wirf den Fehler in einem Handler. Die Fehlerantwort wird mit {2}, {3} und {4} des Fehlers gesendet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

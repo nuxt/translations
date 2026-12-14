@@ -1,0 +1,14 @@
+{
+  "hash": "7f764f96fa53c74f",
+  "source": "With {0}, {1} builds a static client-side app instead, and writes no {2}.",
+  "text": "Mit {0} erzeugt {1} stattdessen eine statische clientseitige App und schreibt kein {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} erzeugt {1} stattdessen eine statische clientseitige App und schreibt kein {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

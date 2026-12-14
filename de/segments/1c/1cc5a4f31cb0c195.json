@@ -1,0 +1,14 @@
+{
+  "hash": "1cc5a4f31cb0c195",
+  "source": "{0} only serves route handlers that modules register with {1} for the {2} server API. It does not serve entries set here, or middleware handlers.",
+  "text": "{0} stellt nur Route-Handler bereit, die Module mit {1} für die Server-API von {2} registrieren. Hier gesetzte Einträge oder middleware-Handler stellt es nicht bereit.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} stellt nur Route-Handler bereit, die Module mit {1} für die Server-API von {2} registrieren. Hier gesetzte Einträge oder middleware-Handler stellt es nicht bereit."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

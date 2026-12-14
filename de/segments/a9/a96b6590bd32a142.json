@@ -1,0 +1,14 @@
+{
+  "hash": "a96b6590bd32a142",
+  "source": "Binary data, such as a {0} or a {1}, sent as the raw response body.",
+  "text": "Binärdaten, etwa einen {0} oder einen {1}, die als roher Antwort-Body gesendet werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Binärdaten, etwa einen {0} oder einen {1}, die als roher Antwort-Body gesendet werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

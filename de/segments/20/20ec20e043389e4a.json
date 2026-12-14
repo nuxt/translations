@@ -1,0 +1,14 @@
+{
+  "hash": "20ec20e043389e4a",
+  "source": "{0} holds the status, status text and headers of the response that the handler's return value is sent with. {1} is a standard {2} object.",
+  "text": "{0} enthält Status, Statustext und Header der Antwort, mit der der Rückgabewert des Handlers gesendet wird. {1} ist ein Standardobjekt vom Typ {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält Status, Statustext und Header der Antwort, mit der der Rückgabewert des Handlers gesendet wird. {1} ist ein Standardobjekt vom Typ {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "939b3c08d66ad931",
+  "source": "A mount point stores every key under a prefix with a driver. Configure mount points with {0}, where each key is a mount point and each value names an {1}unstorage driver{/1} and its options:",
+  "text": "Ein Mount-Punkt speichert jeden Schlüssel mit einem Treiber unter einem Präfix. Konfiguriere Mount-Punkte mit {0}, wobei jeder Schlüssel ein Mount-Punkt ist und jeder Wert einen {1}unstorage-Treiber{/1} und dessen Optionen benennt:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Mount-Punkt speichert jeden Schlüssel mit einem Treiber unter einem Präfix. Konfiguriere Mount-Punkte mit {0}, wobei jeder Schlüssel ein Mount-Punkt ist und jeder Wert einen {1}unstorage-Treiber{/1} und dessen Optionen benennt:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1bf8d3fe205ded93",
+  "source": "Entries are stored in the {0} mount point of server storage.",
+  "text": "Einträge werden im Mount-Punkt {0} des Server-Speichers gespeichert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Einträge werden im Mount-Punkt {0} des Server-Speichers gespeichert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

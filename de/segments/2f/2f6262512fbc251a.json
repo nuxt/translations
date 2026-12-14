@@ -1,0 +1,14 @@
+{
+  "hash": "2f6262512fbc251a",
+  "source": "Middleware should only inspect or extend the request, or throw an error. It should not return anything.",
+  "text": "Middleware sollte die Anfrage nur prüfen oder erweitern oder einen Fehler auslösen. Sie sollte nichts zurückgeben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Middleware sollte die Anfrage nur prüfen oder erweitern oder einen Fehler auslösen. Sie sollte nichts zurückgeben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

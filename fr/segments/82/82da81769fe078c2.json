@@ -1,0 +1,14 @@
+{
+  "hash": "82da81769fe078c2",
+  "source": "{0} accepts a path or a list of paths, which run in order until one returns a response. The handler also receives a third argument with Nitro's {1}, which returns the status, headers and body of Nitro's default error response.",
+  "text": "{0} accepte un chemin ou une liste de chemins, exécutés dans l'ordre jusqu'à ce que l'un d'eux renvoie une réponse. Le gestionnaire reçoit aussi un troisième argument avec le {1} de Nitro, qui renvoie le statut, les en-têtes et le corps de la réponse d'erreur par défaut de Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} accepte un chemin ou une liste de chemins, exécutés dans l'ordre jusqu'à ce que l'un d'eux renvoie une réponse. Le gestionnaire reçoit aussi un troisième argument avec le {1} de Nitro, qui renvoie le statut, les en-têtes et le corps de la réponse d'erreur par défaut de Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

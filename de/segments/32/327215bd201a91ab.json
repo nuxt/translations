@@ -1,0 +1,14 @@
+{
+  "hash": "327215bd201a91ab",
+  "source": "Middleware runs for every request, including requests for pages. To limit it to some paths, check the request path and return early:",
+  "text": "Middleware wird für jede Anfrage ausgeführt, auch für Anfragen nach Seiten. Um sie auf bestimmte Pfade zu beschränken, prüfe den Anfragepfad und beende die Funktion frühzeitig:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Middleware wird für jede Anfrage ausgeführt, auch für Anfragen nach Seiten. Um sie auf bestimmte Pfade zu beschränken, prüfe den Anfragepfad und beende die Funktion frühzeitig:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

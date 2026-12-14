@@ -1,0 +1,14 @@
+{
+  "hash": "91ae575ac1a67971",
+  "source": "Given the example above, the {0} route is accessible at {1}.",
+  "text": "Im obigen Beispiel ist die Route {0} unter {1} erreichbar.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Im obigen Beispiel ist die Route {0} unter {1} erreichbar."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

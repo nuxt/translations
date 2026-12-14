@@ -1,0 +1,14 @@
+{
+  "hash": "e7798ca00701f75a",
+  "source": "A handler must be wrapped in {0} from {1} to receive a {2}. A bare function, or one wrapped by h3's {3}, receives the server runtime's own event instead.",
+  "text": "Ein Handler muss mit {0} aus {1} umschlossen werden, um ein {2} zu erhalten. Eine einfache Funktion oder eine mit h3s {3} umschlossene Funktion erhält stattdessen das eigene Event der Server-Laufzeitumgebung.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Handler muss mit {0} aus {1} umschlossen werden, um ein {2} zu erhalten. Eine einfache Funktion oder eine mit h3s {3} umschlossene Funktion erhält stattdessen das eigene Event der Server-Laufzeitumgebung."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

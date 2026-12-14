@@ -1,0 +1,14 @@
+{
+  "hash": "ca19c6923f2665c3",
+  "source": "Middleware runs in the alphabetical order of the file paths in {0}, including files in subdirectories. Your project's middleware runs before the middleware of the {1}layers{/1} it extends, and middleware registered by modules runs after both.",
+  "text": "Les middleware s'exécutent dans l'ordre alphabétique des chemins de fichiers dans {0}, y compris les fichiers des sous-répertoires. Les middleware de votre projet s'exécutent avant ceux des {1}layers (couches){/1} qu'il étend, et les middleware enregistrés par les modules s'exécutent après les deux.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les middleware s'exécutent dans l'ordre alphabétique des chemins de fichiers dans {0}, y compris les fichiers des sous-répertoires. Les middleware de votre projet s'exécutent avant ceux des {1}layers (couches){/1} qu'il étend, et les middleware enregistrés par les modules s'exécutent après les deux."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "d052d7c31a86ef16",
+  "source": "To send server errors to a logging or monitoring service, register a handler for the Nitro {0} hook in a {1}server plugin{/1}. It doesn't change the response:",
+  "text": "Pour envoyer les erreurs serveur à un service de journalisation ou de surveillance, enregistrez un gestionnaire pour le hook {0} de Nitro dans un {1}plugin serveur{/1}. Cela ne modifie pas la réponse :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour envoyer les erreurs serveur à un service de journalisation ou de surveillance, enregistrez un gestionnaire pour le hook {0} de Nitro dans un {1}plugin serveur{/1}. Cela ne modifie pas la réponse :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

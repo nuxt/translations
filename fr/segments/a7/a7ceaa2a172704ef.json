@@ -1,0 +1,14 @@
+{
+  "hash": "a7ceaa2a172704ef",
+  "source": "With payload extraction enabled (the default), routes with caching, redirect, proxy, headers or CORS rules get a matching rule for their {0} URL. See {1}Payloads of Cached Pages{/1}.",
+  "text": "Lorsque l'extraction du payload (charge utile) est activée (par défaut), les routes avec des règles de cache, de redirection, de proxy, d'en-têtes ou de CORS reçoivent une règle correspondante pour leur URL {0}. Voir {1}Payloads des pages en cache{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque l'extraction du payload (charge utile) est activée (par défaut), les routes avec des règles de cache, de redirection, de proxy, d'en-têtes ou de CORS reçoivent une règle correspondante pour leur URL {0}. Voir {1}Payloads des pages en cache{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

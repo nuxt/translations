@@ -1,0 +1,14 @@
+{
+  "hash": "471365c45cbfd9d1",
+  "source": "The server has its own TypeScript context, with its own auto-imports and types. See {0}TypeScript{/0} for how Nuxt configures it.",
+  "text": "Der Server hat einen eigenen TypeScript-Kontext mit eigenen automatischen Importen und Typen. Wie Nuxt diesen konfiguriert, erfährst du unter {0}TypeScript{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Server hat einen eigenen TypeScript-Kontext mit eigenen automatischen Importen und Typen. Wie Nuxt diesen konfiguriert, erfährst du unter {0}TypeScript{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

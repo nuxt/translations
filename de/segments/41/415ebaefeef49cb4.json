@@ -1,0 +1,14 @@
+{
+  "hash": "415ebaefeef49cb4",
+  "source": "{0} is an object to merge into the session data, or a function called with the current data that returns one.",
+  "text": "{0} ist ein Objekt, das mit den Session-Daten zusammengeführt wird, oder eine Funktion, die mit den aktuellen Daten aufgerufen wird und ein solches Objekt zurückgibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist ein Objekt, das mit den Session-Daten zusammengeführt wird, oder eine Funktion, die mit den aktuellen Daten aufgerufen wird und ein solches Objekt zurückgibt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

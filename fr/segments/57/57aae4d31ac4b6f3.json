@@ -1,0 +1,14 @@
+{
+  "hash": "57aae4d31ac4b6f3",
+  "source": "{0} provides the helpers to read the request, build the response, handle errors and more, under every server builder.",
+  "text": "{0} fournit les helpers pour lire la requête, construire la réponse, gérer les erreurs, et plus encore, sous tous les builders serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} fournit les helpers pour lire la requête, construire la réponse, gérer les erreurs, et plus encore, sous tous les builders serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

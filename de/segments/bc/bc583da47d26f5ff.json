@@ -1,0 +1,14 @@
+{
+  "hash": "bc583da47d26f5ff",
+  "source": "{0} KV storage is part of Nitro. On {1} (Nitro v2), it is called server storage and uses the {2}Nitro v2 names{/2}. {3} doesn't serve the {4} directory, so KV storage isn't available there.",
+  "text": "{0} Der KV-Storage ist Teil von Nitro. Auf {1} (Nitro v2) heißt er Server-Storage und verwendet die {2}Namen von Nitro v2{/2}. {3} liefert das Verzeichnis {4} nicht aus, daher ist der KV-Storage dort nicht verfügbar.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} Der KV-Storage ist Teil von Nitro. Auf {1} (Nitro v2) heißt er Server-Storage und verwendet die {2}Namen von Nitro v2{/2}. {3} liefert das Verzeichnis {4} nicht aus, daher ist der KV-Storage dort nicht verfügbar."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

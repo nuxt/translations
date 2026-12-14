@@ -1,0 +1,14 @@
+{
+  "hash": "9b7f142527cf6de6",
+  "source": "A bare function, or one wrapped by h3's own {0}, receives the server runtime's event instead, which on Nitro v2 is not a {1}.",
+  "text": "Eine einfache Funktion oder eine, die von h3s eigenem {0} umschlossen ist, erhält stattdessen das Event der Server-Laufzeitumgebung, das bei Nitro v2 kein {1} ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine einfache Funktion oder eine, die von h3s eigenem {0} umschlossen ist, erhält stattdessen das Event der Server-Laufzeitumgebung, das bei Nitro v2 kein {1} ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

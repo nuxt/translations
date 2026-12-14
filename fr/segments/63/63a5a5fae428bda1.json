@@ -1,0 +1,15 @@
+{
+  "hash": "63a5a5fae428bda1",
+  "source": "**See**: {0}Nitro guide{/0}",
+  "text": "**Voir** : {0}guide Nitro{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "957d93e973c6835f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Voir** : {0}guide Nitro{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "560f515530254230",
+  "source": "Nuxt registers each file in {0} as a Nitro plugin. Plugins extend Nitro's runtime behavior: they run once when the server starts, and can register hooks that run for every request, on errors, and when the server shuts down.",
+  "text": "Nuxt enregistre chaque fichier de {0} comme un plugin Nitro. Les plugins étendent le comportement d'exécution de Nitro : ils s'exécutent une seule fois au démarrage du serveur et peuvent enregistrer des hooks qui s'exécutent pour chaque requête, en cas d'erreur et lors de l'arrêt du serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt enregistre chaque fichier de {0} comme un plugin Nitro. Les plugins étendent le comportement d'exécution de Nitro : ils s'exécutent une seule fois au démarrage du serveur et peuvent enregistrer des hooks qui s'exécutent pour chaque requête, en cas d'erreur et lors de l'arrêt du serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

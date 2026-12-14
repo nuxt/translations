@@ -1,0 +1,14 @@
+{
+  "hash": "1c68b3219e6bc7a2",
+  "source": "Send the cookie over HTTPS only.",
+  "text": "Envoie le cookie uniquement via HTTPS.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Envoie le cookie uniquement via HTTPS."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c21c7308bbfa3874",
+  "source": "Describe your server routes with defineRouteMeta, and generate an OpenAPI document with Nitro.",
+  "text": "Beschreibe deine Server-Routen mit defineRouteMeta und erzeuge mit Nitro ein OpenAPI-Dokument.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Beschreibe deine Server-Routen mit defineRouteMeta und erzeuge mit Nitro ein OpenAPI-Dokument."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

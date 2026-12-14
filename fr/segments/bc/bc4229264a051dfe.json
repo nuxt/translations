@@ -1,0 +1,14 @@
+{
+  "hash": "bc4229264a051dfe",
+  "source": "With a Nitro server builder, {0} changes the {1} prefix.",
+  "text": "Avec un builder de serveur Nitro, {0} modifie le préfixe {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec un builder de serveur Nitro, {0} modifie le préfixe {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

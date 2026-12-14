@@ -1,0 +1,14 @@
+{
+  "hash": "857351ab0ed61c20",
+  "source": "{0}: Specifies whether to use lazy loading to import the handler.",
+  "text": "{0}: Gibt an, ob der Handler mit verzögertem Laden importiert werden soll.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: Gibt an, ob der Handler mit verzögertem Laden importiert werden soll."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

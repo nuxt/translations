@@ -1,0 +1,14 @@
+{
+  "hash": "9148ef930b803c4c",
+  "source": "Merge data into the session and reseal it.",
+  "text": "Führt Daten mit der Session zusammen und versiegelt sie erneut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Führt Daten mit der Session zusammen und versiegelt sie erneut."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "6536d01219d4ec91",
+  "source": "This uses the h3 v2 router that Nitro v3 is built on, so it only runs on the default server builder.",
+  "text": "Dies nutzt den h3-v2-Router, auf dem Nitro v3 basiert, und läuft daher nur mit dem Standard-Server-Builder.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dies nutzt den h3-v2-Router, auf dem Nitro v3 basiert, und läuft daher nur mit dem Standard-Server-Builder."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

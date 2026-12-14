@@ -1,0 +1,14 @@
+{
+  "hash": "c888f1771c2b1e71",
+  "source": "A handler's return value is the response body (see {0}Return Values{/0}). The status and headers sent with it are set on {1}.",
+  "text": "La valeur de retour d'un gestionnaire est le corps de la réponse (voir {0}Valeurs de retour{/0}). Le statut et les en-têtes envoyés avec celle-ci sont définis sur {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La valeur de retour d'un gestionnaire est le corps de la réponse (voir {0}Valeurs de retour{/0}). Le statut et les en-têtes envoyés avec celle-ci sont définis sur {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

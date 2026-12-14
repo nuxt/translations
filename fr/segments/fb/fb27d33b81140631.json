@@ -1,0 +1,14 @@
+{
+  "hash": "fb27d33b81140631",
+  "source": "The {0} and {1} {2}route rules{/2} cache every response that matches a pattern. On a page route, they cache the HTML that the Vue app renders:",
+  "text": "Les {2}règles de route{/2} {0} et {1} mettent en cache chaque réponse qui correspond à un motif. Sur une route de page, elles mettent en cache le HTML rendu par l'application Vue :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les {2}règles de route{/2} {0} et {1} mettent en cache chaque réponse qui correspond à un motif. Sur une route de page, elles mettent en cache le HTML rendu par l'application Vue :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

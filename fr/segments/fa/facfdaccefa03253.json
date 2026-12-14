@@ -1,0 +1,14 @@
+{
+  "hash": "facfdaccefa03253",
+  "source": "Mounting a {0} mount point in {1} selects the {2} driver automatically:",
+  "text": "Monter un point de montage {0} dans {1} sélectionne automatiquement le driver {2} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Monter un point de montage {0} dans {1} sélectionne automatiquement le driver {2} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

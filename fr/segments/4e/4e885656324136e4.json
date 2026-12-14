@@ -1,0 +1,14 @@
+{
+  "hash": "4e885656324136e4",
+  "source": "To run tasks on a schedule, map {0}cron expressions{/0} to task names in {1}:",
+  "text": "Pour exécuter des tâches selon une planification, associez des {0}expressions cron{/0} à des noms de tâches dans {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour exécuter des tâches selon une planification, associez des {0}expressions cron{/0} à des noms de tâches dans {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

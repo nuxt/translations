@@ -1,0 +1,14 @@
+{
+  "hash": "0b6ff56eb6976cd9",
+  "source": "A directory name in parentheses groups files without adding a path segment:",
+  "text": "Ein Verzeichnisname in Klammern gruppiert Dateien, ohne ein Pfadsegment hinzuzufügen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Verzeichnisname in Klammern gruppiert Dateien, ohne ein Pfadsegment hinzuzufügen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

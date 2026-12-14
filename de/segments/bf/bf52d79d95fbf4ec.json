@@ -1,0 +1,14 @@
+{
+  "hash": "bf52d79d95fbf4ec",
+  "source": "Plugins run in the alphabetical order of their file paths in {0}, including files in subdirectories.",
+  "text": "Plugins werden in alphabetischer Reihenfolge ihrer Dateipfade in {0} ausgeführt, einschließlich der Dateien in Unterverzeichnissen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Plugins werden in alphabetischer Reihenfolge ihrer Dateipfade in {0} ausgeführt, einschließlich der Dateien in Unterverzeichnissen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

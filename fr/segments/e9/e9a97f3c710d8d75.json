@@ -1,0 +1,14 @@
+{
+  "hash": "e9a97f3c710d8d75",
+  "source": "{0} is sent as an empty body, not as JSON. Under {1}, it responds with {2} unless another status is set.",
+  "text": "{0} est envoyé comme un corps vide, et non comme du JSON. Avec {1}, il répond par {2} sauf si un autre statut est défini.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est envoyé comme un corps vide, et non comme du JSON. Avec {1}, il répond par {2} sauf si un autre statut est défini."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "625be9cb7d3dd73f",
+  "source": "{0} is not among the server auto-imports that {1} enables. Import it from {2}.",
+  "text": "{0} gehört nicht zu den automatischen Importen auf dem Server, die {1} aktiviert. Importiere es aus {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} gehört nicht zu den automatischen Importen auf dem Server, die {1} aktiviert. Importiere es aus {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

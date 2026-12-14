@@ -1,0 +1,14 @@
+{
+  "hash": "65674c5c26f359d3",
+  "source": "A renderer plugin, as a module registers it with {0}. Every renderer calls it once, before it renders, with a {1}. It runs under any server builder.",
+  "text": "Ein Renderer-Plugin, wie ein Modul es mit {0} registriert. Jeder Renderer ruft es einmal vor dem Rendern mit {1} auf. Es läuft unter jedem Server-Builder.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Renderer-Plugin, wie ein Modul es mit {0} registriert. Jeder Renderer ruft es einmal vor dem Rendern mit {1} auf. Es läuft unter jedem Server-Builder."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "fc2d006e18b29020",
+  "source": "Do not use {0} or {1} route rules for endpoints that need the checks your middleware performs, such as authorization.",
+  "text": "Verwende die Routenregeln {0} oder {1} nicht für Endpunkte, die die Prüfungen deiner Middleware benötigen, etwa die Autorisierung.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende die Routenregeln {0} oder {1} nicht für Endpunkte, die die Prüfungen deiner Middleware benötigen, etwa die Autorisierung."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

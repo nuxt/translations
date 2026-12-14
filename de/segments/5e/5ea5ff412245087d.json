@@ -1,0 +1,14 @@
+{
+  "hash": "5ea5ff412245087d",
+  "source": "The options under {0} are written into the server build when you build your app. To pass credentials or other values at runtime, mount the driver in a server plugin instead.",
+  "text": "Die Optionen unter {0} werden beim Erzeugen deiner App in den Server-Build geschrieben. Um Zugangsdaten oder andere Werte zur Laufzeit zu übergeben, mounte den Treiber stattdessen in einem Server-Plugin.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Optionen unter {0} werden beim Erzeugen deiner App in den Server-Build geschrieben. Um Zugangsdaten oder andere Werte zur Laufzeit zu übergeben, mounte den Treiber stattdessen in einem Server-Plugin."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

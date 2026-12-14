@@ -1,0 +1,14 @@
+{
+  "hash": "428aecf92f8a00b4",
+  "source": "{0} is a standard {1} object. Set, append, read or delete response headers on it directly:",
+  "text": "{0} ist ein standardmäßiges {1}-Objekt. Du kannst Antwort-Header direkt darauf setzen, anhängen, lesen oder löschen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist ein standardmäßiges {1}-Objekt. Du kannst Antwort-Header direkt darauf setzen, anhängen, lesen oder löschen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

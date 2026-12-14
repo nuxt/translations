@@ -1,0 +1,14 @@
+{
+  "hash": "c4ccfd2cade1a332",
+  "source": "For a preflight request (an {0} request with {1} and {2} headers), an empty {3} to return from the handler, with the preflight headers set on {4}. For any other request, {5}, with the CORS headers set on {6}, so the handler continues.",
+  "text": "Pour une requête preflight (une requête {0} avec les en-têtes {1} et {2}), un {3} vide à retourner depuis le gestionnaire, avec les en-têtes preflight définis sur {4}. Pour toute autre requête, {5}, avec les en-têtes CORS définis sur {6}, de sorte que le gestionnaire continue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour une requête preflight (une requête {0} avec les en-têtes {1} et {2}), un {3} vide à retourner depuis le gestionnaire, avec les en-têtes preflight définis sur {4}. Pour toute autre requête, {5}, avec les en-têtes CORS définis sur {6}, de sorte que le gestionnaire continue."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

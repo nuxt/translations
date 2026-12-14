@@ -1,0 +1,14 @@
+{
+  "hash": "7cc68bfcc5ad7fe6",
+  "source": "{0}: called when the server shuts down",
+  "text": "{0} : appelé lorsque le serveur s'arrête",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : appelé lorsque le serveur s'arrête"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

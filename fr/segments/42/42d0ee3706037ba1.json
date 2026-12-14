@@ -1,0 +1,14 @@
+{
+  "hash": "42d0ee3706037ba1",
+  "source": "On Nitro v3, a cached function exposes {0}, which removes the entry for the given arguments, and {1}, which marks it as stale.",
+  "text": "Avec Nitro v3, une fonction mise en cache expose {0}, qui supprime l'entrée correspondant aux arguments donnés, et {1}, qui la marque comme périmée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v3, une fonction mise en cache expose {0}, qui supprime l'entrée correspondant aux arguments donnés, et {1}, qui la marque comme périmée."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

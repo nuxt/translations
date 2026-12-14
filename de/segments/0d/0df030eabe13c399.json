@@ -1,0 +1,14 @@
+{
+  "hash": "0df030eabe13c399",
+  "source": "One dynamic segment matched for the request, or {0} when the route has none of that name. It takes the same {1} option as {2}.",
+  "text": "Ein für die Anfrage gematchtes dynamisches Segment oder {0}, wenn die Route keines mit diesem Namen hat. Es akzeptiert dieselbe Option {1} wie {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein für die Anfrage gematchtes dynamisches Segment oder {0}, wenn die Route keines mit diesem Namen hat. Es akzeptiert dieselbe Option {1} wie {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

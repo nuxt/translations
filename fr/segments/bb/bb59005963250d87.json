@@ -1,0 +1,14 @@
+{
+  "hash": "bb59005963250d87",
+  "source": "Nitro v2 also has no {0} hook. It calls {1} before the response is sent and {2} after, both with the event first and then an object holding the response {3}. {4} can receive {5} instead of that object, such as when a handler has already sent the response itself, so check it before reading {6}.",
+  "text": "Nitro v2 n'a pas non plus de hook {0}. Il appelle {1} avant l'envoi de la réponse et {2} après, tous deux avec l'événement en premier, puis un objet contenant la réponse {3}. {4} peut recevoir {5} à la place de cet objet, par exemple lorsqu'un gestionnaire a déjà envoyé la réponse lui-même ; vérifiez-le donc avant de lire {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro v2 n'a pas non plus de hook {0}. Il appelle {1} avant l'envoi de la réponse et {2} après, tous deux avec l'événement en premier, puis un objet contenant la réponse {3}. {4} peut recevoir {5} à la place de cet objet, par exemple lorsqu'un gestionnaire a déjà envoyé la réponse lui-même ; vérifiez-le donc avant de lire {6}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "890b41a3ff91ff45",
+  "source": "Instead of passing non-serializable objects or functions into your application from your {0}, you can place this code in a Nuxt plugin or in server middleware.",
+  "text": "Au lieu de transmettre des objets ou des fonctions non sérialisables à votre application depuis votre {0}, vous pouvez placer ce code dans un plugin Nuxt ou dans un middleware serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2098769aa98490af",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Au lieu de transmettre des objets ou des fonctions non sérialisables à votre application depuis votre {0}, vous pouvez placer ce code dans un plugin Nuxt ou dans un middleware serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

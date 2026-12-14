@@ -1,0 +1,14 @@
+{
+  "hash": "1e81301dba15a7c0",
+  "source": "A server route that runs a task can be called by anyone who can reach it. Check that the request is authorized before calling {0}.",
+  "text": "Eine Server-Route, die einen Task ausführt, kann von allen aufgerufen werden, die sie erreichen können. Prüfe vor dem Aufruf von {0}, ob die Anfrage autorisiert ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Server-Route, die einen Task ausführt, kann von allen aufgerufen werden, die sie erreichen können. Prüfe vor dem Aufruf von {0}, ob die Anfrage autorisiert ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

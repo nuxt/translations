@@ -1,0 +1,14 @@
+{
+  "hash": "cb9f6b9a62754c39",
+  "source": "A handler sends its response with the h3 v1 utilities, such as {0}, rather than returning a {1}. The next handler runs if the event hasn't been handled.",
+  "text": "Un gestionnaire envoie sa réponse avec les utilitaires h3 v1, comme {0}, plutôt que de renvoyer une {1}. Le gestionnaire suivant s'exécute si l'événement n'a pas été traité.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un gestionnaire envoie sa réponse avec les utilitaires h3 v1, comme {0}, plutôt que de renvoyer une {1}. Le gestionnaire suivant s'exécute si l'événement n'a pas été traité."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

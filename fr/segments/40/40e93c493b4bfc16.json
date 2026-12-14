@@ -1,0 +1,14 @@
+{
+  "hash": "40e93c493b4bfc16",
+  "source": "Nuxt creates the Nitro instance from your Nuxt configuration. The options below are set by Nuxt, so set them through the Nuxt option rather than under {0}.",
+  "text": "Nuxt crée l'instance Nitro à partir de votre configuration Nuxt. Les options ci-dessous sont définies par Nuxt ; définissez-les donc via l'option Nuxt plutôt que sous {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt crée l'instance Nitro à partir de votre configuration Nuxt. Les options ci-dessous sont définies par Nuxt ; définissez-les donc via l'option Nuxt plutôt que sous {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

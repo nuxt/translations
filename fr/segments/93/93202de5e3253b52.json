@@ -1,0 +1,14 @@
+{
+  "hash": "93202de5e3253b52",
+  "source": "By default, entries are stored in memory: they are lost when the server restarts and aren't shared between server instances. Set {0} to store them elsewhere:",
+  "text": "Par défaut, les entrées sont stockées en mémoire : elles sont perdues au redémarrage du serveur et ne sont pas partagées entre les instances du serveur. Définissez {0} pour les stocker ailleurs :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Par défaut, les entrées sont stockées en mémoire : elles sont perdues au redémarrage du serveur et ne sont pas partagées entre les instances du serveur. Définissez {0} pour les stocker ailleurs :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

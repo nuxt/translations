@@ -1,0 +1,14 @@
+{
+  "hash": "5a0bd65249fb884c",
+  "source": "A handler can also return a {0} of any of these, so it can be {1}.",
+  "text": "Ein Handler kann auch ein {0} mit einem dieser Werte zurückgeben, sodass er {1} sein kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Handler kann auch ein {0} mit einem dieser Werte zurückgeben, sodass er {1} sein kann."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "78f2bc59231d5749",
+  "source": "Expire a cookie on the response.",
+  "text": "Lässt ein Cookie in der Antwort ablaufen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lässt ein Cookie in der Antwort ablaufen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

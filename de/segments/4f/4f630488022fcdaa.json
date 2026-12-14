@@ -1,0 +1,14 @@
+{
+  "hash": "4f630488022fcdaa",
+  "source": "The forwarded headers {0}, {1} and {2} may trust.",
+  "text": "Die Forwarded-Header {0}, {1} und {2}, denen vertraut werden darf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Forwarded-Header {0}, {1} und {2}, denen vertraut werden darf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

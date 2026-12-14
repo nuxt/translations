@@ -1,0 +1,14 @@
+{
+  "hash": "ea6ea8ac348b629f",
+  "source": "The {0}runtime config{/0}, including the private keys only the server can read.",
+  "text": "Die {0}Laufzeitkonfiguration{/0}, einschließlich der privaten Schlüssel, die nur der Server lesen kann.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0}Laufzeitkonfiguration{/0}, einschließlich der privaten Schlüssel, die nur der Server lesen kann."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

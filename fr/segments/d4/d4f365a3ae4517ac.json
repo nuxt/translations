@@ -1,0 +1,14 @@
+{
+  "hash": "d4f365a3ae4517ac",
+  "source": "The incoming request, with its {0}, {1} and body.",
+  "text": "La requête entrante, avec ses {0}, ses {1} et son corps.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La requête entrante, avec ses {0}, ses {1} et son corps."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

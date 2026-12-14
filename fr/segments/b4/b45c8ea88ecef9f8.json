@@ -1,0 +1,14 @@
+{
+  "hash": "b45c8ea88ecef9f8",
+  "source": "The route rules that apply to the request. A server builder without a route rule matcher resolves none, so treat every rule as optional.",
+  "text": "Les règles de route qui s'appliquent à la requête. Un server builder sans résolveur de règles de route n'en résout aucune : considérez donc chaque règle comme facultative.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les règles de route qui s'appliquent à la requête. Un server builder sans résolveur de règles de route n'en résout aucune : considérez donc chaque règle comme facultative."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

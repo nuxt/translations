@@ -1,0 +1,14 @@
+{
+  "hash": "5370a4907215fde6",
+  "source": "set with the NUXT_MAINTENANCE environment variable",
+  "text": "wird über die Umgebungsvariable NUXT_MAINTENANCE gesetzt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "wird über die Umgebungsvariable NUXT_MAINTENANCE gesetzt"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

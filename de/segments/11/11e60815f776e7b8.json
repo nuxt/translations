@@ -1,0 +1,14 @@
+{
+  "hash": "11e60815f776e7b8",
+  "source": "If set to {0}, the type will be added to the shared context, which covers the {1} directory.",
+  "text": "Wenn der Wert auf {0} gesetzt ist, wird der Typ zum gemeinsamen Kontext hinzugefügt, der das Verzeichnis {1} abdeckt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn der Wert auf {0} gesetzt ist, wird der Typ zum gemeinsamen Kontext hinzugefügt, der das Verzeichnis {1} abdeckt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

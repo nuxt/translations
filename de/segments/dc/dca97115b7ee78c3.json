@@ -1,0 +1,14 @@
+{
+  "hash": "dca97115b7ee78c3",
+  "source": "Nitro reads the metadata from the source file when it builds your server, without running the file. Pass an object literal with literal values: variables, function calls, template literals and negative numbers such as {0} are left out. The path parameters of the route are added to the operation automatically. Parameters you set in {1} are added to them, and replace an inferred parameter with the same name and location.",
+  "text": "Nitro liest die Metadaten aus der Quelldatei, wenn es deinen Server erzeugt, ohne die Datei auszuführen. Übergib ein Objektliteral mit literalen Werten: Variablen, Funktionsaufrufe, Template-Literale und negative Zahlen wie {0} werden ausgelassen. Die Pfadparameter der Route werden der Operation automatisch hinzugefügt. Parameter, die du in {1} setzt, werden ergänzt und ersetzen einen abgeleiteten Parameter mit demselben Namen und demselben Ort.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro liest die Metadaten aus der Quelldatei, wenn es deinen Server erzeugt, ohne die Datei auszuführen. Übergib ein Objektliteral mit literalen Werten: Variablen, Funktionsaufrufe, Template-Literale und negative Zahlen wie {0} werden ausgelassen. Die Pfadparameter der Route werden der Operation automatisch hinzugefügt. Parameter, die du in {1} setzt, werden ergänzt und ersetzen einen abgeleiteten Parameter mit demselben Namen und demselben Ort."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

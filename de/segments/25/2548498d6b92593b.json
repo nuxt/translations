@@ -1,0 +1,14 @@
+{
+  "hash": "2548498d6b92593b",
+  "source": "The methods a preflight allows. With {0}, {1} reflects the requested method.",
+  "text": "Die Methoden, die ein Preflight erlaubt. Mit {0} übernimmt {1} die angefragte Methode.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Methoden, die ein Preflight erlaubt. Mit {0} übernimmt {1} die angefragte Methode."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4f630488022fcdaa",
+  "source": "The forwarded headers {0}, {1} and {2} may trust.",
+  "text": "Les en-têtes de transfert auxquels {0}, {1} et {2} peuvent se fier.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes de transfert auxquels {0}, {1} et {2} peuvent se fier."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

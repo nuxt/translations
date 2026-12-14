@@ -1,0 +1,14 @@
+{
+  "hash": "ebcc9cd3ec45ef3e",
+  "source": "You can also import a utility explicitly, with the {0}{1} alias{/0}:",
+  "text": "Du kannst eine Hilfsfunktion auch explizit mit dem {0}Alias {1}{/0} importieren:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst eine Hilfsfunktion auch explizit mit dem {0}Alias {1}{/0} importieren:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

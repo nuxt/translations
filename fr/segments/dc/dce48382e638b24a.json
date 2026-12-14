@@ -1,0 +1,14 @@
+{
+  "hash": "dce48382e638b24a",
+  "source": "Server middleware doesn't run for the upgrade request.",
+  "text": "Le middleware serveur ne s'exécute pas pour la requête de mise à niveau.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le middleware serveur ne s'exécute pas pour la requête de mise à niveau."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

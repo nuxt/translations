@@ -1,0 +1,14 @@
+{
+  "hash": "ec70c655760d3d16",
+  "source": "With {0}, the first entry of the {1} header is returned when it is {2} or {3}.",
+  "text": "Avec {0}, la première entrée de l'en-tête {1} est renvoyée lorsqu'elle vaut {2} ou {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0}, la première entrée de l'en-tête {1} est renvoyée lorsqu'elle vaut {2} ou {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

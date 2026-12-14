@@ -1,0 +1,14 @@
+{
+  "hash": "d5802c35870a398e",
+  "source": "{0}: the cookie value, encoded with {1} unless {2} is set.",
+  "text": "{0} : la valeur du cookie, encodée avec {1} sauf si {2} est défini.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : la valeur du cookie, encodée avec {1} sauf si {2} est défini."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

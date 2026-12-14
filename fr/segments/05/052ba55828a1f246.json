@@ -1,0 +1,14 @@
+{
+  "hash": "052ba55828a1f246",
+  "source": "{0} Caching is part of Nitro. On {1} (Nitro v2), the helpers have {2}other names and defaults{/2}. {3} doesn't serve the {4} directory, and doesn't apply the {5}, {6} and {7} route rules.",
+  "text": "{0} La mise en cache fait partie de Nitro. Sur {1} (Nitro v2), les helpers ont {2}d'autres noms et valeurs par défaut{/2}. {3} ne sert pas le répertoire {4} et n'applique pas les règles de route {5}, {6} et {7}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} La mise en cache fait partie de Nitro. Sur {1} (Nitro v2), les helpers ont {2}d'autres noms et valeurs par défaut{/2}. {3} ne sert pas le répertoire {4} et n'applique pas les règles de route {5}, {6} et {7}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

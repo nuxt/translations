@@ -1,0 +1,14 @@
+{
+  "hash": "2589da30bb3ab3f9",
+  "source": "Read one cookie sent with the request, or {0} when it was not sent.",
+  "text": "Lisez un cookie envoyé avec la requête, ou {0} s'il n'a pas été envoyé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lisez un cookie envoyé avec la requête, ou {0} s'il n'a pas été envoyé."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

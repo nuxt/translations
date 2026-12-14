@@ -1,0 +1,14 @@
+{
+  "hash": "15e5f8e29cd1fe70",
+  "source": "Whether the response may be shared with credentials. Requires an {0} other than {1}.",
+  "text": "Indique si la réponse peut être partagée avec des identifiants. Nécessite une {0} autre que {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique si la réponse peut être partagée avec des identifiants. Nécessite une {0} autre que {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "6130c0823ec33707",
+  "source": "Suffix a file name with {0}, {1} or {2} to register the route only in that environment:",
+  "text": "Ajoutez à un nom de fichier le suffixe {0}, {1} ou {2} pour n'enregistrer la route que dans cet environnement :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ajoutez à un nom de fichier le suffixe {0}, {1} ou {2} pour n'enregistrer la route que dans cet environnement :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8204ac897c5d0f3e",
+  "source": "{0} provides the utilities for reading the request and shaping the response, such as {1}, {2}, {3} and {4}. They work under every server builder, so your server code isn't tied to a particular h3 or Nitro version.",
+  "text": "{0} stellt die Hilfsfunktionen zum Lesen der Anfrage und zum Gestalten der Antwort bereit, zum Beispiel {1}, {2}, {3} und {4}. Sie funktionieren mit jedem Server-Builder, sodass dein Servercode nicht an eine bestimmte Version von h3 oder Nitro gebunden ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} stellt die Hilfsfunktionen zum Lesen der Anfrage und zum Gestalten der Antwort bereit, zum Beispiel {1}, {2}, {3} und {4}. Sie funktionieren mit jedem Server-Builder, sodass dein Servercode nicht an eine bestimmte Version von h3 oder Nitro gebunden ist."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

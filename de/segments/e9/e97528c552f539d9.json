@@ -1,0 +1,14 @@
+{
+  "hash": "e97528c552f539d9",
+  "source": "Server plugins are a Nitro feature: {0} does not run them.",
+  "text": "Server-Plugins sind ein Nitro-Feature: {0} führt sie nicht aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Plugins sind ein Nitro-Feature: {0} führt sie nicht aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

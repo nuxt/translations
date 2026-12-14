@@ -1,0 +1,14 @@
+{
+  "hash": "dea18323ca3179a8",
+  "source": "To respond with an error, throw one created with {0} from {1}.",
+  "text": "Pour répondre par une erreur, lancez une erreur créée avec {0} depuis {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour répondre par une erreur, lancez une erreur créée avec {0} depuis {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

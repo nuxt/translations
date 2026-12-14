@@ -1,0 +1,15 @@
+{
+  "hash": "e0bbacfe70677ca0",
+  "source": "**{0}Server plugins{/0}.** {1} comes from {2}. A module that only registers render hooks can register a {3}renderer plugin{/3} instead, which runs under any server builder. Inside a plugin, {4} from {5} registers the renderer hooks (including {6}) and those declared on {7}; Nitro's own hooks, such as {8}, {9} and {10}, come from {11} in {12}.",
+  "text": "**{0}Plugins serveur{/0}.** {1} provient de {2}. Un module qui ne fait qu'enregistrer des hooks de rendu peut enregistrer à la place un {3}plugin de rendu{/3}, qui s'exécute avec n'importe quel builder serveur. Dans un plugin, {4} depuis {5} enregistre les hooks du moteur de rendu (dont {6}) et ceux déclarés sur {7} ; les hooks propres à Nitro, comme {8}, {9} et {10}, proviennent de {11} dans {12}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "7bc4c8436e2e539c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0}Plugins serveur{/0}.** {1} provient de {2}. Un module qui ne fait qu'enregistrer des hooks de rendu peut enregistrer à la place un {3}plugin de rendu{/3}, qui s'exécute avec n'importe quel builder serveur. Dans un plugin, {4} depuis {5} enregistre les hooks du moteur de rendu (dont {6}) et ceux déclarés sur {7} ; les hooks propres à Nitro, comme {8}, {9} et {10}, proviennent de {11} dans {12}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

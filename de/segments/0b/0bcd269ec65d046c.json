@@ -1,0 +1,14 @@
+{
+  "hash": "0bcd269ec65d046c",
+  "source": "In addition, any changes to the source files covered by the hash (within {0} and {1}, apart from {2} and {3}) will trigger a rebuild of the Vue client/server bundle. When Nuxt runs on Nitro, Nitro still builds on a cache hit, to prerender and to emit the server output.",
+  "text": "Außerdem löst jede Änderung an den Quelldateien, die vom Hash erfasst werden (in {0} und {1}, außer {2} und {3}), eine neue Erzeugung des Vue-Client-/Server-Bundles aus. Wenn Nuxt auf Nitro läuft, erzeugt Nitro auch bei einem Cache-Treffer weiterhin einen Build, um das Vorab-Rendering durchzuführen und die Server-Ausgabe zu erzeugen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Außerdem löst jede Änderung an den Quelldateien, die vom Hash erfasst werden (in {0} und {1}, außer {2} und {3}), eine neue Erzeugung des Vue-Client-/Server-Bundles aus. Wenn Nuxt auf Nitro läuft, erzeugt Nitro auch bei einem Cache-Treffer weiterhin einen Build, um das Vorab-Rendering durchzuführen und die Server-Ausgabe zu erzeugen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

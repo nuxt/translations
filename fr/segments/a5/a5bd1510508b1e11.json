@@ -1,0 +1,14 @@
+{
+  "hash": "a5bd1510508b1e11",
+  "source": "When the request has no session cookie, or its cookie cannot be unsealed, a new empty session is created and sealed into the response. The session is unsealed once per request, so it may be read from as many places as you like.",
+  "text": "Lorsque la requête n'a pas de cookie de session, ou que son cookie ne peut pas être descellé, une nouvelle session vide est créée et scellée dans la réponse. La session est descellée une seule fois par requête, elle peut donc être lue depuis autant d'endroits que vous le souhaitez.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque la requête n'a pas de cookie de session, ou que son cookie ne peut pas être descellé, une nouvelle session vide est créée et scellée dans la réponse. La session est descellée une seule fois par requête, elle peut donc être lue depuis autant d'endroits que vous le souhaitez."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

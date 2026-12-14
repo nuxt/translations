@@ -1,0 +1,14 @@
+{
+  "hash": "949cc9ac4c6e709f",
+  "source": "Discard the session and expire its cookie.",
+  "text": "Abandonnez la session et faites expirer son cookie.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Abandonnez la session et faites expirer son cookie."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

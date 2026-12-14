@@ -1,0 +1,14 @@
+{
+  "hash": "e244a4503fe17fff",
+  "source": "With the Vite app builder, Nitro v3 is built as a Vite environment, in the same Vite build as your app, and {0} is ignored with a warning.",
+  "text": "Avec le builder d'application Vite, Nitro v3 est construit comme un environnement Vite, dans le même build Vite que votre application, et {0} est ignoré avec un avertissement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec le builder d'application Vite, Nitro v3 est construit comme un environnement Vite, dans le même build Vite que votre application, et {0} est ignoré avec un avertissement."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

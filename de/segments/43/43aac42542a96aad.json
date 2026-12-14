@@ -1,0 +1,14 @@
+{
+  "hash": "43aac42542a96aad",
+  "source": "A message on its own creates an error with a {0} status. Without a {1}, the error takes the message of its {2}, then its {3}.",
+  "text": "Eine einzelne Nachricht erzeugt einen Fehler mit dem Status {0}. Ohne {1} übernimmt der Fehler die Nachricht seines {2}, danach die seines {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine einzelne Nachricht erzeugt einen Fehler mit dem Status {0}. Ohne {1} übernimmt der Fehler die Nachricht seines {2}, danach die seines {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

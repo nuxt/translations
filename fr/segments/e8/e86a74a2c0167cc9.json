@@ -1,0 +1,14 @@
+{
+  "hash": "e86a74a2c0167cc9",
+  "source": "Every request header, keyed by lowercased name.",
+  "text": "Tous les en-têtes de la requête, indexés par leur nom en minuscules.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Tous les en-têtes de la requête, indexés par leur nom en minuscules."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

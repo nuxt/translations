@@ -1,0 +1,14 @@
+{
+  "hash": "b7012e2e21481bce",
+  "source": "{0} joins a topic, and {1} sends a message to every other peer subscribed to it.",
+  "text": "{0} rejoint un topic, et {1} envoie un message à tous les autres peers abonnés à ce topic.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} rejoint un topic, et {1} envoie un message à tous les autres peers abonnés à ce topic."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

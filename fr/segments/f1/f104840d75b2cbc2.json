@@ -1,0 +1,14 @@
+{
+  "hash": "f104840d75b2cbc2",
+  "source": "Do not rely on matching paths in middleware for authorization. The path a request arrives with can differ from the route it reaches, such as a request that Nuxt dispatches internally without the base URL. Check access in the handlers that need it instead, for example with a helper in {0}:",
+  "text": "Ne vous fiez pas à la correspondance des chemins dans un middleware pour l'autorisation. Le chemin avec lequel une requête arrive peut différer de la route qu'elle atteint, comme pour une requête que Nuxt distribue en interne sans l'URL de base. Vérifiez plutôt l'accès dans les handlers qui en ont besoin, par exemple avec un helper dans {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ne vous fiez pas à la correspondance des chemins dans un middleware pour l'autorisation. Le chemin avec lequel une requête arrive peut différer de la route qu'elle atteint, comme pour une requête que Nuxt distribue en interne sans l'URL de base. Vérifiez plutôt l'accès dans les handlers qui en ont besoin, par exemple avec un helper dans {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

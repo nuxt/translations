@@ -1,0 +1,14 @@
+{
+  "hash": "43ba427ecc1258c2",
+  "source": "Time in seconds after which resolving a value fails with a {0}.",
+  "text": "Durée en secondes après laquelle la résolution d'une valeur échoue avec une {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Durée en secondes après laquelle la résolution d'une valeur échoue avec une {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

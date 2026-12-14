@@ -1,0 +1,14 @@
+{
+  "hash": "2ffa1b2abd4ee311",
+  "source": "{0} (Nitro v2) also auto-imports the exports of files in subdirectories of {1}.",
+  "text": "{0} (Nitro v2) importiert auch die Exporte von Dateien in Unterverzeichnissen von {1} automatisch.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (Nitro v2) importiert auch die Exporte von Dateien in Unterverzeichnissen von {1} automatisch."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

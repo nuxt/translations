@@ -1,0 +1,14 @@
+{
+  "hash": "c4510f0393fbdaf7",
+  "source": "A plugin default-exports a function defined with {0} from {1}. It is called with the Nitro app:",
+  "text": "Un plugin exporte par défaut une fonction définie avec {0} depuis {1}. Elle est appelée avec l'application Nitro :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un plugin exporte par défaut une fonction définie avec {0} depuis {1}. Elle est appelée avec l'application Nitro :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

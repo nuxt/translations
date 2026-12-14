@@ -1,0 +1,14 @@
+{
+  "hash": "5de48d30c2652b70",
+  "source": "Nitro reads the top-level {0}. {1} is deprecated: a route set there replaces the same route in {2}.",
+  "text": "Nitro liest {0} der obersten Ebene. {1} wird nicht mehr empfohlen: Eine dort festgelegte Route ersetzt dieselbe Route in {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro liest {0} der obersten Ebene. {1} wird nicht mehr empfohlen: Eine dort festgelegte Route ersetzt dieselbe Route in {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

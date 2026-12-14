@@ -1,0 +1,14 @@
+{
+  "hash": "bc5e27c90a7bbc99",
+  "source": "A server builder turns the app build into a deployable server: it sets up the SSR renderer, serves your server routes, and writes the production output. You select one with the {0} option.",
+  "text": "Un server builder transforme le build de l'application en serveur déployable : il met en place le moteur de rendu SSR, sert vos routes serveur et écrit la sortie de production. Vous en sélectionnez un avec l'option {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un server builder transforme le build de l'application en serveur déployable : il met en place le moteur de rendu SSR, sert vos routes serveur et écrit la sortie de production. Vous en sélectionnez un avec l'option {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

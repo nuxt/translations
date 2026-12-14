@@ -1,0 +1,14 @@
+{
+  "hash": "6496fd242fe87959",
+  "source": "The name of a task comes from its path in {0}, with {1} replaced with {2}. The task above is named {3}, and {4} would be named {5}.",
+  "text": "Der Name eines Tasks ergibt sich aus seinem Pfad in {0}, wobei {1} durch {2} ersetzt wird. Der obige Task heißt {3}, und {4} würde {5} heißen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Name eines Tasks ergibt sich aus seinem Pfad in {0}, wobei {1} durch {2} ersetzt wird. Der obige Task heißt {3}, und {4} würde {5} heißen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

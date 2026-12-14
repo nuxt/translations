@@ -1,0 +1,14 @@
+{
+  "hash": "ffddbdf6f7a8c475",
+  "source": "Anything in {0}, server handlers and middleware, and {1}.",
+  "text": "Alles in {0}, Server-Handler und Middleware sowie {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Alles in {0}, Server-Handler und Middleware sowie {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

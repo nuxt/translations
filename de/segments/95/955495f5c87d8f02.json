@@ -1,0 +1,14 @@
+{
+  "hash": "955495f5c87d8f02",
+  "source": "Report server errors with the Nitro error hook, and change error responses with a custom Nitro error handler.",
+  "text": "Melde Serverfehler mit dem Nitro-Error-Hook und ändere Fehlerantworten mit einem benutzerdefinierten Nitro-Error-Handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Melde Serverfehler mit dem Nitro-Error-Hook und ändere Fehlerantworten mit einem benutzerdefinierten Nitro-Error-Handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

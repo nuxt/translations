@@ -1,0 +1,14 @@
+{
+  "hash": "becd16431db31485",
+  "source": "Server middleware runs in the Nitro server.",
+  "text": "Server-Middleware läuft im Nitro-Server.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Middleware läuft im Nitro-Server."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

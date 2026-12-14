@@ -1,0 +1,14 @@
+{
+  "hash": "2af934bf845960be",
+  "source": "{0}: read the first entry of the {1} header instead of the connection address.",
+  "text": "{0}: liest den ersten Eintrag des {1}-Headers statt der Verbindungsadresse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: liest den ersten Eintrag des {1}-Headers statt der Verbindungsadresse."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e82cb6d678a1fcbc",
+  "source": "And a more advanced one, exposing a folder of assets through {0}Nitro{/0}'s {1} option. The {2} hook is only called when Nuxt runs on Nitro, so other server builders do not serve these assets:",
+  "text": "Voici un exemple plus avancé, qui expose un dossier d'assets via l'option {1} de {0}Nitro{/0}. Le hook {2} n'est appelé que lorsque Nuxt s'exécute sur Nitro ; les autres serveurs de build ne serviront donc pas ces assets :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Voici un exemple plus avancé, qui expose un dossier d'assets via l'option {1} de {0}Nitro{/0}. Le hook {2} n'est appelé que lorsque Nuxt s'exécute sur Nitro ; les autres serveurs de build ne serviront donc pas ces assets :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

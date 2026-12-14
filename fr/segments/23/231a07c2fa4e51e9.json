@@ -1,0 +1,14 @@
+{
+  "hash": "231a07c2fa4e51e9",
+  "source": "Handlers, return values and the {0}recipes{/0} for reading the request and building the response work the same way.",
+  "text": "Les handlers, les valeurs de retour et les {0}recettes{/0} pour lire la requête et construire la réponse fonctionnent de la même manière.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les handlers, les valeurs de retour et les {0}recettes{/0} pour lire la requête et construire la réponse fonctionnent de la même manière."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

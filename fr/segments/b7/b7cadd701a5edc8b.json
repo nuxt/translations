@@ -1,0 +1,15 @@
+{
+  "hash": "b7cadd701a5edc8b",
+  "source": "Server source directory ({0} by default)",
+  "text": "Répertoire source du serveur ({0} par défaut)",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b7bb824c79040629",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Répertoire source du serveur ({0} par défaut)"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

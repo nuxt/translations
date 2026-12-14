@@ -1,0 +1,14 @@
+{
+  "hash": "7741304934dd467d",
+  "source": "{0}: The HTTP method of requests that should be handled.",
+  "text": "{0}: Die HTTP-Methode der Anfragen, die verarbeitet werden sollen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: Die HTTP-Methode der Anfragen, die verarbeitet werden sollen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

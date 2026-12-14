@@ -1,0 +1,14 @@
+{
+  "hash": "e48088bbe6369263",
+  "source": "The {0}route rules{/0} matched for the request.",
+  "text": "Die {0}Route-Rules{/0}, die auf die Anfrage zutreffen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die {0}Route-Rules{/0}, die auf die Anfrage zutreffen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

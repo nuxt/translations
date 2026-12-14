@@ -1,0 +1,14 @@
+{
+  "hash": "a7dfc2e722979006",
+  "source": "Values set on {0} are available to the server route that handles the request.",
+  "text": "Auf {0} gesetzte Werte stehen der Server-Route zur Verfügung, die die Anfrage verarbeitet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Auf {0} gesetzte Werte stehen der Server-Route zur Verfügung, die die Anfrage verarbeitet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

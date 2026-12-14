@@ -1,0 +1,14 @@
+{
+  "hash": "c2d50bb93c265eac",
+  "source": "Use {0} with a Standard Schema, such as a Zod or Valibot schema, to validate the query and type it.",
+  "text": "Verwende {0} mit einem Standard Schema, etwa einem Zod- oder Valibot-Schema, um die Query zu validieren und zu typisieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende {0} mit einem Standard Schema, etwa einem Zod- oder Valibot-Schema, um die Query zu validieren und zu typisieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4248ff47ce6123c2",
+  "source": "The type parameter is an assertion, not a check. Validate a body a client sends with {0}.",
+  "text": "Der Typparameter ist eine Zusicherung, keine Prüfung. Validiere einen Body, den ein Client sendet, mit {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Typparameter ist eine Zusicherung, keine Prüfung. Validiere einen Body, den ein Client sendet, mit {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

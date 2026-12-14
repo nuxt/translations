@@ -1,0 +1,14 @@
+{
+  "hash": "421b65ace13ac14c",
+  "source": "With Nitro v2 ({0}), the server context is configured by Nitro's own {1}, so use the {2} hook to extend it instead:",
+  "text": "Avec Nitro v2 ({0}), le contexte du serveur est configuré par le propre {1} de Nitro ; utilisez donc le hook {2} pour l'étendre à la place :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec Nitro v2 ({0}), le contexte du serveur est configuré par le propre {1} de Nitro ; utilisez donc le hook {2} pour l'étendre à la place :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

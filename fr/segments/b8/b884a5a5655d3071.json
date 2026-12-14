@@ -1,0 +1,14 @@
+{
+  "hash": "b884a5a5655d3071",
+  "source": "Nitro runs the plugins once, when it creates the server app, before the app handles its first request. In a serverless deployment, that can happen again whenever the platform starts a new instance of your server.",
+  "text": "Nitro exécute les plugins une seule fois, lorsqu'il crée l'application serveur, avant que celle-ci ne traite sa première requête. Dans un déploiement serverless, cela peut se reproduire chaque fois que la plateforme démarre une nouvelle instance de votre serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro exécute les plugins une seule fois, lorsqu'il crée l'application serveur, avant que celle-ci ne traite sa première requête. Dans un déploiement serverless, cela peut se reproduire chaque fois que la plateforme démarre une nouvelle instance de votre serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

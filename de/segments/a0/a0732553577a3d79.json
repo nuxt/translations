@@ -1,0 +1,14 @@
+{
+  "hash": "a0732553577a3d79",
+  "source": "A JSON-serializable value is sent as JSON, with the status and headers set on {0}.",
+  "text": "Ein JSON-serialisierbarer Wert wird als JSON gesendet, wobei Status und Header von {0} gesetzt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein JSON-serialisierbarer Wert wird als JSON gesendet, wobei Status und Header von {0} gesetzt werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

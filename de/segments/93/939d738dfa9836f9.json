@@ -1,0 +1,14 @@
+{
+  "hash": "939d738dfa9836f9",
+  "source": "The reason phrase.",
+  "text": "Die Statustext-Phrase.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Statustext-Phrase."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

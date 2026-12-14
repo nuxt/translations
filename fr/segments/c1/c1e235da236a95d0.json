@@ -1,0 +1,14 @@
+{
+  "hash": "c1e235da236a95d0",
+  "source": "A validator function that throws rejects the input with the error it throws when that is an HTTP error. Any other error is wrapped in one that keeps its numeric {0}, or takes {1} when it has none.",
+  "text": "Une fonction de validation qui lève une exception rejette l'entrée avec l'erreur levée lorsqu'il s'agit d'une erreur HTTP. Toute autre erreur est enveloppée dans une erreur qui conserve son {0} numérique, ou prend {1} si elle n'en a pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une fonction de validation qui lève une exception rejette l'entrée avec l'erreur levée lorsqu'il s'agit d'une erreur HTTP. Toute autre erreur est enveloppée dans une erreur qui conserve son {0} numérique, ou prend {1} si elle n'en a pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "dfd79befb1831623",
+  "source": "When the server starts, Nitro runs the plugins in the {0} directory. These plugins can:",
+  "text": "Wenn der Server startet, führt Nitro die Plugins im Verzeichnis {0} aus. Diese Plugins können:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2ed10bff9e116899",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn der Server startet, führt Nitro die Plugins im Verzeichnis {0} aus. Diese Plugins können:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

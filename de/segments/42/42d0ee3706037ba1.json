@@ -1,0 +1,14 @@
+{
+  "hash": "42d0ee3706037ba1",
+  "source": "On Nitro v3, a cached function exposes {0}, which removes the entry for the given arguments, and {1}, which marks it as stale.",
+  "text": "In Nitro v3 stellt eine gecachte Funktion {0} bereit, das den Eintrag für die angegebenen Argumente entfernt, sowie {1}, das ihn als veraltet markiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In Nitro v3 stellt eine gecachte Funktion {0} bereit, das den Eintrag für die angegebenen Argumente entfernt, sowie {1}, das ihn als veraltet markiert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

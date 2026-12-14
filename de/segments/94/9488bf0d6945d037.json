@@ -1,0 +1,14 @@
+{
+  "hash": "9488bf0d6945d037",
+  "source": "To serve a route with a file extension, add the extension before {0}. A known file extension, such as {1}, {2} or {3}, is kept as part of the route:",
+  "text": "Um eine Route mit Dateiendung bereitzustellen, füge die Endung vor {0} hinzu. Eine bekannte Dateiendung wie {1}, {2} oder {3} bleibt Teil der Route:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um eine Route mit Dateiendung bereitzustellen, füge die Endung vor {0} hinzu. Eine bekannte Dateiendung wie {1}, {2} oder {3} bleibt Teil der Route:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

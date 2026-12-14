@@ -1,0 +1,15 @@
+{
+  "hash": "c4d547bbf44b9ffd",
+  "source": "Set the response status, redirect, and apply CORS headers.",
+  "text": "Setzt den Status der Antwort, leitet um und wendet CORS-Header an.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "8b7e9f05a25f14bf",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Setzt den Status der Antwort, leitet um und wendet CORS-Header an."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

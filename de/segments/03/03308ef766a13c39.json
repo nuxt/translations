@@ -1,0 +1,15 @@
+{
+  "hash": "03308ef766a13c39",
+  "source": "{0}: contains the server routes of the application without a prefix (e.g. a generated {1}).",
+  "text": "{0}: enthält die Server-Routen der Anwendung ohne Präfix (z. B. eine generierte {1}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "a0d769930f772532",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: enthält die Server-Routen der Anwendung ohne Präfix (z. B. eine generierte {1})."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

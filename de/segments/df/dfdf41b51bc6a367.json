@@ -1,0 +1,14 @@
+{
+  "hash": "dfdf41b51bc6a367",
+  "source": "Every value you keep becomes part of the generated cache key. A custom {0} replaces that key without changing which values reach the handler, so it has to include every value you keep that changes the response. Otherwise, such as with {1} and a key that is the same for every user, one user can receive a response cached for another.",
+  "text": "Jeder Wert, den du behältst, wird Teil des erzeugten Cache-Schlüssels. Ein eigener {0} ersetzt diesen Schlüssel, ohne zu ändern, welche Werte den Handler erreichen. Er muss daher jeden beibehaltenen Wert enthalten, der die Antwort verändert. Andernfalls, etwa bei {1} und einem Schlüssel, der für alle Nutzenden gleich ist, kann eine Person eine Antwort erhalten, die für eine andere zwischengespeichert wurde.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Wert, den du behältst, wird Teil des erzeugten Cache-Schlüssels. Ein eigener {0} ersetzt diesen Schlüssel, ohne zu ändern, welche Werte den Handler erreichen. Er muss daher jeden beibehaltenen Wert enthalten, der die Antwort verändert. Andernfalls, etwa bei {1} und einem Schlüssel, der für alle Nutzenden gleich ist, kann eine Person eine Antwort erhalten, die für eine andere zwischengespeichert wurde."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

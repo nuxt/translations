@@ -1,0 +1,14 @@
+{
+  "hash": "9b319c2cd456f767",
+  "source": "The request event in the shape the configured server builder provides: h3's {0} under the default {1}, or {2} when no server builder has contributed a type. It is what {3} returns, and what {4} holds, in the Vue app during server-side rendering.",
+  "text": "Das Anfrage-Event in der Form, die der konfigurierte Server-Builder bereitstellt: h3s {0} beim Standard-{1} oder {2}, wenn kein Server-Builder einen Typ beigesteuert hat. Es ist das, was {3} zurückgibt und was {4} in der Vue-App beim serverseitigen Rendering enthält.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Das Anfrage-Event in der Form, die der konfigurierte Server-Builder bereitstellt: h3s {0} beim Standard-{1} oder {2}, wenn kein Server-Builder einen Typ beigesteuert hat. Es ist das, was {3} zurückgibt und was {4} in der Vue-App beim serverseitigen Rendering enthält."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

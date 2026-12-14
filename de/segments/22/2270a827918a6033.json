@@ -1,0 +1,14 @@
+{
+  "hash": "2270a827918a6033",
+  "source": "The dynamic segments matched for the request, such as {0} for {1}.",
+  "text": "Die für die Anfrage gematchten dynamischen Segmente, zum Beispiel {0} für {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die für die Anfrage gematchten dynamischen Segmente, zum Beispiel {0} für {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

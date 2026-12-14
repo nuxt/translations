@@ -1,0 +1,14 @@
+{
+  "hash": "25ac93b4fce0ac85",
+  "source": "Called with the event, a copy of the app config for that request: changes made to it while handling the request do not leak into other requests. Called without, a frozen copy shared by every request.",
+  "text": "Appelée avec l'événement, elle renvoie une copie de l'app config propre à cette requête : les modifications qui lui sont apportées pendant le traitement de la requête ne se propagent pas aux autres requêtes. Appelée sans événement, elle renvoie une copie figée partagée par toutes les requêtes.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelée avec l'événement, elle renvoie une copie de l'app config propre à cette requête : les modifications qui lui sont apportées pendant le traitement de la requête ne se propagent pas aux autres requêtes. Appelée sans événement, elle renvoie une copie figée partagée par toutes les requêtes."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "75b0e7d7afa85533",
+  "source": "The request headers a preflight allows. {0} and an empty list both reflect the requested headers, so an empty list does not restrict them.",
+  "text": "Die Anfrage-Header, die ein Preflight erlaubt. {0} und eine leere Liste übernehmen beide die angefragten Header, sodass eine leere Liste sie nicht einschränkt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Anfrage-Header, die ein Preflight erlaubt. {0} und eine leere Liste übernehmen beide die angefragten Header, sodass eine leere Liste sie nicht einschränkt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cf41d8f97f149ca0",
+  "source": "The session for the request, without the manager object.",
+  "text": "La session de la requête, sans l'objet gestionnaire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La session de la requête, sans l'objet gestionnaire."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "ea54787777e38682",
+  "source": "One request header, or {0} when the request does not have it. Header names are case-insensitive.",
+  "text": "Un en-tête de la requête, ou {0} si la requête ne le contient pas. Les noms d'en-têtes ne sont pas sensibles à la casse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un en-tête de la requête, ou {0} si la requête ne le contient pas. Les noms d'en-têtes ne sont pas sensibles à la casse."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

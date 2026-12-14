@@ -1,0 +1,14 @@
+{
+  "hash": "c7db0c45ba6ed9f5",
+  "source": "To add shared components to the document, such as schemas, put them under {0}.",
+  "text": "Pour ajouter des composants partagés au document, tels que des schémas, placez-les sous {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour ajouter des composants partagés au document, tels que des schémas, placez-les sous {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

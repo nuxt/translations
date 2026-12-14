@@ -1,0 +1,15 @@
+{
+  "hash": "9c0e7411c8e80578",
+  "source": "The file is added to the server build's virtual file system and can be imported in the server code from 'my-server-module.mjs'",
+  "text": "Le fichier est ajouté au système de fichiers virtuel du build serveur et peut être importé dans le code serveur depuis 'my-server-module.mjs'",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "61510461f2786f12",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le fichier est ajouté au système de fichiers virtuel du build serveur et peut être importé dans le code serveur depuis 'my-server-module.mjs'"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

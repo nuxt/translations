@@ -1,0 +1,14 @@
+{
+  "hash": "f84540cac2112c63",
+  "source": "To return other status codes, use {0}. For example, to return {1}:",
+  "text": "Um andere Statuscodes zurückzugeben, verwende {0}. So gibst du zum Beispiel {1} zurück:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um andere Statuscodes zurückzugeben, verwende {0}. So gibst du zum Beispiel {1} zurück:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

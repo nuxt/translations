@@ -1,0 +1,14 @@
+{
+  "hash": "1fffec6159b6cc82",
+  "source": "What {0} accepts.",
+  "text": "Ce que {0} accepte.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ce que {0} accepte."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e2714c3078227503",
+  "source": "The Vue app and the server are bundled separately and run in different contexts. Code that both need belongs in the {0} directory.",
+  "text": "L'application Vue et le serveur sont compilés séparément et s'exécutent dans des contextes différents. Le code dont les deux ont besoin doit se trouver dans le répertoire {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'application Vue et le serveur sont compilés séparément et s'exécutent dans des contextes différents. Le code dont les deux ont besoin doit se trouver dans le répertoire {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

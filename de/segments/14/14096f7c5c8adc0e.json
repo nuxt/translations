@@ -1,0 +1,14 @@
+{
+  "hash": "14096f7c5c8adc0e",
+  "source": "A plugin that only registers render hooks runs under any server builder as a {0}renderer plugin{/0}.",
+  "text": "Ein Plugin, das nur Render-Hooks registriert, läuft mit jedem Server-Builder als {0}Renderer-Plugin{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Plugin, das nur Render-Hooks registriert, läuft mit jedem Server-Builder als {0}Renderer-Plugin{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "563c88f256f07771",
+  "source": "The context of a {0}. It carries Nuxt's own per-request state and the route params, and accepts any other key, so middleware can pass values to the handlers that run after it.",
+  "text": "Le contexte d'un {0}. Il contient l'état propre à Nuxt pour chaque requête ainsi que les paramètres de la route, et accepte n'importe quelle autre clé, afin qu'un middleware puisse transmettre des valeurs aux gestionnaires qui s'exécutent après lui.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le contexte d'un {0}. Il contient l'état propre à Nuxt pour chaque requête ainsi que les paramètres de la route, et accepte n'importe quelle autre clé, afin qu'un middleware puisse transmettre des valeurs aux gestionnaires qui s'exécutent après lui."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

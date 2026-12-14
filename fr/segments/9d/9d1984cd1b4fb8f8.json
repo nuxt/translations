@@ -1,0 +1,14 @@
+{
+  "hash": "9d1984cd1b4fb8f8",
+  "source": "Install the package a connector depends on, such as {0} for the {1} connector. Add more keys to configure named connections, and pass the name to {2}.",
+  "text": "Installez le package dont dépend un connecteur, comme {0} pour le connecteur {1}. Ajoutez d'autres clés pour configurer des connexions nommées, et passez le nom à {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Installez le package dont dépend un connecteur, comme {0} pour le connecteur {1}. Ajoutez d'autres clés pour configurer des connexions nommées, et passez le nom à {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

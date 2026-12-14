@@ -1,0 +1,14 @@
+{
+  "hash": "9a2fe923010db14c",
+  "source": "The token comparison stands in for a real check, such as validating a session. The client then has to pass the token in the URL, for example with {0} before creating the {1}.",
+  "text": "La comparaison du token remplace une vraie vérification, comme la validation d'une session. Le client doit alors transmettre le token dans l'URL, par exemple avec {0} avant de créer le {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La comparaison du token remplace une vraie vérification, comme la validation d'une session. Le client doit alors transmettre le token dans l'URL, par exemple avec {0} avant de créer le {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4104b423b70ea4fe",
+  "source": "A task is a piece of server code that runs on demand or on a schedule rather than in response to a request to a route, such as a database migration or a cleanup job. Nuxt registers each file in {0} as a Nitro task.",
+  "text": "Une tâche est un morceau de code serveur qui s'exécute à la demande ou selon une planification, plutôt qu'en réponse à une requête adressée à une route, comme une migration de base de données ou un travail de nettoyage. Nuxt enregistre chaque fichier de {0} comme une tâche Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une tâche est un morceau de code serveur qui s'exécute à la demande ou selon une planification, plutôt qu'en réponse à une requête adressée à une route, comme une migration de base de données ou un travail de nettoyage. Nuxt enregistre chaque fichier de {0} comme une tâche Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

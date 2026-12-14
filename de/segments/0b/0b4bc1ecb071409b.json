@@ -1,0 +1,14 @@
+{
+  "hash": "0b4bc1ecb071409b",
+  "source": "Use the server/assets/ directory to bundle files with your server and read them at runtime.",
+  "text": "Verwende das Verzeichnis server/assets/, um Dateien mit deinem Server zu bündeln und zur Laufzeit zu lesen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verwende das Verzeichnis server/assets/, um Dateien mit deinem Server zu bündeln und zur Laufzeit zu lesen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

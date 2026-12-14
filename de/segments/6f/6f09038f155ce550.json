@@ -1,0 +1,15 @@
+{
+  "hash": "6f09038f155ce550",
+  "source": "Read the query string and the request body, optionally validated with a {0}Standard Schema{/0}.",
+  "text": "Liest den Query-String und den Anfrage-Body, optional mit einem {0}Standard Schema{/0} validiert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ecf312b296465ff3",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Liest den Query-String und den Anfrage-Body, optional mit einem {0}Standard Schema{/0} validiert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

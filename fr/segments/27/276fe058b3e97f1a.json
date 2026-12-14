@@ -1,0 +1,14 @@
+{
+  "hash": "276fe058b3e97f1a",
+  "source": "{0}, {1} and {2} are deprecated. If you set {3} or {4} in both places, Nuxt combines the two lists and warns.",
+  "text": "{0}, {1} et {2} sont obsolètes. Si vous définissez {3} ou {4} aux deux endroits, Nuxt combine les deux listes et affiche un avertissement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, {1} et {2} sont obsolètes. Si vous définissez {3} ou {4} aux deux endroits, Nuxt combine les deux listes et affiche un avertissement."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

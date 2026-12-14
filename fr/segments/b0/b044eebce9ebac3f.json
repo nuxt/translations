@@ -1,0 +1,14 @@
+{
+  "hash": "b044eebce9ebac3f",
+  "source": "Fetch a route of the app in-process, without a network round trip.",
+  "text": "Appelle une route de l'application en interne, sans aller-retour réseau.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelle une route de l'application en interne, sans aller-retour réseau."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

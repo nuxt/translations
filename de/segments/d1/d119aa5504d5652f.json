@@ -1,0 +1,15 @@
+{
+  "hash": "d119aa5504d5652f",
+  "source": "Enable native async context to be accessible for nested composables in Nuxt. When Nuxt runs on Nitro, it also enables Nitro's async context for server code. This opens the possibility to use composables inside async composables and reduce the chance to get the {0} error.",
+  "text": "Aktiviert den nativen asynchronen Kontext, damit er für verschachtelte Composables in Nuxt zugänglich ist. Wenn Nuxt auf Nitro läuft, aktiviert es außerdem den asynchronen Kontext von Nitro für Servercode. Dadurch kannst du Composables innerhalb asynchroner Composables verwenden und verringerst die Wahrscheinlichkeit, den Fehler {0} zu erhalten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "8437463240eb1c10",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Aktiviert den nativen asynchronen Kontext, damit er für verschachtelte Composables in Nuxt zugänglich ist. Wenn Nuxt auf Nitro läuft, aktiviert es außerdem den asynchronen Kontext von Nitro für Servercode. Dadurch kannst du Composables innerhalb asynchroner Composables verwenden und verringerst die Wahrscheinlichkeit, den Fehler {0} zu erhalten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

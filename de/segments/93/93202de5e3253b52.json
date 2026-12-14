@@ -1,0 +1,14 @@
+{
+  "hash": "93202de5e3253b52",
+  "source": "By default, entries are stored in memory: they are lost when the server restarts and aren't shared between server instances. Set {0} to store them elsewhere:",
+  "text": "Standardmäßig werden Einträge im Arbeitsspeicher gespeichert: Sie gehen beim Neustart des Servers verloren und werden nicht zwischen Serverinstanzen geteilt. Setze {0}, um sie an anderer Stelle zu speichern:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig werden Einträge im Arbeitsspeicher gespeichert: Sie gehen beim Neustart des Servers verloren und werden nicht zwischen Serverinstanzen geteilt. Setze {0}, um sie an anderer Stelle zu speichern:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "7dfecc410b02c7ff",
+  "source": "Data attached to the JSON body of the error response under {0}.",
+  "text": "Daten, die dem JSON-Body der Fehlerantwort unter {0} angehängt werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Daten, die dem JSON-Body der Fehlerantwort unter {0} angehängt werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

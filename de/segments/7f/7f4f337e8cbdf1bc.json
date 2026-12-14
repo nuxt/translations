@@ -1,0 +1,14 @@
+{
+  "hash": "7f4f337e8cbdf1bc",
+  "source": "The files in {0} can then be read with {1}.",
+  "text": "Die Dateien in {0} können dann mit {1} gelesen werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Dateien in {0} können dann mit {1} gelesen werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

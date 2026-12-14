@@ -1,0 +1,14 @@
+{
+  "hash": "dab0d0c65b97e14e",
+  "source": "Unlike {0}pages{/0}, server routes have no optional parameters: {1} is not supported.",
+  "text": "Contrairement aux {0}pages{/0}, les routes serveur n'ont pas de paramètres optionnels : {1} n'est pas pris en charge.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Contrairement aux {0}pages{/0}, les routes serveur n'ont pas de paramètres optionnels : {1} n'est pas pris en charge."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

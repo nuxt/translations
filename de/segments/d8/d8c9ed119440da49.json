@@ -1,0 +1,14 @@
+{
+  "hash": "d8c9ed119440da49",
+  "source": "Query parameters that reach the handler and vary the key, or {0} for the full query string.",
+  "text": "Query-Parameter, die den Handler erreichen und den Schlüssel variieren, oder {0} für den gesamten Query-String.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Query-Parameter, die den Handler erreichen und den Schlüssel variieren, oder {0} für den gesamten Query-String."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

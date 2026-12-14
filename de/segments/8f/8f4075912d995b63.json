@@ -1,0 +1,14 @@
+{
+  "hash": "8f4075912d995b63",
+  "source": "An empty body resolves to {0}.",
+  "text": "Ein leerer Body wird zu {0} aufgelöst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein leerer Body wird zu {0} aufgelöst."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

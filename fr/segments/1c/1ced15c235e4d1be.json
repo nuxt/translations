@@ -1,0 +1,14 @@
+{
+  "hash": "1ced15c235e4d1be",
+  "source": "A promise for the secret. It rejects with a {0} naming {1} when {2} is unset or shorter than 32 characters.",
+  "text": "Une promesse du secret. Elle est rejetée avec une {0} mentionnant {1} lorsque {2} n'est pas défini ou comporte moins de 32 caractères.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une promesse du secret. Elle est rejetée avec une {0} mentionnant {1} lorsque {2} n'est pas défini ou comporte moins de 32 caractères."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

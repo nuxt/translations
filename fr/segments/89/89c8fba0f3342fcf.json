@@ -1,0 +1,14 @@
+{
+  "hash": "89c8fba0f3342fcf",
+  "source": "the {0} task",
+  "text": "la tâche {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "la tâche {0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

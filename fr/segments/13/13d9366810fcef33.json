@@ -1,0 +1,14 @@
+{
+  "hash": "13d9366810fcef33",
+  "source": "{0}: called when an error is captured, with the error and its context, which includes the event when there is one",
+  "text": "{0} : appelé lorsqu'une erreur est capturée, avec l'erreur et son contexte, qui inclut l'événement lorsqu'il y en a un",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : appelé lorsqu'une erreur est capturée, avec l'erreur et son contexte, qui inclut l'événement lorsqu'il y en a un"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

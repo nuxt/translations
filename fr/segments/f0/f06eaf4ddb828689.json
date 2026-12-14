@@ -1,0 +1,14 @@
+{
+  "hash": "f06eaf4ddb828689",
+  "source": "h3 ships session utilities of the same names, reachable as {0}. They are a separate implementation and are not interchangeable with these: they default to the {1} cookie name rather than {2} and take their own configuration. These utilities reject a session h3 sealed, but h3 can accept one sealed here with the same cookie name and password, depending on its own options, so use a different name and password for each where the two must stay apart.",
+  "text": "h3 fournit des utilitaires de session portant les mêmes noms, accessibles via {0}. Il s'agit d'une implémentation distincte, non interchangeable avec celle-ci : ils utilisent par défaut le nom de cookie {1} plutôt que {2} et prennent leur propre configuration. Ces utilitaires rejettent une session scellée par h3, mais h3 peut accepter une session scellée ici avec le même nom de cookie et le même mot de passe, selon ses propres options ; utilisez donc un nom et un mot de passe différents pour chacun lorsque les deux doivent rester séparés.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "h3 fournit des utilitaires de session portant les mêmes noms, accessibles via {0}. Il s'agit d'une implémentation distincte, non interchangeable avec celle-ci : ils utilisent par défaut le nom de cookie {1} plutôt que {2} et prennent leur propre configuration. Ces utilitaires rejettent une session scellée par h3, mais h3 peut accepter une session scellée ici avec le même nom de cookie et le même mot de passe, selon ses propres options ; utilisez donc un nom et un mot de passe différents pour chacun lorsque les deux doivent rester séparés."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

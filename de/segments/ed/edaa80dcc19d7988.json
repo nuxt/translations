@@ -1,0 +1,15 @@
+{
+  "hash": "edaa80dcc19d7988",
+  "source": "Disables Vue server renderer endpoint within Nitro. Other server builders ignore this option.",
+  "text": "Deaktiviert den Endpunkt des Vue-Server-Renderers innerhalb von Nitro. Andere Server-Builder ignorieren diese Option.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "53d3b8fe5c510c2f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Deaktiviert den Endpunkt des Vue-Server-Renderers innerhalb von Nitro. Andere Server-Builder ignorieren diese Option."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

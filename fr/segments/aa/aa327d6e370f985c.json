@@ -1,0 +1,14 @@
+{
+  "hash": "aa327d6e370f985c",
+  "source": "The session travels in the cookie, so it is limited to what a browser accepts. Writing a session whose cookie, with the sealed value, name and attributes, serializes to more than 4096 bytes throws. Sealing makes the value larger than the session data. Keep large data server-side and reference it from the session by id.",
+  "text": "La session voyage dans le cookie ; elle est donc limitée à ce qu'un navigateur accepte. Écrire une session dont le cookie, avec la valeur scellée, le nom et les attributs, se sérialise en plus de 4096 octets lève une erreur. Le scellement rend la valeur plus volumineuse que les données de la session. Conservez les données volumineuses côté serveur et référencez-les depuis la session par leur identifiant.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La session voyage dans le cookie ; elle est donc limitée à ce qu'un navigateur accepte. Écrire une session dont le cookie, avec la valeur scellée, le nom et les attributs, se sérialise en plus de 4096 octets lève une erreur. Le scellement rend la valeur plus volumineuse que les données de la session. Conservez les données volumineuses côté serveur et référencez-les depuis la session par leur identifiant."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3e7fe55f87db7a7a",
+  "source": "{0}: the URL to redirect to.",
+  "text": "{0}: die URL, an die umgeleitet wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: die URL, an die umgeleitet wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

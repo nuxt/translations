@@ -1,0 +1,14 @@
+{
+  "hash": "75f10c455af809fc",
+  "source": "Read and parse the request body as {0} does, validated with a {1}Standard Schema{/1} or a validator function.",
+  "text": "Lit et analyse le corps de la requête comme le fait {0}, validé avec un {1}Standard Schema{/1} ou une fonction de validation.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lit et analyse le corps de la requête comme le fait {0}, validé avec un {1}Standard Schema{/1} ou une fonction de validation."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

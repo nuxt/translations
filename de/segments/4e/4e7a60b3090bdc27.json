@@ -1,0 +1,14 @@
+{
+  "hash": "4e7a60b3090bdc27",
+  "source": "Run a task from your server code with {0}, passing an optional payload:",
+  "text": "Führe einen Task in deinem Servercode mit {0} aus und übergib optional eine Payload:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Führe einen Task in deinem Servercode mit {0} aus und übergib optional eine Payload:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "af174688d32b4f49",
+  "source": "Prefer {0} when it covers what you need. Imports from {1} and {2}, and most options under the {3} key, tie your code to Nitro, and in some cases to one Nitro major:",
+  "text": "Bevorzuge {0}, wenn es deine Anforderungen abdeckt. Importe aus {1} und {2} sowie die meisten Optionen unter dem Schlüssel {3} binden deinen Code an Nitro und in manchen Fällen an eine bestimmte Nitro-Hauptversion:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Bevorzuge {0}, wenn es deine Anforderungen abdeckt. Importe aus {1} und {2} sowie die meisten Optionen unter dem Schlüssel {3} binden deinen Code an Nitro und in manchen Fällen an eine bestimmte Nitro-Hauptversion:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

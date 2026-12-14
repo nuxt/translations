@@ -1,0 +1,14 @@
+{
+  "hash": "336d373bf2c277a5",
+  "source": "A {0}. Under {1}, it is an h3 v1 error carrying the same {2}, {3}, {4} and {5}, so recognize it with {6} rather than {7}.",
+  "text": "Ein {0}. Unter {1} ist es ein h3-v1-Fehler mit denselben {2}, {3}, {4} und {5}. Erkenne ihn daher mit {6} statt mit {7}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}. Unter {1} ist es ein h3-v1-Fehler mit denselben {2}, {3}, {4} und {5}. Erkenne ihn daher mit {6} statt mit {7}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

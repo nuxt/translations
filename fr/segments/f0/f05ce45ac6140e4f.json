@@ -1,0 +1,14 @@
+{
+  "hash": "f05ce45ac6140e4f",
+  "source": "Serve an expired entry while a fresh one is resolved in the background.",
+  "text": "Sert une entrée expirée pendant qu'une nouvelle est résolue en arrière-plan.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sert une entrée expirée pendant qu'une nouvelle est résolue en arrière-plan."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

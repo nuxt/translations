@@ -1,0 +1,14 @@
+{
+  "hash": "327215bd201a91ab",
+  "source": "Middleware runs for every request, including requests for pages. To limit it to some paths, check the request path and return early:",
+  "text": "Un middleware s'exécute pour chaque requête, y compris les requêtes de pages. Pour le limiter à certains chemins, vérifiez le chemin de la requête et retournez tôt :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un middleware s'exécute pour chaque requête, y compris les requêtes de pages. Pour le limiter à certains chemins, vérifiez le chemin de la requête et retournez tôt :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

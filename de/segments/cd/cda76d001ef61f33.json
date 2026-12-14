@@ -1,0 +1,14 @@
+{
+  "hash": "cda76d001ef61f33",
+  "source": "Without a mount, keys are stored in memory: they are lost when the server restarts and are not shared between server instances.",
+  "text": "Ohne Mount werden Schlüssel im Arbeitsspeicher gespeichert: Sie gehen beim Neustart des Servers verloren und werden nicht zwischen Serverinstanzen geteilt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ohne Mount werden Schlüssel im Arbeitsspeicher gespeichert: Sie gehen beim Neustart des Servers verloren und werden nicht zwischen Serverinstanzen geteilt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

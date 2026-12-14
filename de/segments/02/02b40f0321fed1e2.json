@@ -1,0 +1,14 @@
+{
+  "hash": "02b40f0321fed1e2",
+  "source": "With {0}, the hooks receive an h3 v1 event, which has no {1}. Read the path from {2} instead.",
+  "text": "Mit {0} erhalten die Hooks ein h3-v1-Event, das kein {1} besitzt. Lies den Pfad stattdessen aus {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit {0} erhalten die Hooks ein h3-v1-Event, das kein {1} besitzt. Lies den Pfad stattdessen aus {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

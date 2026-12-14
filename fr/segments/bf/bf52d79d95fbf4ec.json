@@ -1,0 +1,14 @@
+{
+  "hash": "bf52d79d95fbf4ec",
+  "source": "Plugins run in the alphabetical order of their file paths in {0}, including files in subdirectories.",
+  "text": "Les plugins s'exécutent dans l'ordre alphabétique de leurs chemins de fichier dans {0}, y compris les fichiers des sous-répertoires.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les plugins s'exécutent dans l'ordre alphabétique de leurs chemins de fichier dans {0}, y compris les fichiers des sous-répertoires."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

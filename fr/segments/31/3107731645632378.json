@@ -1,0 +1,14 @@
+{
+  "hash": "3107731645632378",
+  "source": "{0}Server plugins{/0} and Nitro runtime hooks",
+  "text": "{0}Plugins serveur{/0} et hooks d'exécution de Nitro",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Plugins serveur{/0} et hooks d'exécution de Nitro"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

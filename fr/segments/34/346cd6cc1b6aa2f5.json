@@ -1,0 +1,14 @@
+{
+  "hash": "346cd6cc1b6aa2f5",
+  "source": "Nuxt registers each file in {0} as server middleware, which runs on every request before the matching server route or page. Use it to add or check headers, log requests, or extend the request context.",
+  "text": "Nuxt enregistre chaque fichier de {0} comme un middleware serveur, qui s'exécute à chaque requête avant la route serveur ou la page correspondante. Utilisez-le pour ajouter ou vérifier des en-têtes, journaliser les requêtes ou étendre le contexte de la requête.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt enregistre chaque fichier de {0} comme un middleware serveur, qui s'exécute à chaque requête avant la route serveur ou la page correspondante. Utilisez-le pour ajouter ou vérifier des en-têtes, journaliser les requêtes ou étendre le contexte de la requête."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

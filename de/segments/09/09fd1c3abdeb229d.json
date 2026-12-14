@@ -1,0 +1,14 @@
+{
+  "hash": "09fd1c3abdeb229d",
+  "source": "The session for the request, with the operations that write it back.",
+  "text": "Die Session der Anfrage samt den Operationen, die sie zurückschreiben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Session der Anfrage samt den Operationen, die sie zurückschreiben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

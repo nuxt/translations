@@ -1,0 +1,14 @@
+{
+  "hash": "e55507f163bfe490",
+  "source": "{0} only calls routes of the app. For other URLs, use the global {1}.",
+  "text": "{0} ruft nur Routen der App auf. Verwende für andere URLs das globale {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ruft nur Routen der App auf. Verwende für andere URLs das globale {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

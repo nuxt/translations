@@ -1,0 +1,15 @@
+{
+  "hash": "eeb73794f13d348a",
+  "source": "You can use this function to create an error object with additional metadata. It is usable in both the Vue app and server code, and is meant to be thrown. In server code, import it from {0} (see {1}Server Errors{/1}).",
+  "text": "Mit dieser Funktion kannst du ein Fehlerobjekt mit zusätzlichen Metadaten erstellen. Sie lässt sich sowohl in der Vue-App als auch im Server-Code verwenden und ist dafür gedacht, geworfen zu werden. Im Server-Code importierst du sie aus {0} (siehe {1}Server-Fehler{/1}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d5b334e23084e6b0",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit dieser Funktion kannst du ein Fehlerobjekt mit zusätzlichen Metadaten erstellen. Sie lässt sich sowohl in der Vue-App als auch im Server-Code verwenden und ist dafür gedacht, geworfen zu werden. Im Server-Code importierst du sie aus {0} (siehe {1}Server-Fehler{/1})."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

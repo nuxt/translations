@@ -1,0 +1,14 @@
+{
+  "hash": "88466bf4d0b2f30b",
+  "source": "The path and method are typed against the server routes of the app, as they are for {0}: for a route Nuxt knows, the response is typed as a {1} whose {2} resolves to what the route returns. A path or method no route answers is only a type error with {3}. Otherwise it resolves to an untyped {4}.",
+  "text": "Pfad und Methode werden wie bei {0} anhand der Server-Routen der App typisiert: Für eine Route, die Nuxt kennt, ist die Antwort als {1} typisiert, dessen {2} den Rückgabewert der Route liefert. Ein Pfad oder eine Methode, auf die keine Route antwortet, ist nur bei {3} ein Typfehler. Andernfalls wird ein untypisiertes {4} zurückgegeben.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pfad und Methode werden wie bei {0} anhand der Server-Routen der App typisiert: Für eine Route, die Nuxt kennt, ist die Antwort als {1} typisiert, dessen {2} den Rückgabewert der Route liefert. Ein Pfad oder eine Methode, auf die keine Route antwortet, ist nur bei {3} ein Typfehler. Andernfalls wird ein untypisiertes {4} zurückgegeben."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

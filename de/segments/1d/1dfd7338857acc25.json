@@ -1,0 +1,14 @@
+{
+  "hash": "1dfd7338857acc25",
+  "source": "Set a {0} header on cached responses.",
+  "text": "Setzt einen {0}-Header für gecachte Antworten.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Setzt einen {0}-Header für gecachte Antworten."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "8c53366135cd1d9f",
+  "source": "A {0}, streamed as the response body.",
+  "text": "Einen {0}, der als Antwort-Body gestreamt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Einen {0}, der als Antwort-Body gestreamt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

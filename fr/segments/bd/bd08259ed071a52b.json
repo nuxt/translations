@@ -1,0 +1,14 @@
+{
+  "hash": "bd08259ed071a52b",
+  "source": "Nuxt also registers the tasks in the {0} directory of each {1}layer{/1} your project extends. When a layer defines a task with the same name as your project, your project's task is used.",
+  "text": "Nuxt enregistre aussi les tâches du répertoire {0} de chaque {1}layer (couche){/1} que votre projet étend. Lorsqu'un layer définit une tâche portant le même nom que dans votre projet, la tâche de votre projet est utilisée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt enregistre aussi les tâches du répertoire {0} de chaque {1}layer (couche){/1} que votre projet étend. Lorsqu'un layer définit une tâche portant le même nom que dans votre projet, la tâche de votre projet est utilisée."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

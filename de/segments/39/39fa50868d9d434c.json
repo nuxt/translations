@@ -1,0 +1,14 @@
+{
+  "hash": "39fa50868d9d434c",
+  "source": "The shape of the output depends on the deployment target, which with Nitro is set by a {0}deployment preset{/0}.",
+  "text": "Die Struktur der Ausgabe hängt vom Bereitstellungsziel ab, das bei Nitro über ein {0}Deployment-Preset{/0} festgelegt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Struktur der Ausgabe hängt vom Bereitstellungsziel ab, das bei Nitro über ein {0}Deployment-Preset{/0} festgelegt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

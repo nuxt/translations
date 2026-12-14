@@ -1,0 +1,14 @@
+{
+  "hash": "da72b61fe580e941",
+  "source": "With the default server builder, a parameter name can only contain letters, digits and underscores. Other characters are replaced with {0}, so {1} is available as {2}, and Nitro warns about a {3} in a parameter name.",
+  "text": "Mit dem Standard-Server-Builder darf ein Parametername nur Buchstaben, Ziffern und Unterstriche enthalten. Andere Zeichen werden durch {0} ersetzt, sodass {1} als {2} verfügbar ist, und Nitro warnt vor einem {3} in einem Parameternamen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mit dem Standard-Server-Builder darf ein Parametername nur Buchstaben, Ziffern und Unterstriche enthalten. Andere Zeichen werden durch {0} ersetzt, sodass {1} als {2} verfügbar ist, und Nitro warnt vor einem {3} in einem Parameternamen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c4297a6ffe2776da",
+  "source": "Code that imports only from {0} therefore runs under every server builder, and is not tied to a particular h3 or Nitro major. Import the utilities explicitly:",
+  "text": "Code, der nur aus {0} importiert, läuft daher unter jedem Server-Builder und ist nicht an eine bestimmte Major-Version von h3 oder Nitro gebunden. Importiere die Utilities explizit:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Code, der nur aus {0} importiert, läuft daher unter jedem Server-Builder und ist nicht an eine bestimmte Major-Version von h3 oder Nitro gebunden. Importiere die Utilities explizit:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

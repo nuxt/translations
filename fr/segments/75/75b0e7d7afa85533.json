@@ -1,0 +1,14 @@
+{
+  "hash": "75b0e7d7afa85533",
+  "source": "The request headers a preflight allows. {0} and an empty list both reflect the requested headers, so an empty list does not restrict them.",
+  "text": "Les en-têtes de requête autorisés par une requête preflight. {0} et une liste vide reflètent tous deux les en-têtes demandés ; une liste vide ne les restreint donc pas.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les en-têtes de requête autorisés par une requête preflight. {0} et une liste vide reflètent tous deux les en-têtes demandés ; une liste vide ne les restreint donc pas."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

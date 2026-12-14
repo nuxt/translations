@@ -1,0 +1,14 @@
+{
+  "hash": "a507cbce3b7ff574",
+  "source": "Call {0} from {1} at the top level of a route file to describe the route in the OpenAPI document. The {2} key takes an {3}OpenAPI operation object{/3}:",
+  "text": "Rufe {0} aus {1} auf oberster Ebene einer Routen-Datei auf, um die Route im OpenAPI-Dokument zu beschreiben. Der Schlüssel {2} akzeptiert ein {3}OpenAPI-Operation-Objekt{/3}:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Rufe {0} aus {1} auf oberster Ebene einer Routen-Datei auf, um die Route im OpenAPI-Dokument zu beschreiben. Der Schlüssel {2} akzeptiert ein {3}OpenAPI-Operation-Objekt{/3}:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

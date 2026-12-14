@@ -1,0 +1,14 @@
+{
+  "hash": "cba0e98d16eb45b7",
+  "source": "Nitro reads the top-level {0}, so {1} in server routes returns the same config as in the Vue app during server rendering. In the browser, the Vue app only receives {2} and {3}. {4} is deprecated: Nuxt merges it into {5}, and its values win.",
+  "text": "Nitro liest die {0} der obersten Ebene, sodass {1} in Server-Routen beim Server-Rendering dieselbe Konfiguration zurückgibt wie in der Vue-App. Im Browser erhält die Vue-App nur {2} und {3}. {4} wird nicht mehr empfohlen: Nuxt führt es mit {5} zusammen, und seine Werte haben Vorrang.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro liest die {0} der obersten Ebene, sodass {1} in Server-Routen beim Server-Rendering dieselbe Konfiguration zurückgibt wie in der Vue-App. Im Browser erhält die Vue-App nur {2} und {3}. {4} wird nicht mehr empfohlen: Nuxt führt es mit {5} zusammen, und seine Werte haben Vorrang."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

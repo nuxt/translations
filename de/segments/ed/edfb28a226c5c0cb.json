@@ -1,0 +1,15 @@
+{
+  "hash": "edfb28a226c5c0cb",
+  "source": "This is called for each route during prerendering. You can use this for fine-grained handling of each route that gets prerendered. Other server builders do not call this hook.",
+  "text": "Dieser Hook wird während des Vorab-Renderings für jede Route aufgerufen. Damit kannst du jede vorab gerenderte Route gezielt behandeln. Andere Server-Builder rufen diesen Hook nicht auf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "209c3703f61c1b55",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dieser Hook wird während des Vorab-Renderings für jede Route aufgerufen. Damit kannst du jede vorab gerenderte Route gezielt behandeln. Andere Server-Builder rufen diesen Hook nicht auf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

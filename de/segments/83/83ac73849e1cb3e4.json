@@ -1,0 +1,14 @@
+{
+  "hash": "83ac73849e1cb3e4",
+  "source": "Only {0} and {1} requests are cached. Other methods call the handler directly.",
+  "text": "Nur {0}- und {1}-Anfragen werden zwischengespeichert. Andere Methoden rufen den Handler direkt auf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nur {0}- und {1}-Anfragen werden zwischengespeichert. Andere Methoden rufen den Handler direkt auf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

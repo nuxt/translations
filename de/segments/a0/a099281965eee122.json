@@ -1,0 +1,14 @@
+{
+  "hash": "a099281965eee122",
+  "source": "Apply {0}CORS{/0} headers to the response, and respond to a preflight request.",
+  "text": "Wendet {0}CORS{/0}-Header auf die Antwort an und beantwortet eine Preflight-Anfrage.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wendet {0}CORS{/0}-Header auf die Antwort an und beantwortet eine Preflight-Anfrage."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

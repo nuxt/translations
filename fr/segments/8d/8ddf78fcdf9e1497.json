@@ -1,0 +1,14 @@
+{
+  "hash": "8ddf78fcdf9e1497",
+  "source": "A module that only needs renderer hooks can register a renderer plugin with {0} instead of a server plugin. A renderer plugin runs under every server builder, including {1}, while a server plugin only runs on Nitro.",
+  "text": "Un module qui n'a besoin que de hooks du renderer peut enregistrer un plugin de renderer avec {0} plutôt qu'un plugin de serveur. Un plugin de renderer s'exécute avec tous les builders de serveur, y compris {1}, alors qu'un plugin de serveur ne s'exécute que sur Nitro.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un module qui n'a besoin que de hooks du renderer peut enregistrer un plugin de renderer avec {0} plutôt qu'un plugin de serveur. Un plugin de renderer s'exécute avec tous les builders de serveur, y compris {1}, alors qu'un plugin de serveur ne s'exécute que sur Nitro."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "cdaf92931efa6941",
+  "source": "How long, in seconds, a preflight may be cached, such as {0}, or {1} to leave it to the client.",
+  "text": "Wie lange in Sekunden ein Preflight zwischengespeichert werden darf, z. B. {0}, oder {1}, um es dem Client zu überlassen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wie lange in Sekunden ein Preflight zwischengespeichert werden darf, z. B. {0}, oder {1}, um es dem Client zu überlassen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

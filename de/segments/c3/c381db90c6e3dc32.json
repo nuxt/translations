@@ -1,0 +1,14 @@
+{
+  "hash": "c381db90c6e3dc32",
+  "source": "These utilities access or configure Nitro, so they only take effect under {0} and {1}. Under a server builder that does not use Nitro, such as {2}, {3} throws, {4} returns {5}, and what the other utilities register is not applied.",
+  "text": "Diese Hilfsfunktionen greifen auf Nitro zu oder konfigurieren es und wirken sich daher nur unter {0} und {1} aus. Bei einem Server-Builder, der Nitro nicht verwendet, etwa {2}, löst {3} einen Fehler aus, {4} gibt {5} zurück und das, was die übrigen Hilfsfunktionen registrieren, wird nicht angewendet.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Diese Hilfsfunktionen greifen auf Nitro zu oder konfigurieren es und wirken sich daher nur unter {0} und {1} aus. Bei einem Server-Builder, der Nitro nicht verwendet, etwa {2}, löst {3} einen Fehler aus, {4} gibt {5} zurück und das, was die übrigen Hilfsfunktionen registrieren, wird nicht angewendet."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

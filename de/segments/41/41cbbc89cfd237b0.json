@@ -1,0 +1,14 @@
+{
+  "hash": "41cbbc89cfd237b0",
+  "source": "If you mount the {0} mount point in a {1}server plugin{/1} instead, also set {2} to {3}.",
+  "text": "Wenn du den Mount-Punkt {0} stattdessen in einem {1}Server-Plugin{/1} einhängst, setze zusätzlich {2} auf {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du den Mount-Punkt {0} stattdessen in einem {1}Server-Plugin{/1} einhängst, setze zusätzlich {2} auf {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

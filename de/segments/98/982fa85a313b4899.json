@@ -1,0 +1,14 @@
+{
+  "hash": "982fa85a313b4899",
+  "source": "With {0} (Nitro v2), import {1} and {2} from {3} instead.",
+  "text": "Importiere bei {0} (Nitro v2) stattdessen {1} und {2} aus {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Importiere bei {0} (Nitro v2) stattdessen {1} und {2} aus {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

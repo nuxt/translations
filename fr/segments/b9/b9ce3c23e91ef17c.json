@@ -1,0 +1,15 @@
+{
+  "hash": "b9ce3c23e91ef17c",
+  "source": "Use the shared/ directory to share functionality between the Vue app and the server.",
+  "text": "Utilisez le répertoire shared/ pour partager des fonctionnalités entre l'application Vue et le serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "458645c8a00e4065",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire shared/ pour partager des fonctionnalités entre l'application Vue et le serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

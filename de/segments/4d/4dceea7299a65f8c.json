@@ -1,0 +1,14 @@
+{
+  "hash": "4dceea7299a65f8c",
+  "source": "Add an {0} header with the cache status. Pass a string to rename it.",
+  "text": "Fügt einen {0}-Header mit dem Cache-Status hinzu. Übergib einen String, um ihn umzubenennen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fügt einen {0}-Header mit dem Cache-Status hinzu. Übergib einen String, um ihn umzubenennen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

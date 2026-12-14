@@ -1,0 +1,14 @@
+{
+  "hash": "d86a4ae0b1ee9e66",
+  "source": "The params, keyed by name. Without {0}, the values are percent-encoded, as they appear in the URL.",
+  "text": "Die Parameter mit ihrem Namen als Schlüssel. Ohne {0} sind die Werte prozentkodiert, so wie sie in der URL erscheinen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Parameter mit ihrem Namen als Schlüssel. Ohne {0} sind die Werte prozentkodiert, so wie sie in der URL erscheinen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

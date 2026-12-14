@@ -1,0 +1,14 @@
+{
+  "hash": "62999603a13279b5",
+  "source": "{0} does not serve dev server handlers, and warns that they are ignored.",
+  "text": "{0} ne sert pas les handlers du serveur de développement et avertit qu'ils sont ignorés.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ne sert pas les handlers du serveur de développement et avertit qu'ils sont ignorés."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

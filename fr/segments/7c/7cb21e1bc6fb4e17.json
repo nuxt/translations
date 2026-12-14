@@ -1,0 +1,14 @@
+{
+  "hash": "7cb21e1bc6fb4e17",
+  "source": "Fetch a route of the app in-process.",
+  "text": "Récupérez une route de l'application en cours de processus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Récupérez une route de l'application en cours de processus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

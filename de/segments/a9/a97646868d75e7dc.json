@@ -1,0 +1,14 @@
+{
+  "hash": "a97646868d75e7dc",
+  "source": "The hooks the Nuxt renderer calls while it renders a page, under any server builder: {0}, {1}, {2}, {3}, {4} and {5}. Each is called with a context and an object carrying the {6}. {7} is only called on Nitro, which is the only server builder that renders server components.",
+  "text": "Die Hooks, die der Nuxt-Renderer beim Rendern einer Seite unter jedem Server-Builder aufruft: {0}, {1}, {2}, {3}, {4} und {5}. Jeder wird mit einem Kontext und einem Objekt aufgerufen, das {6} enthält. {7} wird nur unter Nitro aufgerufen, dem einzigen Server-Builder, der Server-Komponenten rendert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Hooks, die der Nuxt-Renderer beim Rendern einer Seite unter jedem Server-Builder aufruft: {0}, {1}, {2}, {3}, {4} und {5}. Jeder wird mit einem Kontext und einem Objekt aufgerufen, das {6} enthält. {7} wird nur unter Nitro aufgerufen, dem einzigen Server-Builder, der Server-Komponenten rendert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

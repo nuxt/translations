@@ -1,0 +1,14 @@
+{
+  "hash": "c06a2469db1e4d4c",
+  "source": "Register and call server runtime hooks, including the renderer hooks, from server code.",
+  "text": "Registriere und rufe Server-Runtime-Hooks, einschließlich der Renderer-Hooks, aus Servercode auf.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Registriere und rufe Server-Runtime-Hooks, einschließlich der Renderer-Hooks, aus Servercode auf."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

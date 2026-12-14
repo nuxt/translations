@@ -1,0 +1,14 @@
+{
+  "hash": "40219492f219f9ad",
+  "source": "Where scheduled tasks run depends on the deployment preset. The Node.js presets run them in the server process. With the default server builder, some platform presets, such as Cloudflare and Vercel, also register them with the platform's own cron triggers.",
+  "text": "Wo geplante Tasks ausgeführt werden, hängt vom Deployment-Preset ab. Die Node.js-Presets führen sie im Serverprozess aus. Mit dem Standard-Server-Builder registrieren einige Plattform-Presets, etwa für Cloudflare und Vercel, sie zusätzlich bei den plattformeigenen Cron-Triggern.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wo geplante Tasks ausgeführt werden, hängt vom Deployment-Preset ab. Die Node.js-Presets führen sie im Serverprozess aus. Mit dem Standard-Server-Builder registrieren einige Plattform-Presets, etwa für Cloudflare und Vercel, sie zusätzlich bei den plattformeigenen Cron-Triggern."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

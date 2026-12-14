@@ -1,0 +1,14 @@
+{
+  "hash": "393575b57ba639a5",
+  "source": "The pluggable part that turns the app build into a deployable server.",
+  "text": "La partie modulable qui transforme le build de l'application en un serveur déployable.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La partie modulable qui transforme le build de l'application en un serveur déployable."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

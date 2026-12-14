@@ -1,0 +1,14 @@
+{
+  "hash": "c09560200eec9342",
+  "source": "Set the status, and optionally the reason phrase, of the response.",
+  "text": "Définit le statut de la réponse et, éventuellement, son message d'état.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définit le statut de la réponse et, éventuellement, son message d'état."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

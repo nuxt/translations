@@ -1,0 +1,14 @@
+{
+  "hash": "74ab8d9c7645b018",
+  "source": "Server Middleware Runs for WebSocket Upgrades",
+  "text": "Server-Middleware wird bei WebSocket-Upgrades ausgeführt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Middleware wird bei WebSocket-Upgrades ausgeführt"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

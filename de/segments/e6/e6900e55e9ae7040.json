@@ -1,0 +1,14 @@
+{
+  "hash": "e6900e55e9ae7040",
+  "source": "Restrict the cookie to same-site requests.",
+  "text": "Beschränkt das Cookie auf Same-Site-Anfragen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Beschränkt das Cookie auf Same-Site-Anfragen."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "b044eebce9ebac3f",
+  "source": "Fetch a route of the app in-process, without a network round trip.",
+  "text": "Ruft eine Route der App im selben Prozess ab, ohne Netzwerk-Roundtrip.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ruft eine Route der App im selben Prozess ab, ohne Netzwerk-Roundtrip."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

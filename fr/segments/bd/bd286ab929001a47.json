@@ -1,0 +1,14 @@
+{
+  "hash": "bd286ab929001a47",
+  "source": "In server code, import {0} from {1} and throw it from a handler. The error response is sent with the error's {2}, {3} and {4}.",
+  "text": "Dans le code serveur, importez {0} depuis {1} et lancez-la depuis un gestionnaire. La réponse d'erreur est envoyée avec les valeurs {2}, {3} et {4} de l'erreur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans le code serveur, importez {0} depuis {1} et lancez-la depuis un gestionnaire. La réponse d'erreur est envoyée avec les valeurs {2}, {3} et {4} de l'erreur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

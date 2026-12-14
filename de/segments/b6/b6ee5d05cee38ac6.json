@@ -1,0 +1,14 @@
+{
+  "hash": "b6ee5d05cee38ac6",
+  "source": "Register runtime hooks on {0} to run code during the lifecycle of the server:",
+  "text": "Registriere Runtime-Hooks auf {0}, um Code während des Lebenszyklus des Servers auszuführen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Registriere Runtime-Hooks auf {0}, um Code während des Lebenszyklus des Servers auszuführen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

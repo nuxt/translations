@@ -1,0 +1,14 @@
+{
+  "hash": "2ff6bceb13b243bc",
+  "source": "{0}: called when a request is received, with the event",
+  "text": "{0}: wird aufgerufen, wenn eine Anfrage empfangen wird, mit dem Event",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: wird aufgerufen, wenn eine Anfrage empfangen wird, mit dem Event"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "295822c9907cc1cd",
+  "source": "The status and headers of the response to send. {0} is a standard {1} object.",
+  "text": "Le statut et les en-têtes de la réponse à envoyer. {0} est un objet {1} standard.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le statut et les en-têtes de la réponse à envoyer. {0} est un objet {1} standard."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

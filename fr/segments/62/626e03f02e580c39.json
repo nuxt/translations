@@ -1,0 +1,14 @@
+{
+  "hash": "626e03f02e580c39",
+  "source": "The {0} Key",
+  "text": "La clé {0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La clé {0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

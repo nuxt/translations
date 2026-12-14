@@ -1,0 +1,14 @@
+{
+  "hash": "1d1f897c2170dcf3",
+  "source": "{0}: a function called with the {1} for each request the route matches. It may be {2}. What it returns is the response: see {3}Return Values{/3}.",
+  "text": "{0} : une fonction appelée avec le {1} pour chaque requête correspondant à la route. Elle peut être {2}. Ce qu'elle renvoie constitue la réponse : voir {3}Valeurs de retour{/3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : une fonction appelée avec le {1} pour chaque requête correspondant à la route. Elle peut être {2}. Ce qu'elle renvoie constitue la réponse : voir {3}Valeurs de retour{/3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

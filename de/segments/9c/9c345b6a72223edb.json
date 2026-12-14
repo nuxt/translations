@@ -1,0 +1,14 @@
+{
+  "hash": "9c345b6a72223edb",
+  "source": "By default, {0} only adds the type declarations to the Nuxt context. To also add them to the server context, set {1} to {2}. This only applies on Nitro server builders. For other server builders, push the template to {3} in the {4} hook.",
+  "text": "Standardmäßig fügt {0} die Typdeklarationen nur zum Nuxt-Kontext hinzu. Um sie auch zum Server-Kontext hinzuzufügen, setze {1} auf {2}. Das gilt nur für Nitro-Server-Builder. Bei anderen Server-Buildern füge die Vorlage im {4}-Hook zu {3} hinzu.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Standardmäßig fügt {0} die Typdeklarationen nur zum Nuxt-Kontext hinzu. Um sie auch zum Server-Kontext hinzuzufügen, setze {1} auf {2}. Das gilt nur für Nitro-Server-Builder. Bei anderen Server-Buildern füge die Vorlage im {4}-Hook zu {3} hinzu."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

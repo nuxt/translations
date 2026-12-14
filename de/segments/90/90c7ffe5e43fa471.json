@@ -1,0 +1,14 @@
+{
+  "hash": "90c7ffe5e43fa471",
+  "source": "A page under a {0}, {1} or {2} rule is rendered without streaming. A page under a {3} or {4} rule also renders without the query string, cookies and request headers that the rule doesn't keep, so the Vue app sees the same request whichever user fills the cache. For example, {5} doesn't see a cookie that isn't listed in {6} while the page renders on the server. Nitro doesn't apply this filter to an {7} rule, so check what your platform caches before putting a page that depends on cookies under one. Only successful responses are stored, so an error page isn't cached.",
+  "text": "Eine Seite unter einer {0}-, {1}- oder {2}-Regel wird ohne Streaming gerendert. Eine Seite unter einer {3}- oder {4}-Regel wird zudem ohne die Query-Parameter, Cookies und Anfrage-Header gerendert, die die Regel nicht beibehält. So sieht die Vue-App immer dieselbe Anfrage, egal welche Nutzenden den Cache füllen. Zum Beispiel sieht {5} ein Cookie, das nicht in {6} aufgeführt ist, nicht, während die Seite auf dem Server gerendert wird. Nitro wendet diesen Filter nicht auf eine {7}-Regel an. Prüfe daher, was deine Plattform cacht, bevor du eine Seite, die von Cookies abhängt, unter eine solche Regel stellst. Nur erfolgreiche Antworten werden gespeichert, eine Fehlerseite wird also nicht gecacht.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Seite unter einer {0}-, {1}- oder {2}-Regel wird ohne Streaming gerendert. Eine Seite unter einer {3}- oder {4}-Regel wird zudem ohne die Query-Parameter, Cookies und Anfrage-Header gerendert, die die Regel nicht beibehält. So sieht die Vue-App immer dieselbe Anfrage, egal welche Nutzenden den Cache füllen. Zum Beispiel sieht {5} ein Cookie, das nicht in {6} aufgeführt ist, nicht, während die Seite auf dem Server gerendert wird. Nitro wendet diesen Filter nicht auf eine {7}-Regel an. Prüfe daher, was deine Plattform cacht, bevor du eine Seite, die von Cookies abhängt, unter eine solche Regel stellst. Nur erfolgreiche Antworten werden gespeichert, eine Fehlerseite wird also nicht gecacht."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5fb17e2f50a7cfda",
+  "source": "The error class {0} constructs. Its {1} is {2}, which is how the server runtime recognizes it.",
+  "text": "Die Fehlerklasse, die {0} erstellt. Ihr {1} ist {2}, woran die Server-Runtime sie erkennt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Fehlerklasse, die {0} erstellt. Ihr {1} ist {2}, woran die Server-Runtime sie erkennt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

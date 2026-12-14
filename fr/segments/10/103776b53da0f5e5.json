@@ -1,0 +1,14 @@
+{
+  "hash": "103776b53da0f5e5",
+  "source": "Files in {0} are registered as routes prefixed with {1}, and files in {2} as routes without a prefix.",
+  "text": "Les fichiers de {0} sont enregistrés comme des routes préfixées par {1}, et ceux de {2} comme des routes sans préfixe.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers de {0} sont enregistrés comme des routes préfixées par {1}, et ceux de {2} comme des routes sans préfixe."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "15c1b018efe9afa7",
+  "source": "Errors in server routes and server middleware ({0} directory)",
+  "text": "Fehler in Server-Routen und Server-Middleware (Verzeichnis {0})",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "19dcf5e8c31044e2",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Fehler in Server-Routen und Server-Middleware (Verzeichnis {0})"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

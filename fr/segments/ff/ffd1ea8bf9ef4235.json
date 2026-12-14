@@ -1,0 +1,14 @@
+{
+  "hash": "ffd1ea8bf9ef4235",
+  "source": "{0}, sent as an empty body.",
+  "text": "{0}, envoyé comme un corps vide.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}, envoyé comme un corps vide."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

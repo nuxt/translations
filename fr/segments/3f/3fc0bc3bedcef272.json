@@ -1,0 +1,14 @@
+{
+  "hash": "3fc0bc3bedcef272",
+  "source": "Data that Nuxt shares between prerendered pages. It is cleared at the start of every build",
+  "text": "Données que Nuxt partage entre les pages prérendues. Il est vidé au début de chaque build",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Données que Nuxt partage entre les pages prérendues. Il est vidé au début de chaque build"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

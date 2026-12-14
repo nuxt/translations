@@ -1,0 +1,14 @@
+{
+  "hash": "857351ab0ed61c20",
+  "source": "{0}: Specifies whether to use lazy loading to import the handler.",
+  "text": "{0} : indique s'il faut utiliser le chargement différé pour importer le gestionnaire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} : indique s'il faut utiliser le chargement différé pour importer le gestionnaire."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

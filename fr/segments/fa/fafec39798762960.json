@@ -1,0 +1,14 @@
+{
+  "hash": "fafec39798762960",
+  "source": "A client can send any value in these headers. Enable them only behind a proxy you control that overwrites them.",
+  "text": "Un client peut envoyer n'importe quelle valeur dans ces en-têtes. Activez-les uniquement derrière un proxy que vous contrôlez et qui les écrase.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un client peut envoyer n'importe quelle valeur dans ces en-têtes. Activez-les uniquement derrière un proxy que vous contrôlez et qui les écrase."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

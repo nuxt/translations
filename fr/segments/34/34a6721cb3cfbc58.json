@@ -1,0 +1,14 @@
+{
+  "hash": "34a6721cb3cfbc58",
+  "source": "Encode the value. Defaults to {0}.",
+  "text": "Encode la valeur. Vaut {0} par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Encode la valeur. Vaut {0} par défaut."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

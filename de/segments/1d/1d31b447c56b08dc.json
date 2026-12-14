@@ -1,0 +1,14 @@
+{
+  "hash": "1d31b447c56b08dc",
+  "source": "The {0} and {1} headers are removed unless you set {2}.",
+  "text": "Die Header {0} und {1} werden entfernt, sofern du nicht {2} setzt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Header {0} und {1} werden entfernt, sofern du nicht {2} setzt."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

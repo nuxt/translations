@@ -1,0 +1,14 @@
+{
+  "hash": "ab7765ac4c5c4863",
+  "source": "The {0} mount point of {1}KV storage{/1}",
+  "text": "Le point de montage {0} du {1}stockage KV{/1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le point de montage {0} du {1}stockage KV{/1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

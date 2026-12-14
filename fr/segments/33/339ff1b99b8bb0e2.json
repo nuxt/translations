@@ -1,0 +1,14 @@
+{
+  "hash": "339ff1b99b8bb0e2",
+  "source": "To use a different driver while prerendering, set it in {0}.",
+  "text": "Pour utiliser un driver différent pendant le prérendu, définissez-le dans {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour utiliser un driver différent pendant le prérendu, définissez-le dans {0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

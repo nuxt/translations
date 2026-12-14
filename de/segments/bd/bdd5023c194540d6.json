@@ -1,0 +1,14 @@
+{
+  "hash": "bdd5023c194540d6",
+  "source": "An {0} body is parsed into an object of its fields, with a repeated field collected into an array.",
+  "text": "Ein {0}-Body wird in ein Objekt aus seinen Feldern geparst, wobei ein wiederholtes Feld in einem Array gesammelt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein {0}-Body wird in ein Objekt aus seinen Feldern geparst, wobei ein wiederholtes Feld in einem Array gesammelt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

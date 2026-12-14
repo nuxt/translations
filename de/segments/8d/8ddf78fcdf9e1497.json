@@ -1,0 +1,14 @@
+{
+  "hash": "8ddf78fcdf9e1497",
+  "source": "A module that only needs renderer hooks can register a renderer plugin with {0} instead of a server plugin. A renderer plugin runs under every server builder, including {1}, while a server plugin only runs on Nitro.",
+  "text": "Ein Modul, das nur Renderer-Hooks benötigt, kann mit {0} ein Renderer-Plugin statt eines Server-Plugins registrieren. Ein Renderer-Plugin läuft unter jedem Server-Builder, einschließlich {1}, während ein Server-Plugin nur unter Nitro läuft.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Modul, das nur Renderer-Hooks benötigt, kann mit {0} ein Renderer-Plugin statt eines Server-Plugins registrieren. Ein Renderer-Plugin läuft unter jedem Server-Builder, einschließlich {1}, während ein Server-Plugin nur unter Nitro läuft."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

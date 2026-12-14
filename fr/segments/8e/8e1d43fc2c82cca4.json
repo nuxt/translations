@@ -1,0 +1,14 @@
+{
+  "hash": "8e1d43fc2c82cca4",
+  "source": "In the Vue app, use {0} to redirect instead.",
+  "text": "Dans l'application Vue, utilisez plutôt {0} pour rediriger.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dans l'application Vue, utilisez plutôt {0} pour rediriger."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

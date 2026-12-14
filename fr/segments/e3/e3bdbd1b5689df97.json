@@ -1,0 +1,14 @@
+{
+  "hash": "e3bdbd1b5689df97",
+  "source": "Use the server/plugins/ directory to register Nitro plugins, which run once when the server starts.",
+  "text": "Utilisez le répertoire server/plugins/ pour enregistrer des plugins Nitro, qui s'exécutent une seule fois au démarrage du serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Utilisez le répertoire server/plugins/ pour enregistrer des plugins Nitro, qui s'exécutent une seule fois au démarrage du serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

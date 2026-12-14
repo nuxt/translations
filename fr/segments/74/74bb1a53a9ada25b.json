@@ -1,0 +1,14 @@
+{
+  "hash": "74bb1a53a9ada25b",
+  "source": "Construct an error carrying an HTTP status, to throw from a server handler.",
+  "text": "Construit une erreur portant un statut HTTP, à lancer depuis un handler serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Construit une erreur portant un statut HTTP, à lancer depuis un handler serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

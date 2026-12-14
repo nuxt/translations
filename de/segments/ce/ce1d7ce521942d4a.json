@@ -1,0 +1,15 @@
+{
+  "hash": "ce1d7ce521942d4a",
+  "source": "Route middleware run within the Vue app. Despite the similar name, they are completely different from {0}server middleware{/0}, which run on the server.",
+  "text": "Routen-Middleware läuft innerhalb der Vue-Anwendung. Trotz des ähnlichen Namens unterscheidet sie sich grundlegend von {0}Server-Middleware{/0}, die auf dem Server ausgeführt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d85a23578db8e0ef",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routen-Middleware läuft innerhalb der Vue-Anwendung. Trotz des ähnlichen Namens unterscheidet sie sich grundlegend von {0}Server-Middleware{/0}, die auf dem Server ausgeführt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

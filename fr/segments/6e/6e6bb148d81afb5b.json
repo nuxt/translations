@@ -1,0 +1,14 @@
+{
+  "hash": "6e6bb148d81afb5b",
+  "source": "Nuxt prepares the route rules before Nitro reads them, including any that modules add in the {0} hook:",
+  "text": "Nuxt prépare les règles de route avant que Nitro ne les lise, y compris celles que les modules ajoutent dans le hook {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt prépare les règles de route avant que Nitro ne les lise, y compris celles que les modules ajoutent dans le hook {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

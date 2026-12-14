@@ -1,0 +1,14 @@
+{
+  "hash": "fb124bca283205bc",
+  "source": "Route metadata. On Nitro v3, a handler reads it from {0}. It is not added to the OpenAPI document: see {1}Route Meta{/1}.",
+  "text": "Routen-Metadaten. Unter Nitro v3 liest ein Handler sie aus {0}. Sie werden nicht in das OpenAPI-Dokument übernommen: siehe {1}Route Meta{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Routen-Metadaten. Unter Nitro v3 liest ein Handler sie aus {0}. Sie werden nicht in das OpenAPI-Dokument übernommen: siehe {1}Route Meta{/1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

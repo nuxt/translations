@@ -1,0 +1,14 @@
+{
+  "hash": "4fd8d23e51982038",
+  "source": "With the default server builder, Nitro reserves dotted suffixes in the names of the files it scans, so a file such as {0} fails the build (and is ignored with an error in development). A suffix is allowed when it is:",
+  "text": "Avec le server builder par défaut, Nitro réserve les suffixes avec un point dans les noms des fichiers qu'il analyse, de sorte qu'un fichier tel que {0} fait échouer le build (et est ignoré avec une erreur en développement). Un suffixe est autorisé s'il s'agit :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec le server builder par défaut, Nitro réserve les suffixes avec un point dans les noms des fichiers qu'il analyse, de sorte qu'un fichier tel que {0} fait échouer le build (et est ignoré avec une erreur en développement). Un suffixe est autorisé s'il s'agit :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

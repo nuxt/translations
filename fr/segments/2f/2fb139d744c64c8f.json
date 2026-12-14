@@ -1,0 +1,14 @@
+{
+  "hash": "2fb139d744c64c8f",
+  "source": "A {0} is sent with its own status. Headers set on {1} are added to it, replacing a header of the same name, apart from {2}, which is appended. Under {3}, they are not added to a {4} whose status is {5} or above.",
+  "text": "Une {0} est envoyée avec son propre statut. Les en-têtes définis sur {1} lui sont ajoutés et remplacent un en-tête du même nom, à l'exception de {2}, qui est ajouté à la suite. Avec {3}, ils ne sont pas ajoutés à une {4} dont le statut est {5} ou supérieur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une {0} est envoyée avec son propre statut. Les en-têtes définis sur {1} lui sont ajoutés et remplacent un en-tête du même nom, à l'exception de {2}, qui est ajouté à la suite. Avec {3}, ils ne sont pas ajoutés à une {4} dont le statut est {5} ou supérieur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

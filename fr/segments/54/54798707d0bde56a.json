@@ -1,0 +1,14 @@
+{
+  "hash": "54798707d0bde56a",
+  "source": "'bar/baz' for /api/foo/bar/baz",
+  "text": "'bar/baz' pour /api/foo/bar/baz",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "'bar/baz' pour /api/foo/bar/baz"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "166c2e4d02410434",
+  "source": "In Nuxt 5, the utilities Nitro and h3 provide are not auto-imported in server code. Import them from {0}, or for Nitro-only features from {1} on Nitro v3 and {2} on Nitro v2. To auto-import them while you migrate, enable {3}.",
+  "text": "In Nuxt 5 werden die Hilfsfunktionen von Nitro und h3 im Servercode nicht automatisch importiert. Importiere sie aus {0}, oder für Funktionen, die nur Nitro betreffen, bei Nitro v3 aus {1} und bei Nitro v2 aus {2}. Aktiviere {3}, um sie während der Migration automatisch zu importieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "In Nuxt 5 werden die Hilfsfunktionen von Nitro und h3 im Servercode nicht automatisch importiert. Importiere sie aus {0}, oder für Funktionen, die nur Nitro betreffen, bei Nitro v3 aus {1} und bei Nitro v2 aus {2}. Aktiviere {3}, um sie während der Migration automatisch zu importieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

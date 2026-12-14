@@ -1,0 +1,15 @@
+{
+  "hash": "5c11db299ead55b8",
+  "source": "This allows the {0} module to be used within server code.",
+  "text": "Dadurch kann das Modul {0} im Servercode verwendet werden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "27c65e8a16b87ffb",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dadurch kann das Modul {0} im Servercode verwendet werden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

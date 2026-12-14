@@ -1,0 +1,14 @@
+{
+  "hash": "1b789685be09ee23",
+  "source": "Nuxt's own per-request state, used by the renderer and the server builder.",
+  "text": "Der eigene Zustand von Nuxt pro Anfrage, den der Renderer und der Server-Builder verwenden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der eigene Zustand von Nuxt pro Anfrage, den der Renderer und der Server-Builder verwenden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

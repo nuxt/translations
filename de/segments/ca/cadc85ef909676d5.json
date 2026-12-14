@@ -1,0 +1,14 @@
+{
+  "hash": "cadc85ef909676d5",
+  "source": "{0} also registers the hooks that modules declare on {1}.",
+  "text": "{0} registriert außerdem die Hooks, die Module auf {1} deklarieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} registriert außerdem die Hooks, die Module auf {1} deklarieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

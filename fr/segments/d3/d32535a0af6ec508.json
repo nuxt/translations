@@ -1,0 +1,14 @@
+{
+  "hash": "d32535a0af6ec508",
+  "source": "Rendering a page. A further tag, such as {0}, can follow",
+  "text": "Rendu d'une page. Un autre tag, comme {0}, peut suivre",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Rendu d'une page. Un autre tag, comme {0}, peut suivre"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "7c8a2eb56b3a73cf",
+  "source": "{0} from {1}, in the Vue app, only recognizes errors created by Nuxt.",
+  "text": "{0} aus {1} erkennt in der Vue-App nur Fehler, die von Nuxt erstellt wurden.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} aus {1} erkennt in der Vue-App nur Fehler, die von Nuxt erstellt wurden."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

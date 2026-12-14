@@ -1,0 +1,14 @@
+{
+  "hash": "1f5ad62ce0436571",
+  "source": "{0}Cached handlers and functions{/0}, and the caching route rules they share a cache with",
+  "text": "{0}Handlers et fonctions mis en cache{/0}, ainsi que les règles de route de cache avec lesquelles ils partagent un cache",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}Handlers et fonctions mis en cache{/0}, ainsi que les règles de route de cache avec lesquelles ils partagent un cache"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

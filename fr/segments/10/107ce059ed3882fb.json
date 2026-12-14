@@ -1,0 +1,14 @@
+{
+  "hash": "107ce059ed3882fb",
+  "source": "{0} is a shorthand for {1}. {2} uses the default {3} of one second, so prefer a number. {4} turns caching off for routes that a broader rule caches.",
+  "text": "{0} est un raccourci pour {1}. {2} utilise la valeur par défaut de {3}, soit une seconde, donc préférez un nombre. {4} désactive la mise en cache des routes qu'une règle plus large met en cache.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est un raccourci pour {1}. {2} utilise la valeur par défaut de {3}, soit une seconde, donc préférez un nombre. {4} désactive la mise en cache des routes qu'une règle plus large met en cache."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

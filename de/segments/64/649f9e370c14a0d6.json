@@ -1,0 +1,14 @@
+{
+  "hash": "649f9e370c14a0d6",
+  "source": "How long an entry is fresh, in seconds. {0} disables caching.",
+  "text": "Wie lange ein Eintrag aktuell ist, in Sekunden. {0} deaktiviert das Caching.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wie lange ein Eintrag aktuell ist, in Sekunden. {0} deaktiviert das Caching."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "340668fb11b48db8",
+  "source": "Nitro provides a lightweight SQL database layer built on {0}db0{/0}, with connectors for SQLite, PostgreSQL, MySQL, Cloudflare D1 and more.",
+  "text": "Nitro bietet eine schlanke SQL-Datenbankschicht auf Basis von {0}db0{/0} mit Konnektoren für SQLite, PostgreSQL, MySQL, Cloudflare D1 und mehr.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro bietet eine schlanke SQL-Datenbankschicht auf Basis von {0}db0{/0} mit Konnektoren für SQLite, PostgreSQL, MySQL, Cloudflare D1 und mehr."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

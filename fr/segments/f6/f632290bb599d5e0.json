@@ -1,0 +1,14 @@
+{
+  "hash": "f632290bb599d5e0",
+  "source": "A file without a method suffix handles every method. With the default server builder, a {0} request is handled by the {1} handler when there is no {2} one, and the {3} suffix is supported too.",
+  "text": "Un fichier sans suffixe de méthode gère toutes les méthodes. Avec le builder de serveur par défaut, une requête {0} est gérée par le gestionnaire {1} lorsqu'il n'existe pas de gestionnaire {2}, et le suffixe {3} est également pris en charge.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un fichier sans suffixe de méthode gère toutes les méthodes. Avec le builder de serveur par défaut, une requête {0} est gérée par le gestionnaire {1} lorsqu'il n'existe pas de gestionnaire {2}, et le suffixe {3} est également pris en charge."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

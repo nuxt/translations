@@ -1,0 +1,14 @@
+{
+  "hash": "7c12ea95295dc7ce",
+  "source": "Anything attached to {0} reaches the client. Only attach what the client may see, and avoid putting unvalidated user input in the {1}.",
+  "text": "Tout ce qui est attaché à {0} parvient au client. N'attachez que ce que le client peut voir, et évitez de placer des saisies utilisateur non validées dans {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Tout ce qui est attaché à {0} parvient au client. N'attachez que ce que le client peut voir, et évitez de placer des saisies utilisateur non validées dans {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

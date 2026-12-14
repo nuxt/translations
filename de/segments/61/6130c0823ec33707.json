@@ -1,0 +1,14 @@
+{
+  "hash": "6130c0823ec33707",
+  "source": "Suffix a file name with {0}, {1} or {2} to register the route only in that environment:",
+  "text": "Hänge {0}, {1} oder {2} als Suffix an einen Dateinamen an, um die Route nur in dieser Umgebung zu registrieren:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Hänge {0}, {1} oder {2} als Suffix an einen Dateinamen an, um die Route nur in dieser Umgebung zu registrieren:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "dc6e80cb080966ab",
+  "source": "Members beyond those of {0}, such as {1}, {2} or {3} on Nitro, belong to the server builder. Code that reads them only runs on that builder.",
+  "text": "Mitglieder über die von {0} hinaus, etwa {1}, {2} oder {3} bei Nitro, gehören zum Server-Builder. Code, der sie liest, läuft nur mit diesem Builder.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Mitglieder über die von {0} hinaus, etwa {1}, {2} oder {3} bei Nitro, gehören zum Server-Builder. Code, der sie liest, läuft nur mit diesem Builder."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e25fdb669b6c399e",
+  "source": "A handler defined with {0} from {1} receives a {2}:",
+  "text": "Un handler défini avec {0} depuis {1} reçoit un {2} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un handler défini avec {0} depuis {1} reçoit un {2} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

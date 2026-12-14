@@ -1,0 +1,14 @@
+{
+  "hash": "808e1ed44e94751c",
+  "source": "{0} does not read {1}. It rejects a multipart body with a {2} and leaves it unread, so read it with {3} instead.",
+  "text": "{0} liest {1} nicht aus. Es lehnt einen Multipart-Body mit einem {2} ab und lässt ihn ungelesen, lies ihn daher stattdessen mit {3} aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} liest {1} nicht aus. Es lehnt einen Multipart-Body mit einem {2} ab und lässt ihn ungelesen, lies ihn daher stattdessen mit {3} aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "10690e940cc711bd",
+  "source": "Files in {0} follow the same rules as files in {1}:",
+  "text": "Les fichiers de {0} suivent les mêmes règles que ceux de {1} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers de {0} suivent les mêmes règles que ceux de {1} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

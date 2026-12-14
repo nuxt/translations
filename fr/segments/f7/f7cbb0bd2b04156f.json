@@ -1,0 +1,15 @@
+{
+  "hash": "f7cbb0bd2b04156f",
+  "source": "{0} is the event that {1} utilities operate from: the request, its URL, the response to be sent, and the request context.",
+  "text": "{0} est l'événement à partir duquel les utilitaires {1} opèrent : la requête, son URL, la réponse à envoyer et le contexte de la requête.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ebd673a036848db9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est l'événement à partir duquel les utilitaires {1} opèrent : la requête, son URL, la réponse à envoyer et le contexte de la requête."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

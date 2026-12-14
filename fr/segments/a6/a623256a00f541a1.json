@@ -1,0 +1,14 @@
+{
+  "hash": "a623256a00f541a1",
+  "source": "Presets are provided by Nitro. With {0} and SSR enabled, {1} emits a Node.js entry at {2}, and other platforms are targeted by adding their Vite plugin to {3}. A platform that builds from an entry of its own, such as a Cloudflare Worker with {4}, needs that entry to render with the {5} exported from {6} (see {7}Giving Deploy Targets a Handler{/7}).",
+  "text": "Les presets sont fournis par Nitro. Avec {0} et SSR activé, {1} génère une entrée Node.js dans {2}, et les autres plateformes sont ciblées en ajoutant leur plugin Vite à {3}. Une plateforme qui effectue son build à partir de sa propre entrée, comme un Cloudflare Worker avec {4}, nécessite que cette entrée effectue le rendu avec le {5} exporté depuis {6} (voir {7}Donner un handler aux cibles de déploiement{/7}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les presets sont fournis par Nitro. Avec {0} et SSR activé, {1} génère une entrée Node.js dans {2}, et les autres plateformes sont ciblées en ajoutant leur plugin Vite à {3}. Une plateforme qui effectue son build à partir de sa propre entrée, comme un Cloudflare Worker avec {4}, nécessite que cette entrée effectue le rendu avec le {5} exporté depuis {6} (voir {7}Donner un handler aux cibles de déploiement{/7})."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

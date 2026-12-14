@@ -1,0 +1,14 @@
+{
+  "hash": "7a8da8cf6788146c",
+  "source": "With {0}, the first entry of the {1} header is returned when the request has one.",
+  "text": "Avec {0}, la première entrée de l'en-tête {1} est renvoyée lorsque la requête en possède un.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0}, la première entrée de l'en-tête {1} est renvoyée lorsque la requête en possède un."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

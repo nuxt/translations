@@ -1,0 +1,14 @@
+{
+  "hash": "7f865c824abffc10",
+  "source": "Read the runtime config, the app config and the route rules.",
+  "text": "Liest die Laufzeitkonfiguration, die App-Konfiguration und die Route-Rules aus.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Liest die Laufzeitkonfiguration, die App-Konfiguration und die Route-Rules aus."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

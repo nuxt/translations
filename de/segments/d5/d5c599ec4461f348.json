@@ -1,0 +1,14 @@
+{
+  "hash": "d5c599ec4461f348",
+  "source": "These utilities read the incoming request from a {0}. The request itself is also available as {1}, a standard {2}, and its parsed URL as {3}.",
+  "text": "Diese Utilities lesen die eingehende Anfrage aus einem {0} aus. Die Anfrage selbst ist auch als {1} verfügbar, ein standardmäßiges {2}, und ihre geparste URL als {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Diese Utilities lesen die eingehende Anfrage aus einem {0} aus. Die Anfrage selbst ist auch als {1} verfügbar, ein standardmäßiges {2}, und ihre geparste URL als {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "fda61f74c8948915",
+  "source": "Whether the error shows the full-screen error page in the Vue app.",
+  "text": "Indique si l'erreur affiche la page d'erreur plein écran dans l'application Vue.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Indique si l'erreur affiche la page d'erreur plein écran dans l'application Vue."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

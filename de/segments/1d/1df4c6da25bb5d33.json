@@ -1,0 +1,14 @@
+{
+  "hash": "1df4c6da25bb5d33",
+  "source": "Return a {0} to stream the response:",
+  "text": "Gib einen {0} zurück, um die Antwort zu streamen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gib einen {0} zurück, um die Antwort zu streamen:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

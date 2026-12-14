@@ -1,0 +1,14 @@
+{
+  "hash": "a9aef0752aa0c65a",
+  "source": "{0} for an error created with {1}, and for an HTTP error the server runtime throws for itself, such as h3's {2}. The check is structural, so it works for errors that are not {3} instances.",
+  "text": "{0} für einen mit {1} erstellten Fehler und für einen HTTP-Fehler, den die Server-Runtime selbst auslöst, etwa h3s {2}. Die Prüfung ist strukturell, daher funktioniert sie auch für Fehler, die keine {3}-Instanzen sind.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} für einen mit {1} erstellten Fehler und für einen HTTP-Fehler, den die Server-Runtime selbst auslöst, etwa h3s {2}. Die Prüfung ist strukturell, daher funktioniert sie auch für Fehler, die keine {3}-Instanzen sind."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

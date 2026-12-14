@@ -1,0 +1,14 @@
+{
+  "hash": "22ac4f40bb84573a",
+  "source": "To report errors without changing responses, use the {0}{1} hook{/0} instead.",
+  "text": "Pour signaler les erreurs sans modifier les réponses, utilisez plutôt le {0}hook {1}{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour signaler les erreurs sans modifier les réponses, utilisez plutôt le {0}hook {1}{/0}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

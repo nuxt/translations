@@ -1,0 +1,14 @@
+{
+  "hash": "00a0bd7368cf5844",
+  "source": "Exports of the files in {0} are auto-imported in your server code.",
+  "text": "Les exports des fichiers de {0} sont importés automatiquement dans votre code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les exports des fichiers de {0} sont importés automatiquement dans votre code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

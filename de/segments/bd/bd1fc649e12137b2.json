@@ -1,0 +1,14 @@
+{
+  "hash": "bd1fc649e12137b2",
+  "source": "The route rules for a path other than the one being requested.",
+  "text": "Die Route-Rules für einen anderen Pfad als den, der angefragt wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Route-Rules für einen anderen Pfad als den, der angefragt wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

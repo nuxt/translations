@@ -1,0 +1,14 @@
+{
+  "hash": "6c7788b75113925d",
+  "source": "When two files resolve to the same route and method, only the first one found is registered. Files in {0} are checked before files in {1}, and within each directory, your project's files are checked before those of the {2}layers{/2} it extends.",
+  "text": "Wenn zwei Dateien auf dieselbe Route und Methode aufgelöst werden, wird nur die zuerst gefundene registriert. Dateien in {0} werden vor Dateien in {1} geprüft, und innerhalb jedes Verzeichnisses werden die Dateien deines Projekts vor denen der {2}Layer{/2} geprüft, die es erweitert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn zwei Dateien auf dieselbe Route und Methode aufgelöst werden, wird nur die zuerst gefundene registriert. Dateien in {0} werden vor Dateien in {1} geprüft, und innerhalb jedes Verzeichnisses werden die Dateien deines Projekts vor denen der {2}Layer{/2} geprüft, die es erweitert."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

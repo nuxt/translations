@@ -1,0 +1,14 @@
+{
+  "hash": "681de476bdddc8ae",
+  "source": "To return other error codes, throw an error created with {0}:",
+  "text": "Pour renvoyer d'autres codes d'erreur, levez une erreur créée avec {0} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour renvoyer d'autres codes d'erreur, levez une erreur créée avec {0} :"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

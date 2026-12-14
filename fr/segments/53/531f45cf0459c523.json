@@ -1,0 +1,14 @@
+{
+  "hash": "531f45cf0459c523",
+  "source": "{0} ({1}) - Access the request & response of the current route. Code that should work under any server builder reads only the members of {2}.",
+  "text": "{0} ({1}) - Accédez à la requête et à la réponse de la route actuelle. Le code qui doit fonctionner avec n'importe quel outil de build serveur ne lit que les membres de {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ({1}) - Accédez à la requête et à la réponse de la route actuelle. Le code qui doit fonctionner avec n'importe quel outil de build serveur ne lit que les membres de {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

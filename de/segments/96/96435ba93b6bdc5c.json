@@ -1,0 +1,14 @@
+{
+  "hash": "96435ba93b6bdc5c",
+  "source": "To use a different driver in development, set the mount point under {0}. For example, to keep the {1} mount point on the filesystem while you develop:",
+  "text": "Um in der Entwicklung einen anderen Treiber zu verwenden, setze den Mount-Punkt unter {0}. So behältst du zum Beispiel den Mount-Punkt {1} während der Entwicklung im Dateisystem:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Um in der Entwicklung einen anderen Treiber zu verwenden, setze den Mount-Punkt unter {0}. So behältst du zum Beispiel den Mount-Punkt {1} während der Entwicklung im Dateisystem:"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

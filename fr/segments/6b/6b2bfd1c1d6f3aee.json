@@ -1,0 +1,14 @@
+{
+  "hash": "6b2bfd1c1d6f3aee",
+  "source": "{0} Route metadata and OpenAPI generation are part of Nitro. On {1} (Nitro v2), they work the same way, apart from the {2}import{/2}. {3} doesn't serve the {4} directory, so neither is available there.",
+  "text": "{0} Les métadonnées de route et la génération OpenAPI font partie de Nitro. Sur {1} (Nitro v2), elles fonctionnent de la même manière, à l'exception de l'{2}import{/2}. {3} ne sert pas le répertoire {4}, donc aucune des deux n'y est disponible.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} Les métadonnées de route et la génération OpenAPI font partie de Nitro. Sur {1} (Nitro v2), elles fonctionnent de la même manière, à l'exception de l'{2}import{/2}. {3} ne sert pas le répertoire {4}, donc aucune des deux n'y est disponible."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

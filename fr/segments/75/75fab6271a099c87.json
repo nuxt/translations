@@ -1,0 +1,15 @@
+{
+  "hash": "75fab6271a099c87",
+  "source": "Some auto-imports are not available in server code.",
+  "text": "Certains imports automatiques ne sont pas disponibles dans le code serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c3b3f09b31dea863",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Certains imports automatiques ne sont pas disponibles dans le code serveur."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

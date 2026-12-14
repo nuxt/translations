@@ -1,0 +1,14 @@
+{
+  "hash": "5eaf7ab83d055312",
+  "source": "Redirect the request. It sets the status and the {0} header, and returns the body to respond with, so return its result from the handler.",
+  "text": "Redirige la requête. Elle définit le statut et l'en-tête {0}, et retourne le corps de la réponse ; retournez donc son résultat depuis le gestionnaire.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Redirige la requête. Elle définit le statut et l'en-tête {0}, et retourne le corps de la réponse ; retournez donc son résultat depuis le gestionnaire."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

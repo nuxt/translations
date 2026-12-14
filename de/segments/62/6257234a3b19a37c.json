@@ -1,0 +1,15 @@
+{
+  "hash": "6257234a3b19a37c",
+  "source": "You can have full control over the HTML template with a {0}renderer plugin{/0} that registers a hook. The callback function of the {1} hook allows you to mutate the HTML before it is sent to the client.",
+  "text": "Du kannst die HTML-Vorlage mit einem {0}Renderer-Plugin{/0}, das einen hook registriert, vollständig steuern. Die Callback-Funktion des hooks {1} ermöglicht es dir, das HTML zu verändern, bevor es an den Client gesendet wird.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "1b7506988c468203",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Du kannst die HTML-Vorlage mit einem {0}Renderer-Plugin{/0}, das einen hook registriert, vollständig steuern. Die Callback-Funktion des hooks {1} ermöglicht es dir, das HTML zu verändern, bevor es an den Client gesendet wird."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

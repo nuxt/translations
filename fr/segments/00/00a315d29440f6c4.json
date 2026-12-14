@@ -1,0 +1,14 @@
+{
+  "hash": "00a315d29440f6c4",
+  "source": "Request headers that reach the handler and vary the key.",
+  "text": "En-têtes de requête qui atteignent le gestionnaire et font varier la clé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "En-têtes de requête qui atteignent le gestionnaire et font varier la clé."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

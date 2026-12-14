@@ -1,0 +1,14 @@
+{
+  "hash": "1d1f897c2170dcf3",
+  "source": "{0}: a function called with the {1} for each request the route matches. It may be {2}. What it returns is the response: see {3}Return Values{/3}.",
+  "text": "{0}: eine Funktion, die für jede Anfrage, auf die die Route passt, mit {1} aufgerufen wird. Sie darf {2} sein. Was sie zurückgibt, ist die Antwort: siehe {3}Rückgabewerte{/3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}: eine Funktion, die für jede Anfrage, auf die die Route passt, mit {1} aufgerufen wird. Sie darf {2} sein. Was sie zurückgibt, ist die Antwort: siehe {3}Rückgabewerte{/3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

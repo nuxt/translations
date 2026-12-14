@@ -1,0 +1,14 @@
+{
+  "hash": "0639904108a95ab0",
+  "source": "Nuxt's server is built by a pluggable server builder: {0} (the default, running Nitro v3), {1} (Nitro v2) or the experimental {2}. Write about the server in terms that hold on every server builder, and name Nitro only when a feature exists only there.",
+  "text": "Le serveur de Nuxt est construit par un server builder modulable : {0} (celui par défaut, qui exécute Nitro v3), {1} (Nitro v2) ou {2}, expérimental. Rédigez à propos du serveur avec des termes valables pour tous les server builders, et ne mentionnez Nitro que lorsqu'une fonctionnalité n'existe que dans celui-ci.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le serveur de Nuxt est construit par un server builder modulable : {0} (celui par défaut, qui exécute Nitro v3), {1} (Nitro v2) ou {2}, expérimental. Rédigez à propos du serveur avec des termes valables pour tous les server builders, et ne mentionnez Nitro que lorsqu'une fonctionnalité n'existe que dans celui-ci."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

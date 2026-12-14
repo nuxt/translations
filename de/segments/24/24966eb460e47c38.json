@@ -1,0 +1,14 @@
+{
+  "hash": "24966eb460e47c38",
+  "source": "Read and write a sealed session cookie, and derive secrets from appSecret, in server code.",
+  "text": "Lies und schreibe ein versiegeltes Session-Cookie und leite im Servercode Secrets aus appSecret ab.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lies und schreibe ein versiegeltes Session-Cookie und leite im Servercode Secrets aus appSecret ab."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

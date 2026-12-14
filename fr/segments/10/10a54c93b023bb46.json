@@ -1,0 +1,14 @@
+{
+  "hash": "10a54c93b023bb46",
+  "source": "The request then reaches the server route that matches it, such as a handler in {0}, and the value the handler returns becomes the response.",
+  "text": "La requête atteint ensuite la route serveur qui lui correspond, par exemple un gestionnaire dans {0}, et la valeur retournée par le gestionnaire devient la réponse.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La requête atteint ensuite la route serveur qui lui correspond, par exemple un gestionnaire dans {0}, et la valeur retournée par le gestionnaire devient la réponse."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "e4c41b4a138c2aeb",
+  "source": "Only files directly in {0} are scanned. Files in nested subdirectories are not auto-imported, as in {1}.",
+  "text": "Es werden nur Dateien gescannt, die direkt in {0} liegen. Dateien in verschachtelten Unterverzeichnissen werden nicht automatisch importiert, z. B. in {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Es werden nur Dateien gescannt, die direkt in {0} liegen. Dateien in verschachtelten Unterverzeichnissen werden nicht automatisch importiert, z. B. in {1}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

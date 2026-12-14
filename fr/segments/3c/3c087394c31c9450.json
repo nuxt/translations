@@ -1,0 +1,14 @@
+{
+  "hash": "3c087394c31c9450",
+  "source": "A {0}cached handler or function{/0}",
+  "text": "Un {0}gestionnaire ou une fonction en cache{/0}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un {0}gestionnaire ou une fonction en cache{/0}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "ae3aa671d287f21e",
+  "source": "Read and validate the body and query of the request.",
+  "text": "Body und Query der Anfrage lesen und validieren.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Body und Query der Anfrage lesen und validieren."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

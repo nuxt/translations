@@ -1,0 +1,14 @@
+{
+  "hash": "6a8deff5835b9618",
+  "source": "The server runtime hooks: the {0}renderer hooks{/0}, such as {1}, and the hooks declared on {2}.",
+  "text": "Die Server-Runtime-Hooks: die {0}Renderer-Hooks{/0}, etwa {1}, und die Hooks, die auf {2} deklariert sind.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Server-Runtime-Hooks: die {0}Renderer-Hooks{/0}, etwa {1}, und die Hooks, die auf {2} deklariert sind."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

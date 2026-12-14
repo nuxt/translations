@@ -1,0 +1,14 @@
+{
+  "hash": "4dfca037a9d6c768",
+  "source": "When Nuxt runs on Nitro, a {0}server plugin{/0} can register the same hook. Server plugins do not run under other server builders.",
+  "text": "Wenn Nuxt auf Nitro läuft, kann ein {0}Server-Plugin{/0} denselben Hook registrieren. Server-Plugins laufen mit anderen Server-Buildern nicht.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn Nuxt auf Nitro läuft, kann ein {0}Server-Plugin{/0} denselben Hook registrieren. Server-Plugins laufen mit anderen Server-Buildern nicht."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

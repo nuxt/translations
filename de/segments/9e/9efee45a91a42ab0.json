@@ -1,0 +1,14 @@
+{
+  "hash": "9efee45a91a42ab0",
+  "source": "The error being wrapped.",
+  "text": "Der umschlossene Fehler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der umschlossene Fehler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

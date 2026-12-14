@@ -1,0 +1,14 @@
+{
+  "hash": "9a36cc321bfe0369",
+  "source": "{0} (Nitro v2) keeps any other suffix as part of the route, so {1} is served at {2}. It also keeps parameter names as they are written, and has no {3} method suffix.",
+  "text": "{0} (Nitro v2) conserve tout autre suffixe dans la route, donc {1} est servi sur {2}. Il conserve aussi les noms de paramètres tels qu'ils sont écrits, et n'a pas de suffixe de méthode {3}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} (Nitro v2) conserve tout autre suffixe dans la route, donc {1} est servi sur {2}. Il conserve aussi les noms de paramètres tels qu'ils sont écrits, et n'a pas de suffixe de méthode {3}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "3ee2666bbb409d66",
+  "source": "Enable WebSockets with {0}. Nitro v3 still accepts this option, but it is deprecated.",
+  "text": "Activez les WebSockets avec {0}. Nitro v3 accepte toujours cette option, mais elle est dépréciée.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Activez les WebSockets avec {0}. Nitro v3 accepte toujours cette option, mais elle est dépréciée."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

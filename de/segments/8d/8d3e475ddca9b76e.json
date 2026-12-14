@@ -1,0 +1,14 @@
+{
+  "hash": "8d3e475ddca9b76e",
+  "source": "A Nuxt application can include a server, which unlocks full-stack capabilities. With a Nitro server builder (the default), Nuxt generates your server API from the files in {0} and your server middleware from {1}. Server code uses the portable utilities from {2}.",
+  "text": "Eine Nuxt-Anwendung kann einen Server enthalten, der Full-Stack-Funktionen ermöglicht. Mit einem Nitro-Server-Builder (Standard) erzeugt Nuxt deine Server-API aus den Dateien in {0} und deine Server-Middleware aus {1}. Der Servercode nutzt die portablen Hilfsfunktionen aus {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Eine Nuxt-Anwendung kann einen Server enthalten, der Full-Stack-Funktionen ermöglicht. Mit einem Nitro-Server-Builder (Standard) erzeugt Nuxt deine Server-API aus den Dateien in {0} und deine Server-Middleware aus {1}. Der Servercode nutzt die portablen Hilfsfunktionen aus {2}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

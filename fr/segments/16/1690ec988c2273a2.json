@@ -1,0 +1,14 @@
+{
+  "hash": "1690ec988c2273a2",
+  "source": "A {0} whose {1} resolves to the serialized return type of the route handler. {2} resolves to one when the route is known and returns something other than a string, which is sent as text. For a route that can return either, the string is left out of the type, so {3} rejects on a response carrying the string, unless the string happens to be valid JSON, even when {4} is {5}. Bytes or a stream a route returns are also sent as they are: read them with {6}, {7} or {8} rather than {9}.",
+  "text": "Un {0} dont {1} se résout vers le type de retour sérialisé du gestionnaire de la route. {2} se résout vers un tel type lorsque la route est connue et retourne autre chose qu'une chaîne, qui est envoyée comme texte. Pour une route pouvant retourner l'un ou l'autre, la chaîne est exclue du type, donc {3} est rejeté sur une réponse contenant la chaîne, sauf si elle est par hasard du JSON valide, même lorsque {4} vaut {5}. Les octets ou un flux retournés par une route sont aussi envoyés tels quels : lisez-les avec {6}, {7} ou {8} plutôt qu'avec {9}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un {0} dont {1} se résout vers le type de retour sérialisé du gestionnaire de la route. {2} se résout vers un tel type lorsque la route est connue et retourne autre chose qu'une chaîne, qui est envoyée comme texte. Pour une route pouvant retourner l'un ou l'autre, la chaîne est exclue du type, donc {3} est rejeté sur une réponse contenant la chaîne, sauf si elle est par hasard du JSON valide, même lorsque {4} vaut {5}. Les octets ou un flux retournés par une route sont aussi envoyés tels quels : lisez-les avec {6}, {7} ou {8} plutôt qu'avec {9}."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

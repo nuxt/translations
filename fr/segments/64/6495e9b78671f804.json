@@ -1,0 +1,14 @@
+{
+  "hash": "6495e9b78671f804",
+  "source": "Behavior that exists only on Nitro: Nitro-specific options under the {0} config key, deployment presets, {1} imports, server plugins and Nitro runtime hooks, KV storage, caching, tasks, WebSockets and database.",
+  "text": "Le comportement qui n'existe que sur Nitro : les options spécifiques à Nitro sous la clé de configuration {0}, les presets de déploiement, les imports {1}, les plugins serveur et les hooks d'exécution de Nitro, le stockage KV, la mise en cache, les tâches, les WebSockets et la base de données.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le comportement qui n'existe que sur Nitro : les options spécifiques à Nitro sous la clé de configuration {0}, les presets de déploiement, les imports {1}, les plugins serveur et les hooks d'exécution de Nitro, le stockage KV, la mise en cache, les tâches, les WebSockets et la base de données."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

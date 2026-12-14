@@ -1,0 +1,14 @@
+{
+  "hash": "b1a2fafaa39358cb",
+  "source": "A cached handler keys entries on the full URL, including the query string, and the query reaches the handler.",
+  "text": "Ein gecachter Handler bildet den Schlüssel seiner Einträge aus der vollständigen URL einschließlich des Query-Strings, und die Query erreicht den Handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein gecachter Handler bildet den Schlüssel seiner Einträge aus der vollständigen URL einschließlich des Query-Strings, und die Query erreicht den Handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

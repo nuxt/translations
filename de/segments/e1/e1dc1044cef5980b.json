@@ -1,0 +1,15 @@
+{
+  "hash": "e1dc1044cef5980b",
+  "source": "Server plugins {0} {1}",
+  "text": "Server-Plugins {0} {1}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "2223700b05c5920f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Server-Plugins {0} {1}"
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}

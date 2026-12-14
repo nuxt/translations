@@ -1,0 +1,14 @@
+{
+  "hash": "5643ec03a94e5302",
+  "source": "Given the example above, the feed is served at {0}. The extension does not set the {1} of the response, so set it in the handler.",
+  "text": "Im obigen Beispiel wird der Feed unter {0} bereitgestellt. Die Endung legt nicht den {1} der Antwort fest, setze ihn daher im Handler.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Im obigen Beispiel wird der Feed unter {0} bereitgestellt. Die Endung legt nicht den {1} der Antwort fest, setze ihn daher im Handler."
+  },
+  "updatedAt": "2026-12-14T11:36:52.764Z"
+}
