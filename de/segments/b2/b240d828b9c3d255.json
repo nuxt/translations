@@ -1,0 +1,14 @@
+{
+  "hash": "b240d828b9c3d255",
+  "source": "Get the instance in {0} and pass it to code that runs later:",
+  "text": "Hole die Instanz in {0} und gib sie an Code weiter, der später ausgeführt wird:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Hole die Instanz in {0} und gib sie an Code weiter, der später ausgeführt wird:"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "64d10048aa2cb44a",
+  "source": "🚦 **Impact Level**: Minimal (only for modules that call {0} outside setup and hooks)",
+  "text": "🚦 **Auswirkungsgrad**: Gering (nur für Module, die {0} außerhalb von Setup und Hooks aufrufen)",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "🚦 **Auswirkungsgrad**: Gering (nur für Module, die {0} außerhalb von Setup und Hooks aufrufen)"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "39320d1cf8c9c62d",
+  "source": "{0} utilities that use {1} do not throw there. They run without the project's options instead: {2}, for example, does not resolve the {3} alias and resolves the path against the current working directory.",
+  "text": "Les utilitaires {0} qui utilisent {1} ne lèvent pas d'erreur dans ce cas. Ils s'exécutent plutôt sans les options du projet : {2}, par exemple, ne résout pas l'alias {3} et résout le chemin par rapport au répertoire de travail courant.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les utilitaires {0} qui utilisent {1} ne lèvent pas d'erreur dans ce cas. Ils s'exécutent plutôt sans les options du projet : {2}, par exemple, ne résout pas l'alias {3} et résout le chemin par rapport au répertoire de travail courant."
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

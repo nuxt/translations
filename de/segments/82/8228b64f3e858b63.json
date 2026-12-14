@@ -1,0 +1,14 @@
+{
+  "hash": "8228b64f3e858b63",
+  "source": "**No global Nuxt instance**: {0} and {1} {2}only return an instance inside the Nuxt context{/2}, such as module setup and hooks",
+  "text": "**Keine globale Nuxt-Instanz**: {0} und {1} {2}geben nur innerhalb des Nuxt-Kontexts eine Instanz zurück{/2}, etwa im Modul-Setup und in Hooks",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Keine globale Nuxt-Instanz**: {0} und {1} {2}geben nur innerhalb des Nuxt-Kontexts eine Instanz zurück{/2}, etwa im Modul-Setup und in Hooks"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

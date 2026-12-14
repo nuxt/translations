@@ -1,0 +1,14 @@
+{
+  "hash": "ade6d2b53d8a821d",
+  "source": "Bundler plugin hooks such as {0} run outside the Nuxt context with Rolldown and Rspack, so a {1} call in one of them now throws:",
+  "text": "Hooks von Bundler-Plugins wie {0} laufen mit Rolldown und Rspack außerhalb des Nuxt-Kontexts, sodass ein {1}-Aufruf in einem dieser Hooks jetzt einen Fehler wirft:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Hooks von Bundler-Plugins wie {0} laufen mit Rolldown und Rspack außerhalb des Nuxt-Kontexts, sodass ein {1}-Aufruf in einem dieser Hooks jetzt einen Fehler wirft:"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

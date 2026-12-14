@@ -1,0 +1,14 @@
+{
+  "hash": "65071973b9115ce7",
+  "source": "{0} Only Works Inside the Nuxt Context",
+  "text": "{0} fonctionne uniquement dans le contexte Nuxt",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} fonctionne uniquement dans le contexte Nuxt"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

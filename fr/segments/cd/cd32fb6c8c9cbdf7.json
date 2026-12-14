@@ -1,0 +1,14 @@
+{
+  "hash": "cd32fb6c8c9cbdf7",
+  "source": "To call a function that uses {0} or {1} internally, such as a {2} utility, wrap it with {3}:",
+  "text": "Pour appeler une fonction qui utilise {0} ou {1} en interne, comme un utilitaire {2}, enveloppez-la avec {3} :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour appeler une fonction qui utilise {0} ou {1} en interne, comme un utilitaire {2}, enveloppez-la avec {3} :"
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

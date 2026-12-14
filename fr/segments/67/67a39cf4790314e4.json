@@ -1,0 +1,14 @@
+{
+  "hash": "67a39cf4790314e4",
+  "source": "{0} is an internal Nitro v2 path. Nuxt 4 also mapped it for your app code, where it resolved to the same client runtime config helper as {1}. Nuxt 5 no longer does, so import {2} from {3} in app code instead. Server code that imports {4} is still covered by {5}Nitro v2 Compatibility{/5}.",
+  "text": "{0} est un chemin interne de Nitro v2. Nuxt 4 le faisait aussi correspondre dans le code de votre application, où il pointait vers le même helper de runtime config côté client que {1}. Ce n'est plus le cas avec Nuxt 5 : importez plutôt {2} depuis {3} dans le code de l'application. Le code serveur qui importe {4} reste couvert par {5}la compatibilité avec Nitro v2{/5}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} est un chemin interne de Nitro v2. Nuxt 4 le faisait aussi correspondre dans le code de votre application, où il pointait vers le même helper de runtime config côté client que {1}. Ce n'est plus le cas avec Nuxt 5 : importez plutôt {2} depuis {3} dans le code de l'application. Le code serveur qui importe {4} reste couvert par {5}la compatibilité avec Nitro v2{/5}."
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}

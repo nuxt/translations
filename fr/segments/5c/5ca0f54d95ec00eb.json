@@ -1,0 +1,14 @@
+{
+  "hash": "5ca0f54d95ec00eb",
+  "source": "Nuxt no longer registers the first instance it creates as a global. {0} and {1} return the instance only inside the Nuxt context: a module's {2}, hooks, and functions run with {3}. Outside it, {4} throws and {5} returns {6}.",
+  "text": "Nuxt n'enregistre plus comme globale la première instance qu'il crée. {0} et {1} ne renvoient l'instance que dans le contexte Nuxt : le {2} d'un module, les hooks et les fonctions exécutées avec {3}. En dehors de ce contexte, {4} lève une erreur et {5} renvoie {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt n'enregistre plus comme globale la première instance qu'il crée. {0} et {1} ne renvoient l'instance que dans le contexte Nuxt : le {2} d'un module, les hooks et les fonctions exécutées avec {3}. En dehors de ce contexte, {4} lève une erreur et {5} renvoie {6}."
+  },
+  "updatedAt": "2026-12-14T19:12:23.839Z"
+}
