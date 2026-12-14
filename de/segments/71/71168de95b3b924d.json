@@ -1,0 +1,14 @@
+{
+  "hash": "71168de95b3b924d",
+  "source": "This also disables {0}, unless you set it yourself.",
+  "text": "Dadurch wird auch {0} deaktiviert, es sei denn, du setzt es selbst.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dadurch wird auch {0} deaktiviert, es sei denn, du setzt es selbst."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

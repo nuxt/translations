@@ -1,0 +1,15 @@
+{
+  "hash": "aaae36df2c1ec0ed",
+  "source": "The option is disabled automatically in development, when {0} is enabled or a custom {1} file sets {2}, when a root-level catch-all page (such as {3}) matches every path, and when a custom {4} file may modify {5} (a file whose default export is a plain object without a {6} key remains compatible).",
+  "text": "L'option est désactivée automatiquement en développement, lorsque {0} est activé ou qu'un fichier {1} personnalisé définit {2}, lorsqu'une page fourre-tout à la racine (comme {3}) correspond à tous les chemins, et lorsqu'un fichier {4} personnalisé peut modifier {5} (un fichier dont l'export par défaut est un objet simple sans clé {6} reste compatible).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "44fe65a8dd401bcc",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option est désactivée automatiquement en développement, lorsque {0} est activé ou qu'un fichier {1} personnalisé définit {2}, lorsqu'une page fourre-tout à la racine (comme {3}) correspond à tous les chemins, et lorsqu'un fichier {4} personnalisé peut modifier {5} (un fichier dont l'export par défaut est un objet simple sans clé {6} reste compatible)."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "79a3d76d9fdf85af",
+  "source": "An error thrown in a server route or server middleware returns a JSON error response with the error's status code, while an error thrown while a page renders returns the {0}error page{/0}.",
+  "text": "Une erreur levée dans une route serveur ou un middleware serveur renvoie une réponse d'erreur JSON avec le code de statut de l'erreur, tandis qu'une erreur levée pendant le rendu d'une page renvoie la {0}page d'erreur{/0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9fce8cc1cf69312c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Une erreur levée dans une route serveur ou un middleware serveur renvoie une réponse d'erreur JSON avec le code de statut de l'erreur, tandis qu'une erreur levée pendant le rendu d'une page renvoie la {0}page d'erreur{/0}."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

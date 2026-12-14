@@ -1,0 +1,14 @@
+{
+  "hash": "405de31668e004f4",
+  "source": "If route middleware redirects paths that match no page, add a {0}{1} route rule{/0} for them, or a page that matches them.",
+  "text": "Si un middleware de route redirige des chemins qui ne correspondent à aucune page, ajoutez-leur une {0}règle de route {1}{/0}, ou une page qui leur correspond.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Si un middleware de route redirige des chemins qui ne correspondent à aucune page, ajoutez-leur une {0}règle de route {1}{/0}, ou une page qui leur correspond."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

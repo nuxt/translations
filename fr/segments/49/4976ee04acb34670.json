@@ -1,0 +1,14 @@
+{
+  "hash": "4976ee04acb34670",
+  "source": "The route table is fixed when the app is built, so {0} and {1} throw. Add routes with the {2} hook instead, or disable {3} to change the route table at runtime.",
+  "text": "La table des routes est figée lors de la construction de l'application, donc {0} et {1} génèrent une erreur. Ajoutez plutôt des routes avec le hook {2}, ou désactivez {3} pour modifier la table des routes à l'exécution.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "La table des routes est figée lors de la construction de l'application, donc {0} et {1} génèrent une erreur. Ajoutez plutôt des routes avec le hook {2}, ou désactivez {3} pour modifier la table des routes à l'exécution."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "c486fb13bdfee7db",
+  "source": "{0}. An error thrown while a page renders always returns the error page. See {1}Error Format Depends on Where the Error Is Thrown{/1}.",
+  "text": "{0}. Ein Fehler, der beim Rendern einer Seite auftritt, liefert immer die Fehlerseite zurück. Siehe {1}Fehlerformat hängt davon ab, wo der Fehler geworfen wird{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0}. Ein Fehler, der beim Rendern einer Seite auftritt, liefert immer die Fehlerseite zurück. Siehe {1}Fehlerformat hängt davon ab, wo der Fehler geworfen wird{/1}."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

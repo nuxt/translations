@@ -1,0 +1,14 @@
+{
+  "hash": "78b9959b30989284",
+  "source": "The page routes are fixed once the app is built. {0}, {1} and {2} throw, and are removed from the type of the router returned by {3}. In a production build, a request whose path cannot match any page responds with a 404 error before the Vue app, its plugins or its middleware load. This is skipped in the cases listed under {4}, such as with {5} or a root-level catch-all page.",
+  "text": "Die Seitenrouten stehen fest, sobald die App erzeugt wurde. {0}, {1} und {2} werfen einen Fehler und sind aus dem Typ des von {3} zurückgegebenen Routers entfernt. In einem Produktions-Build antwortet der Server auf eine Anfrage, deren Pfad zu keiner Seite passt, mit einem 404-Fehler, noch bevor die Vue-App, ihre Plugins oder ihre Middleware geladen werden. Das entfällt in den unter {4} aufgeführten Fällen, etwa bei {5} oder einer Catch-all-Seite auf oberster Ebene.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Seitenrouten stehen fest, sobald die App erzeugt wurde. {0}, {1} und {2} werfen einen Fehler und sind aus dem Typ des von {3} zurückgegebenen Routers entfernt. In einem Produktions-Build antwortet der Server auf eine Anfrage, deren Pfad zu keiner Seite passt, mit einem 404-Fehler, noch bevor die Vue-App, ihre Plugins oder ihre Middleware geladen werden. Das entfällt in den unter {4} aufgeführten Fällen, etwa bei {5} oder einer Catch-all-Seite auf oberster Ebene."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

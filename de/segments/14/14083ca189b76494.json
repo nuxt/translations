@@ -1,0 +1,15 @@
+{
+  "hash": "14083ca189b76494",
+  "source": "If you read the JSON body of a failed page request, such as {0} from {1}, read the response status instead. A page that was already streaming when it failed keeps the status it sent, so its status does not report the error. To keep structured error data, move it into a server route.",
+  "text": "Wenn du den JSON-Body einer fehlgeschlagenen Seitenanfrage liest, etwa {0} aus {1}, lies stattdessen den Antwortstatus. Eine Seite, die beim Fehler bereits gestreamt wurde, behält den Status, den sie gesendet hat, sodass ihr Status den Fehler nicht meldet. Um strukturierte Fehlerdaten beizubehalten, verschiebe sie in eine Server-Route.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ffa49b8de3456fa3",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du den JSON-Body einer fehlgeschlagenen Seitenanfrage liest, etwa {0} aus {1}, lies stattdessen den Antwortstatus. Eine Seite, die beim Fehler bereits gestreamt wurde, behält den Status, den sie gesendet hat, sodass ihr Status den Fehler nicht meldet. Um strukturierte Fehlerdaten beizubehalten, verschiebe sie in eine Server-Route."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "2657b660b1b153ba",
+  "source": "The server builds the route matcher once instead of once per request, and requests for unknown paths no longer render the app.",
+  "text": "Le serveur construit le matcher de routes une seule fois au lieu d'une fois par requête, et les requêtes vers des chemins inconnus ne rendent plus l'application.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le serveur construit le matcher de routes une seule fois au lieu d'une fois par requête, et les requêtes vers des chemins inconnus ne rendent plus l'application."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

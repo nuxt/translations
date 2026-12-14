@@ -1,0 +1,14 @@
+{
+  "hash": "cf0ba61c9eef656b",
+  "source": "The {0} option of a plugin, deprecated since Nuxt 3, is removed. It applied to plugins listed in {1} in {2} and to plugins added with {3} from {4}, where {5} made the plugin run only on the server.",
+  "text": "L'option {0} d'un plugin, dépréciée depuis Nuxt 3, est supprimée. Elle s'appliquait aux plugins listés dans {1} dans {2} et aux plugins ajoutés avec {3} depuis {4}, où {5} faisait en sorte que le plugin s'exécute uniquement sur le serveur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option {0} d'un plugin, dépréciée depuis Nuxt 3, est supprimée. Elle s'appliquait aux plugins listés dans {1} dans {2} et aux plugins ajoutés avec {3} depuis {4}, où {5} faisait en sorte que le plugin s'exécute uniquement sur le serveur."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "79a3d76d9fdf85af",
+  "source": "An error thrown in a server route or server middleware returns a JSON error response with the error's status code, while an error thrown while a page renders returns the {0}error page{/0}.",
+  "text": "Ein Fehler, der in einer Server-Route oder Server-Middleware auftritt, gibt eine JSON-Fehlerantwort mit dem Statuscode des Fehlers zurück, während ein Fehler beim Rendern einer Seite die {0}Fehlerseite{/0} zurückgibt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "9fce8cc1cf69312c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ein Fehler, der in einer Server-Route oder Server-Middleware auftritt, gibt eine JSON-Fehlerantwort mit dem Statuscode des Fehlers zurück, während ein Fehler beim Rendern einer Seite die {0}Fehlerseite{/0} zurückgibt."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

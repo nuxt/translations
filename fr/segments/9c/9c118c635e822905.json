@@ -1,0 +1,14 @@
+{
+  "hash": "9c118c635e822905",
+  "source": "Add routes with the {0} hook rather than calling {1} in a plugin.",
+  "text": "Ajoutez des routes avec le hook {0} plutôt que d'appeler {1} dans un plugin.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ajoutez des routes avec le hook {0} plutôt que d'appeler {1} dans un plugin."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

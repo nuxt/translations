@@ -1,0 +1,14 @@
+{
+  "hash": "a3a9718742bda6b3",
+  "source": "To keep the static route table but render the app for every path:",
+  "text": "Pour conserver la table de routes statique tout en rendant l'application pour chaque chemin :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour conserver la table de routes statique tout en rendant l'application pour chaque chemin :"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

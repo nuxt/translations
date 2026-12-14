@@ -1,0 +1,15 @@
+{
+  "hash": "c2ec043aced13697",
+  "source": "**An error handler** that returns JSON error responses for server routes and server middleware. Setting {0} replaces it. See {1}Error Handler{/1}.",
+  "text": "**Einen Error-Handler**, der für Server-Routen und Server-Middleware JSON-Fehlerantworten zurückgibt. Wenn du {0} setzt, wird er ersetzt. Siehe {1}Error-Handler{/1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "3a727b4f287eebef",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Einen Error-Handler**, der für Server-Routen und Server-Middleware JSON-Fehlerantworten zurückgibt. Wenn du {0} setzt, wird er ersetzt. Siehe {1}Error-Handler{/1}."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

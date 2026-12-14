@@ -1,0 +1,14 @@
+{
+  "hash": "e5d3493556ff18c2",
+  "source": "**Streamed pages** that fail after the shell has been sent keep the status they already sent, usually {0}. The error travels in the payload, and the browser renders the error page once it hydrates. This applies when {1} is enabled.",
+  "text": "Les **pages en streaming** qui échouent après l'envoi du shell conservent le statut déjà envoyé, généralement {0}. L'erreur est transmise dans le payload (charge utile), et le navigateur affiche la page d'erreur lors de son hydratation. Cela s'applique lorsque {1} est activé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les **pages en streaming** qui échouent après l'envoi du shell conservent le statut déjà envoyé, généralement {0}. L'erreur est transmise dans le payload (charge utile), et le navigateur affiche la page d'erreur lors de son hydratation. Cela s'applique lorsque {1} est activé."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

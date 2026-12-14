@@ -1,0 +1,14 @@
+{
+  "hash": "f1f810eba4f17257",
+  "source": "This flag is enabled by default. To add or remove routes at runtime, disable it:",
+  "text": "Dieses Flag ist standardmäßig aktiviert. Um Routen zur Laufzeit hinzuzufügen oder zu entfernen, deaktiviere es:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dieses Flag ist standardmäßig aktiviert. Um Routen zur Laufzeit hinzuzufügen oder zu entfernen, deaktiviere es:"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

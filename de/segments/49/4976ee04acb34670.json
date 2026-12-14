@@ -1,0 +1,14 @@
+{
+  "hash": "4976ee04acb34670",
+  "source": "The route table is fixed when the app is built, so {0} and {1} throw. Add routes with the {2} hook instead, or disable {3} to change the route table at runtime.",
+  "text": "Die Routentabelle wird beim Erstellen der App festgelegt, daher lösen {0} und {1} einen Fehler aus. Füge Routen stattdessen mit dem {2}-hook hinzu oder deaktiviere {3}, um die Routentabelle zur Laufzeit zu ändern.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Routentabelle wird beim Erstellen der App festgelegt, daher lösen {0} und {1} einen Fehler aus. Füge Routen stattdessen mit dem {2}-hook hinzu oder deaktiviere {3}, um die Routentabelle zur Laufzeit zu ändern."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

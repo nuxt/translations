@@ -1,0 +1,14 @@
+{
+  "hash": "4509f6e39465225d",
+  "source": "This flag is enabled by default when {0} is, but you can disable this feature:",
+  "text": "Dieses Flag ist standardmäßig aktiviert, wenn {0} aktiviert ist, aber du kannst diese Funktion deaktivieren:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Dieses Flag ist standardmäßig aktiviert, wenn {0} aktiviert ist, aber du kannst diese Funktion deaktivieren:"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

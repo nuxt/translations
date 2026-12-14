@@ -1,0 +1,14 @@
+{
+  "hash": "f9334ce9f15744f2",
+  "source": "**Static routes**: The route table is {0}fixed when the app is built{/0}, so {1} throws and the server responds with a 404 error for paths no page can match without rendering the app",
+  "text": "**Statische Routen**: Die Routentabelle wird {0}beim Erzeugen der App festgelegt{/0}. Deshalb wirft {1} einen Fehler, und der Server antwortet für Pfade, die keine Seite abdeckt, mit einem 404-Fehler, ohne die App zu rendern",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Statische Routen**: Die Routentabelle wird {0}beim Erzeugen der App festgelegt{/0}. Deshalb wirft {1} einen Fehler, und der Server antwortet für Pfade, die keine Seite abdeckt, mit einem 404-Fehler, ohne die App zu rendern"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

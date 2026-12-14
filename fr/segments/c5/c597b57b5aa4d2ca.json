@@ -1,0 +1,14 @@
+{
+  "hash": "c597b57b5aa4d2ca",
+  "source": "**Plugin {0} option removed**: A plugin {1}no longer accepts {2}{/1} to run only on the server. Use {3} instead",
+  "text": "**Option {0} des plugins supprimée** : un plugin {1}n'accepte plus {2}{/1} pour s'exécuter uniquement sur le serveur. Utilisez plutôt {3}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Option {0} des plugins supprimée** : un plugin {1}n'accepte plus {2}{/1} pour s'exécuter uniquement sur le serveur. Utilisez plutôt {3}"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

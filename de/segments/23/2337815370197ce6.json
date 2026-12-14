@@ -1,0 +1,14 @@
+{
+  "hash": "2337815370197ce6",
+  "source": "To keep a route table that can change at runtime (which also disables early 404 responses):",
+  "text": "So behältst du eine Routentabelle, die sich zur Laufzeit ändern kann (dadurch werden auch frühe 404-Antworten deaktiviert):",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "So behältst du eine Routentabelle, die sich zur Laufzeit ändern kann (dadurch werden auch frühe 404-Antworten deaktiviert):"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

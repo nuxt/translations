@@ -1,0 +1,15 @@
+{
+  "hash": "6513d43d676733ee",
+  "source": "Setting {0} replaces the error handler that Nuxt registers. An error that your handlers pass on gets Nitro's default error response, and in development it isn't reported to the browser.",
+  "text": "Définir {0} remplace le gestionnaire d'erreurs que Nuxt enregistre. Une erreur que vos gestionnaires transmettent reçoit la réponse d'erreur par défaut de Nitro et, en développement, elle n'est pas signalée dans le navigateur.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "1b515d79e4440034",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Définir {0} remplace le gestionnaire d'erreurs que Nuxt enregistre. Une erreur que vos gestionnaires transmettent reçoit la réponse d'erreur par défaut de Nitro et, en développement, elle n'est pas signalée dans le navigateur."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

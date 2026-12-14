@@ -1,0 +1,14 @@
+{
+  "hash": "f1f810eba4f17257",
+  "source": "This flag is enabled by default. To add or remove routes at runtime, disable it:",
+  "text": "Ce drapeau est activé par défaut. Pour ajouter ou supprimer des routes à l'exécution, désactivez-le :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Ce drapeau est activé par défaut. Pour ajouter ou supprimer des routes à l'exécution, désactivez-le :"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

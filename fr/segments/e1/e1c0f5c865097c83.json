@@ -1,0 +1,14 @@
+{
+  "hash": "e1c0f5c865097c83",
+  "source": "{0} and {1} are now enabled by default.",
+  "text": "{0} et {1} sont désormais activés par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} et {1} sont désormais activés par défaut."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "405de31668e004f4",
+  "source": "If route middleware redirects paths that match no page, add a {0}{1} route rule{/0} for them, or a page that matches them.",
+  "text": "Wenn eine Routen-Middleware Pfade umleitet, die zu keiner Seite passen, füge dafür eine {0}{1}-Routenregel{/0} hinzu oder eine Seite, die zu diesen Pfaden passt.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn eine Routen-Middleware Pfade umleitet, die zu keiner Seite passen, füge dafür eine {0}{1}-Routenregel{/0} hinzu oder eine Seite, die zu diesen Pfaden passt."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "c5ba9f3ef8ead820",
+  "source": "It can break apps that rely on runtime routing:",
+  "text": "Sie kann Apps beschädigen, die auf Routing zur Laufzeit angewiesen sind:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "d58fe63df3052ef9",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Sie kann Apps beschädigen, die auf Routing zur Laufzeit angewiesen sind:"
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}

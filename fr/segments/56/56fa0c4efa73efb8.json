@@ -1,0 +1,14 @@
+{
+  "hash": "56fa0c4efa73efb8",
+  "source": "The option is no longer read. A plugin that still sets {0} runs where its {1} or its {2} or {3} file name suffix says, and on both the server and the client when neither is set.",
+  "text": "L'option n'est plus lue. Un plugin qui définit encore {0} s'exécute là où l'indiquent son {1} ou son suffixe de nom de fichier {2} ou {3}, et à la fois sur le serveur et sur le client lorsque aucun des deux n'est défini.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "L'option n'est plus lue. Un plugin qui définit encore {0} s'exécute là où l'indiquent son {1} ou son suffixe de nom de fichier {2} ou {3}, et à la fois sur le serveur et sur le client lorsque aucun des deux n'est défini."
+  },
+  "updatedAt": "2026-12-14T21:04:26.392Z"
+}
