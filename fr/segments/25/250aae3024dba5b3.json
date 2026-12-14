@@ -1,0 +1,14 @@
+{
+  "hash": "250aae3024dba5b3",
+  "source": "{0} rendered the root element without an {1}, and {2} left out the Teleport element. For the same result, set {3} to {4} in the matching attributes. An {5} of {6} keeps the default instead:",
+  "text": "{0} affichait l'élément racine sans {1}, et {2} omettait l'élément Teleport. Pour obtenir le même résultat, définissez {3} sur {4} dans les attributs correspondants. Un {5} défini sur {6} conserve plutôt la valeur par défaut :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} affichait l'élément racine sans {1}, et {2} omettait l'élément Teleport. Pour obtenir le même résultat, définissez {3} sur {4} dans les attributs correspondants. Un {5} défini sur {6} conserve plutôt la valeur par défaut :"
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}

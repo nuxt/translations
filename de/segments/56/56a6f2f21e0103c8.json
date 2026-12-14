@@ -1,0 +1,14 @@
+{
+  "hash": "56a6f2f21e0103c8",
+  "source": "{0} and {1} are removed too. Set the {2} in {3} and {4} instead, which default to {5} and {6}.",
+  "text": "{0} und {1} werden ebenfalls entfernt. Setze stattdessen {2} in {3} und {4}. Diese haben die Standardwerte {5} und {6}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} und {1} werden ebenfalls entfernt. Setze stattdessen {2} in {3} und {4}. Diese haben die Standardwerte {5} und {6}."
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}

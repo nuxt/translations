@@ -1,0 +1,14 @@
+{
+  "hash": "3ec87568769f1d6c",
+  "source": "Move {0} and {1} into the attributes:",
+  "text": "Verschiebe {0} und {1} in die Attribute:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Verschiebe {0} und {1} in die Attribute:"
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}

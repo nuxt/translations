@@ -1,0 +1,14 @@
+{
+  "hash": "db78d0e2ef9c17d5",
+  "source": "Customize Nuxt Teleport element attributes. Set {0} to {1} to leave out the Teleport element.",
+  "text": "Passe die Attribute des Nuxt-Teleport-Elements an. Setze {0} auf {1}, um das Teleport-Element wegzulassen.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Passe die Attribute des Nuxt-Teleport-Elements an. Setze {0} auf {1}, um das Teleport-Element wegzulassen."
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}

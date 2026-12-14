@@ -1,0 +1,14 @@
+{
+  "hash": "4753959af25d2955",
+  "source": "Customize Nuxt root element attributes. Set {0} to {1} to render the root element without an {2}.",
+  "text": "Personnalisez les attributs de l'élément racine de Nuxt. Définissez {0} sur {1} pour afficher l'élément racine sans {2}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Personnalisez les attributs de l'élément racine de Nuxt. Définissez {0} sur {1} pour afficher l'élément racine sans {2}."
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}

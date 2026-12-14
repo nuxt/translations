@@ -1,0 +1,15 @@
+{
+  "hash": "c5bfb4b772639d81",
+  "source": "**Removed options**: {0}Several experimental options{/0} are gone, because the behavior they controlled is now unconditional, and so are the {1}, {2} and {3} options",
+  "text": "**Options supprimées** : {0}plusieurs options expérimentales{/0} ont disparu, car le comportement qu'elles contrôlaient est désormais inconditionnel, tout comme les options {1}, {2} et {3}",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "78b0d8c8d6848908",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Options supprimées** : {0}plusieurs options expérimentales{/0} ont disparu, car le comportement qu'elles contrôlaient est désormais inconditionnel, tout comme les options {1}, {2} et {3}"
+  },
+  "updatedAt": "2026-12-14T17:41:32.121Z"
+}
