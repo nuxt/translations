@@ -1,0 +1,14 @@
+{
+  "hash": "b20d4656a9cbc10d",
+  "source": "**{0} built-in {1} rule**: The server helper {2}returns {3} for every path{/2}, so check the keys you need rather than counting them",
+  "text": "**Règle {1} intégrée pour {0}** : le helper serveur {2}renvoie {3} pour chaque chemin{/2}, donc vérifiez les clés dont vous avez besoin plutôt que de les compter",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Règle {1} intégrée pour {0}** : le helper serveur {2}renvoie {3} pour chaque chemin{/2}, donc vérifiez les clés dont vous avez besoin plutôt que de les compter"
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "a9c15db404f4354e",
+  "source": "Whether the page is streamed as it renders. Requires {0}.",
+  "text": "Gibt an, ob die Seite beim Rendern gestreamt wird. Erfordert {0}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Gibt an, ob die Seite beim Rendern gestreamt wird. Erfordert {0}."
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

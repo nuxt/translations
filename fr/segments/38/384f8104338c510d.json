@@ -1,0 +1,14 @@
+{
+  "hash": "384f8104338c510d",
+  "source": "Read the rules you care about instead of how many matched. A middleware that returned early once more than one rule applied now counts {0} as one of them, so it returns early on requests it used to let through:",
+  "text": "Lisez les règles qui vous intéressent plutôt que leur nombre. Un middleware qui retournait tôt dès que plus d'une règle s'appliquait compte désormais {0} parmi elles, et retourne donc tôt sur des requêtes qu'il laissait auparavant passer :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lisez les règles qui vous intéressent plutôt que leur nombre. Un middleware qui retournait tôt dès que plus d'une règle s'appliquait compte désormais {0} parmi elles, et retourne donc tôt sur des requêtes qu'il laissait auparavant passer :"
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

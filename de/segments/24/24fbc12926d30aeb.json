@@ -1,0 +1,14 @@
+{
+  "hash": "24fbc12926d30aeb",
+  "source": "{0} Includes a Built-in {1} Rule",
+  "text": "{0} enthält eine integrierte {1}-Regel",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} enthält eine integrierte {1}-Regel"
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

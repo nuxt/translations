@@ -1,0 +1,15 @@
+{
+  "hash": "fe41117d3ed7b92d",
+  "source": "The route rules that apply to the request. Under {0} and {1}, Nuxt registers {2}, so {3} is set on every result, and {4} when {5} is enabled. A server builder without a route rule matcher resolves none, so treat every rule as optional.",
+  "text": "Die Route-Rules, die für die Anfrage gelten. Unter {0} und {1} registriert Nuxt {2}, sodass {3} bei jedem Ergebnis gesetzt ist, und {4}, wenn {5} aktiviert ist. Ein Server-Builder ohne Route-Rule-Matcher löst keine auf. Behandle daher jede Regel als optional.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b45c8ea88ecef9f8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die Route-Rules, die für die Anfrage gelten. Unter {0} und {1} registriert Nuxt {2}, sodass {3} bei jedem Ergebnis gesetzt ist, und {4}, wenn {5} aktiviert ist. Ein Server-Builder ohne Route-Rule-Matcher löst keine auf. Behandle daher jede Regel als optional."
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1e39156c371b7163",
+  "source": "Every path matches that rule, so both {0} and {1} from {2} include {3} for any route, whether or not you defined a rule for it. On Nuxt 4, the result held only the rules you and your modules defined. A rule you define for a more specific path still wins, so {4} is {5} under {6} as before.",
+  "text": "Jeder Pfad entspricht dieser Regel, daher enthalten sowohl {0} als auch {1} aus {2} {3} für jede Route – unabhängig davon, ob du dafür eine Regel definiert hast. In Nuxt 4 enthielt das Ergebnis nur die Regeln, die du und deine Module definiert haben. Eine Regel, die du für einen spezifischeren Pfad definierst, hat weiterhin Vorrang, sodass {4} unter {6} wie zuvor {5} ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Jeder Pfad entspricht dieser Regel, daher enthalten sowohl {0} als auch {1} aus {2} {3} für jede Route – unabhängig davon, ob du dafür eine Regel definiert hast. In Nuxt 4 enthielt das Ergebnis nur die Regeln, die du und deine Module definiert haben. Eine Regel, die du für einen spezifischeren Pfad definierst, hat weiterhin Vorrang, sodass {4} unter {6} wie zuvor {5} ist."
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

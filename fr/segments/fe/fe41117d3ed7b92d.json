@@ -1,0 +1,15 @@
+{
+  "hash": "fe41117d3ed7b92d",
+  "source": "The route rules that apply to the request. Under {0} and {1}, Nuxt registers {2}, so {3} is set on every result, and {4} when {5} is enabled. A server builder without a route rule matcher resolves none, so treat every rule as optional.",
+  "text": "Les règles de route qui s'appliquent à la requête. Sous {0} et {1}, Nuxt enregistre {2}, de sorte que {3} est défini sur chaque résultat, et {4} lorsque {5} est activé. Un server builder sans résolveur de règles de route n'en résout aucune : considérez donc chaque règle comme facultative.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "b45c8ea88ecef9f8",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les règles de route qui s'appliquent à la requête. Sous {0} et {1}, Nuxt enregistre {2}, de sorte que {3} est défini sur chaque résultat, et {4} lorsque {5} est activé. Un server builder sans résolveur de règles de route n'en résout aucune : considérez donc chaque règle comme facultative."
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

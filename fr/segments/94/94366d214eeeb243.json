@@ -1,0 +1,14 @@
+{
+  "hash": "94366d214eeeb243",
+  "source": "🚦 **Impact Level**: Medium (only if you inspect the result of {0})",
+  "text": "🚦 **Niveau d'impact** : moyen (uniquement si vous inspectez le résultat de {0})",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "🚦 **Niveau d'impact** : moyen (uniquement si vous inspectez le résultat de {0})"
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "562e1f8223dfad61",
+  "source": "With {0} (the default) or {1}, Nuxt registers a {2} route rule that sets {3}, and also {4} when {5} is enabled.",
+  "text": "Avec {0} (la valeur par défaut) ou {1}, Nuxt enregistre une règle de route {2} qui définit {3}, ainsi que {4} lorsque {5} est activé.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Avec {0} (la valeur par défaut) ou {1}, Nuxt enregistre une règle de route {2} qui définit {3}, ainsi que {4} lorsque {5} est activé."
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}

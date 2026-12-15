@@ -1,0 +1,14 @@
+{
+  "hash": "b20d4656a9cbc10d",
+  "source": "**{0} built-in {1} rule**: The server helper {2}returns {3} for every path{/2}, so check the keys you need rather than counting them",
+  "text": "**Integrierte {1}-Regel in {0}**: Das Server-Hilfsprogramm {2}gibt {3} für jeden Pfad zurück{/2}. Prüfe daher die Schlüssel, die du benötigst, anstatt sie zu zählen",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**Integrierte {1}-Regel in {0}**: Das Server-Hilfsprogramm {2}gibt {3} für jeden Pfad zurück{/2}. Prüfe daher die Schlüssel, die du benötigst, anstatt sie zu zählen"
+  },
+  "updatedAt": "2026-12-15T00:19:46.591Z"
+}
