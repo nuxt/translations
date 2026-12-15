@@ -1,0 +1,14 @@
+{
+  "hash": "77832c0eda023a2b",
+  "source": "Files you add to {0} are checked by the same rules, even when the tool that runs them, such as Playwright, resolves extensionless imports itself. Add the extensions, or move files like these out of {1} into a tsconfig of their own.",
+  "text": "Les fichiers que vous ajoutez à {0} sont vérifiés selon les mêmes règles, même lorsque l'outil qui les exécute, comme Playwright, résout lui-même les imports sans extension. Ajoutez les extensions, ou déplacez ce type de fichiers hors de {1} vers un tsconfig dédié.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les fichiers que vous ajoutez à {0} sont vérifiés selon les mêmes règles, même lorsque l'outil qui les exécute, comme Playwright, résout lui-même les imports sans extension. Ajoutez les extensions, ou déplacez ce type de fichiers hors de {1} vers un tsconfig dédié."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

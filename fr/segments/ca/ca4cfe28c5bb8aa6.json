@@ -1,0 +1,14 @@
+{
+  "hash": "ca4cfe28c5bb8aa6",
+  "source": "{0} also types the params of a single route, but it doesn't check which route is current, so keep it for code that only renders on that route.",
+  "text": "{0} type également les paramètres d'une seule route, mais il ne vérifie pas quelle route est courante ; réservez-le donc au code qui n'est rendu que sur cette route.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} type également les paramètres d'une seule route, mais il ne vérifie pas quelle route est courante ; réservez-le donc au code qui n'est rendu que sur cette route."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

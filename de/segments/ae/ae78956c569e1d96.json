@@ -1,0 +1,14 @@
+{
+  "hash": "ae78956c569e1d96",
+  "source": "Code that has to work on whichever route is current can check for the param first:",
+  "text": "Code, der auf jeder aktuellen Route funktionieren muss, kann zuerst auf den Parameter prüfen:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Code, der auf jeder aktuellen Route funktionieren muss, kann zuerst auf den Parameter prüfen:"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

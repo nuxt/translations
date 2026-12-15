@@ -1,0 +1,14 @@
+{
+  "hash": "5543c242ec7f83c5",
+  "source": "{0} is not among the names {1} or {2} restore. Nitro v3 does not provide a global {3} to server code. Nuxt sets one when the server first renders a page and keeps it until the process exits, so a server route that relies on it fails with {4} on a fresh server and works once any page has been rendered. The build reports a server file that calls it without importing it as {5}. The {6}Nitro v2 compatibility layer{/6} is the exception: it installs a {7} global, and the warning is not reported while it is active.",
+  "text": "{0} ne fait pas partie des noms que {1} ou {2} restaurent. Nitro v3 ne fournit pas de {3} global au code serveur. Nuxt en définit un lorsque le serveur rend une page pour la première fois et le conserve jusqu'à la fin du processus, de sorte qu'une route serveur qui s'appuie dessus échoue avec {4} sur un serveur fraîchement démarré et fonctionne dès qu'une page a été rendue. Le build signale comme {5} un fichier serveur qui l'appelle sans l'importer. La {6}couche de compatibilité Nitro v2{/6} fait exception : elle installe un global {7}, et l'avertissement n'est pas signalé tant qu'elle est active.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ne fait pas partie des noms que {1} ou {2} restaurent. Nitro v3 ne fournit pas de {3} global au code serveur. Nuxt en définit un lorsque le serveur rend une page pour la première fois et le conserve jusqu'à la fin du processus, de sorte qu'une route serveur qui s'appuie dessus échoue avec {4} sur un serveur fraîchement démarré et fonctionne dès qu'une page a été rendue. Le build signale comme {5} un fichier serveur qui l'appelle sans l'importer. La {6}couche de compatibilité Nitro v2{/6} fait exception : elle installe un global {7}, et l'avertissement n'est pas signalé tant qu'elle est active."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

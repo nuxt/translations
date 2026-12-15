@@ -1,0 +1,14 @@
+{
+  "hash": "8bef25fa2e37b5b8",
+  "source": "{0} is now the union of every route's params. In a page component, {1} is typed for that page's own routes, so pages are mostly unaffected. A component or composable that reads a param only some routes have gets {2} on the property access, and a cast such as {3} doesn't fix it. Pass the value in from the page:",
+  "text": "{0} ist jetzt die Vereinigung der Parameter aller Routen. In einer Seitenkomponente ist {1} für die eigenen Routen dieser Seite typisiert, daher sind Seiten meist nicht betroffen. Eine Komponente oder ein Composable, die einen Parameter lesen, den nur einige Routen haben, erhält beim Zugriff auf die Eigenschaft {2}, und ein Cast wie {3} behebt das nicht. Übergib den Wert von der Seite aus:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} ist jetzt die Vereinigung der Parameter aller Routen. In einer Seitenkomponente ist {1} für die eigenen Routen dieser Seite typisiert, daher sind Seiten meist nicht betroffen. Eine Komponente oder ein Composable, die einen Parameter lesen, den nur einige Routen haben, erhält beim Zugriff auf die Eigenschaft {2}, und ein Cast wie {3} behebt das nicht. Übergib den Wert von der Seite aus:"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

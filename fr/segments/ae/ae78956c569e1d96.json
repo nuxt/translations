@@ -1,0 +1,14 @@
+{
+  "hash": "ae78956c569e1d96",
+  "source": "Code that has to work on whichever route is current can check for the param first:",
+  "text": "Le code qui doit fonctionner quelle que soit la route courante peut d'abord vérifier la présence du paramètre :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Le code qui doit fonctionner quelle que soit la route courante peut d'abord vérifier la présence du paramètre :"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "5543c242ec7f83c5",
+  "source": "{0} is not among the names {1} or {2} restore. Nitro v3 does not provide a global {3} to server code. Nuxt sets one when the server first renders a page and keeps it until the process exits, so a server route that relies on it fails with {4} on a fresh server and works once any page has been rendered. The build reports a server file that calls it without importing it as {5}. The {6}Nitro v2 compatibility layer{/6} is the exception: it installs a {7} global, and the warning is not reported while it is active.",
+  "text": "{0} gehört nicht zu den Namen, die {1} oder {2} wiederherstellen. Nitro v3 stellt dem Servercode kein globales {3} bereit. Nuxt setzt eines, sobald der Server zum ersten Mal eine Seite rendert, und behält es bis zum Beenden des Prozesses. Eine Server-Route, die sich darauf verlässt, schlägt daher auf einem frisch gestarteten Server mit {4} fehl und funktioniert, sobald irgendeine Seite gerendert wurde. Der Build meldet eine Serverdatei, die es aufruft, ohne es zu importieren, als {5}. Die {6}Nitro-v2-Kompatibilitätsschicht{/6} ist die Ausnahme: Sie installiert ein globales {7}, und die Warnung wird nicht gemeldet, solange sie aktiv ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} gehört nicht zu den Namen, die {1} oder {2} wiederherstellen. Nitro v3 stellt dem Servercode kein globales {3} bereit. Nuxt setzt eines, sobald der Server zum ersten Mal eine Seite rendert, und behält es bis zum Beenden des Prozesses. Eine Server-Route, die sich darauf verlässt, schlägt daher auf einem frisch gestarteten Server mit {4} fehl und funktioniert, sobald irgendeine Seite gerendert wurde. Der Build meldet eine Serverdatei, die es aufruft, ohne es zu importieren, als {5}. Die {6}Nitro-v2-Kompatibilitätsschicht{/6} ist die Ausnahme: Sie installiert ein globales {7}, und die Warnung wird nicht gemeldet, solange sie aktiv ist."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

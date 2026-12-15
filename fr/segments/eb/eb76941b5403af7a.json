@@ -1,0 +1,14 @@
+{
+  "hash": "eb76941b5403af7a",
+  "source": "A path typed as plain {0}, such as one built in a variable, is not matched against the route types either, even when it names a route you serve. The result is {1}, and using it fails with {2}. Write the path inline, so its fixed parts stay literal and the route can be matched:",
+  "text": "Un chemin typé comme un simple {0}, par exemple construit dans une variable, n'est pas non plus comparé aux types de routes, même s'il désigne une route que vous servez. Le résultat est {1}, et son utilisation échoue avec {2}. Écrivez le chemin en ligne, afin que ses parties fixes restent littérales et que la route puisse être identifiée :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un chemin typé comme un simple {0}, par exemple construit dans une variable, n'est pas non plus comparé aux types de routes, même s'il désigne une route que vous servez. Le résultat est {1}, et son utilisation échoue avec {2}. Écrivez le chemin en ligne, afin que ses parties fixes restent littérales et que la route puisse être identifiée :"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

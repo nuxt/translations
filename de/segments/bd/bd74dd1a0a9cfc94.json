@@ -1,0 +1,14 @@
+{
+  "hash": "bd74dd1a0a9cfc94",
+  "source": "The generated {0} tsconfig covers {1}, {2}, layer configs and their modules, anything you add to {3} (paths there are relative to the build directory), and the files those import. Your app and {4} code go through Vite and resolve the way they always have.",
+  "text": "Die generierte {0}-tsconfig deckt {1}, {2}, Layer-Konfigurationen und deren Module ab, ebenso alles, was du zu {3} hinzufügst (Pfade dort sind relativ zum Build-Verzeichnis), sowie die Dateien, die diese importieren. Dein App- und {4}-Code läuft über Vite und wird so aufgelöst wie bisher.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Die generierte {0}-tsconfig deckt {1}, {2}, Layer-Konfigurationen und deren Module ab, ebenso alles, was du zu {3} hinzufügst (Pfade dort sind relativ zum Build-Verzeichnis), sowie die Dateien, die diese importieren. Dein App- und {4}-Code läuft über Vite und wird so aufgelöst wie bisher."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

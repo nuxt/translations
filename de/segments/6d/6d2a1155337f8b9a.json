@@ -1,0 +1,14 @@
+{
+  "hash": "6d2a1155337f8b9a",
+  "source": "If you need the previous behavior, override it:",
+  "text": "Wenn du das bisherige Verhalten benötigst, überschreibe es:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du das bisherige Verhalten benötigst, überschreibe es:"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "375c22e7777a91ea",
+  "source": "For a path that has to stay a {0}, name the response type instead: {1}.",
+  "text": "Pour un chemin qui doit rester un {0}, indiquez plutôt le type de la réponse : {1}.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Pour un chemin qui doit rester un {0}, indiquez plutôt le type de la réponse : {1}."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

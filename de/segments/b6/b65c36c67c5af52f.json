@@ -1,0 +1,15 @@
+{
+  "hash": "b65c36c67c5af52f",
+  "source": "The client build no longer sets {0}. Code that calls {1} receives it as an import from {2}, including code that does not use auto-imports, such as module runtime files. On the server, {3} is still set once the first page has been rendered.",
+  "text": "Der Client-Build setzt {0} nicht mehr. Code, der {1} aufruft, erhält es als Import aus {2}. Das gilt auch für Code, der keine automatischen Importe verwendet, etwa Laufzeitdateien von Modulen. Auf dem Server ist {3} weiterhin gesetzt, sobald die erste Seite gerendert wurde.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "ea6aeb2c1456613c",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Der Client-Build setzt {0} nicht mehr. Code, der {1} aufruft, erhält es als Import aus {2}. Das gilt auch für Code, der keine automatischen Importe verwendet, etwa Laufzeitdateien von Modulen. Auf dem Server ist {3} weiterhin gesetzt, sobald die erste Seite gerendert wurde."
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

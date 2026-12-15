@@ -1,0 +1,14 @@
+{
+  "hash": "46b80227f7ebc347",
+  "source": "Call your own routes with {0}, which runs them in the same process and returns a {1} whose {2} is typed from the route. It resolves for any status, so check {3} where {4} would have thrown. Import {5} from {6} only for absolute URLs, as it can't resolve a path such as {7} on the server:",
+  "text": "Appelez vos propres routes avec {0}, qui les exécute dans le même processus et renvoie un {1} dont {2} est typé à partir de la route. Il se résout quel que soit le statut, donc vérifiez {3} là où {4} aurait levé une erreur. Importez {5} depuis {6} uniquement pour les URL absolues, car il ne peut pas résoudre un chemin tel que {7} côté serveur :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Appelez vos propres routes avec {0}, qui les exécute dans le même processus et renvoie un {1} dont {2} est typé à partir de la route. Il se résout quel que soit le statut, donc vérifiez {3} là où {4} aurait levé une erreur. Importez {5} depuis {6} uniquement pour les URL absolues, car il ne peut pas résoudre un chemin tel que {7} côté serveur :"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}

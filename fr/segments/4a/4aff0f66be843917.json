@@ -1,0 +1,15 @@
+{
+  "hash": "4aff0f66be843917",
+  "source": "Relative imports in the files the {0} tsconfig covers need an explicit extension:",
+  "text": "Les imports relatifs dans les fichiers couverts par le tsconfig de {0} nécessitent une extension explicite :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "c1d5adf216b682db",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Les imports relatifs dans les fichiers couverts par le tsconfig de {0} nécessitent une extension explicite :"
+  },
+  "updatedAt": "2026-12-15T18:08:14.365Z"
+}
