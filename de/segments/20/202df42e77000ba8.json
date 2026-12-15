@@ -1,0 +1,14 @@
+{
+  "hash": "202df42e77000ba8",
+  "source": "An {0} reads the new names as well. The {1} prop still carries {2} and {3} as deprecated aliases of {4} and {5}, so an existing page keeps working:",
+  "text": "{0} liest ebenfalls die neuen Namen. Die Prop {1} führt {2} und {3} weiterhin als nicht mehr empfohlene Aliase für {4} und {5}, sodass eine bestehende Seite weiterhin funktioniert:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} liest ebenfalls die neuen Namen. Die Prop {1} führt {2} und {3} weiterhin als nicht mehr empfohlene Aliase für {4} und {5}, sodass eine bestehende Seite weiterhin funktioniert:"
+  },
+  "updatedAt": "2026-12-15T09:38:04.892Z"
+}

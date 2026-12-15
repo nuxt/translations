@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "a5fe35c527e32b1abd04244f7209a329b487dbfe",
+  "sha": "62ed6deac68958123757c4d1d38bcbe324fd101d",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1989,6 +1989,8 @@
       {"hash":"7a34fc265e287839","kind":"paragraph","format":"markdown","words":11,"skeleton":"h3 v2 renames the error properties to align with Web standards:"},
       {"hash":"7d5d686bb37b17bc","kind":"paragraph","format":"markdown","words":10,"skeleton":"In server routes, the error class is now {0} (replacing {1} from {2}):","placeholders":["code","code","code"]},
       {"hash":"7b1627262eea3f5f","kind":"component-slot","format":"markdown","words":22,"skeleton":"In the Vue part of your app (the {0} directory), Nuxt's {1} composable continues to work and is the recommended way to throw errors.","placeholders":["code","code"]},
+      {"hash":"202df42e77000ba8","kind":"paragraph","format":"markdown","words":23,"skeleton":"An {0} reads the new names as well. The {1} prop still carries {2} and {3} as deprecated aliases of {4} and {5}, so an existing page keeps working:","placeholders":["code","code","code","code","code","code"]},
+      {"hash":"4169331b06e2f53f","kind":"paragraph","format":"markdown","words":15,"skeleton":"{0} also still accepts the old names as input and maps them to the new ones.","placeholders":["code"]},
       {"hash":"d0e4010dd573372a","kind":"heading","format":"markdown","words":5,"skeleton":"{0} No Longer Returns an {1} Instance","placeholders":["code","code"]},
       {"hash":"c9d73db987abe85c","kind":"paragraph","format":"markdown","words":45,"skeleton":"{0} is now its own class rather than a subclass of h3's {1}, so {2} no longer matches an error created with Nuxt's {3}. Everything else is unchanged: the error keeps the same properties, serialises the same way, and is still mapped to the right HTTP response during SSR.","placeholders":["code","code","code","code"]},
       {"hash":"428fa12dd5ae35c1","kind":"paragraph","format":"markdown","words":12,"skeleton":"If you narrow errors by class, use one of the predicates instead:"},

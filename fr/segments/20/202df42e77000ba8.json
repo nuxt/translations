@@ -1,0 +1,14 @@
+{
+  "hash": "202df42e77000ba8",
+  "source": "An {0} reads the new names as well. The {1} prop still carries {2} and {3} as deprecated aliases of {4} and {5}, so an existing page keeps working:",
+  "text": "Un {0} lit également les nouveaux noms. La prop {1} accepte toujours {2} et {3} comme alias dépréciés de {4} et {5}, de sorte qu'une page existante continue de fonctionner :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Un {0} lit également les nouveaux noms. La prop {1} accepte toujours {2} et {3} comme alias dépréciés de {4} et {5}, de sorte qu'une page existante continue de fonctionner :"
+  },
+  "updatedAt": "2026-12-15T09:38:04.892Z"
+}

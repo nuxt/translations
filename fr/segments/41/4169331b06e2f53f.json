@@ -1,0 +1,14 @@
+{
+  "hash": "4169331b06e2f53f",
+  "source": "{0} also still accepts the old names as input and maps them to the new ones.",
+  "text": "{0} accepte aussi toujours les anciens noms en entrée et les associe aux nouveaux.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} accepte aussi toujours les anciens noms en entrée et les associe aux nouveaux."
+  },
+  "updatedAt": "2026-12-15T09:38:04.892Z"
+}
