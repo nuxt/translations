@@ -1,0 +1,14 @@
+{
+  "hash": "b17a1bd8a1ff96ca",
+  "source": "Nitro renders the templates in {0} during the server bundle, also outside the Nuxt context, so a {1} call in one of those template functions throws the same error. This covers templates modules add to {2} themselves and the {3} functions they pass to {4}. Nuxt renders such a template with a Nuxt instance in the context, and logs a warning the first time the template reads it:",
+  "text": "Nitro rend les templates de {0} pendant la construction du bundle serveur, y compris en dehors du contexte Nuxt, de sorte qu'un appel à {1} dans l'une de ces fonctions de template déclenche la même erreur. Cela concerne les templates que les modules ajoutent eux-mêmes à {2} ainsi que les fonctions {3} qu'ils transmettent à {4}. Nuxt rend un tel template avec une instance de Nuxt dans le contexte, et affiche un avertissement la première fois que le template la lit :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nitro rend les templates de {0} pendant la construction du bundle serveur, y compris en dehors du contexte Nuxt, de sorte qu'un appel à {1} dans l'une de ces fonctions de template déclenche la même erreur. Cela concerne les templates que les modules ajoutent eux-mêmes à {2} ainsi que les fonctions {3} qu'ils transmettent à {4}. Nuxt rend un tel template avec une instance de Nuxt dans le contexte, et affiche un avertissement la première fois que le template la lit :"
+  },
+  "updatedAt": "2026-12-15T01:05:09.719Z"
+}

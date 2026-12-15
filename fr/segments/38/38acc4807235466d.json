@@ -1,0 +1,14 @@
+{
+  "hash": "38acc4807235466d",
+  "source": "Nuxt removes this fallback before Nuxt 5 is released.",
+  "text": "Nuxt supprimera ce mécanisme de repli avant la sortie de Nuxt 5.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Nuxt supprimera ce mécanisme de repli avant la sortie de Nuxt 5."
+  },
+  "updatedAt": "2026-12-15T01:05:09.719Z"
+}

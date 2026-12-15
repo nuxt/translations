@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "78b48d71d7ab22499f2a19a9a3030e746819e453",
+  "sha": "8d084097881394f4220e946371bd9f1349e92236",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1764,10 +1764,13 @@
       {"hash":"2eeb11ec1191374a","kind":"heading","format":"markdown","words":2,"skeleton":"What Changed"},
       {"hash":"5ca0f54d95ec00eb","kind":"paragraph","format":"markdown","words":33,"skeleton":"Nuxt no longer registers the first instance it creates as a global. {0} and {1} return the instance only inside the Nuxt context: a module's {2}, hooks, and functions run with {3}. Outside it, {4} throws and {5} returns {6}.","placeholders":["code","code","code","code","code","code","code"]},
       {"hash":"ade6d2b53d8a821d","kind":"paragraph","format":"markdown","words":23,"skeleton":"Bundler plugin hooks such as {0} run outside the Nuxt context with Rolldown and Rspack, so a {1} call in one of them now throws:","placeholders":["code","code"]},
+      {"hash":"b17a1bd8a1ff96ca","kind":"paragraph","format":"markdown","words":63,"skeleton":"Nitro renders the templates in {0} during the server bundle, also outside the Nuxt context, so a {1} call in one of those template functions throws the same error. This covers templates modules add to {2} themselves and the {3} functions they pass to {4}. Nuxt renders such a template with a Nuxt instance in the context, and logs a warning the first time the template reads it:","placeholders":["code","code","code","code","code"]},
+      {"hash":"38acc4807235466d","kind":"paragraph","format":"markdown","words":8,"skeleton":"Nuxt removes this fallback before Nuxt 5 is released."},
       {"hash":"39320d1cf8c9c62d","kind":"paragraph","format":"markdown","words":30,"skeleton":"{0} utilities that use {1} do not throw there. They run without the project's options instead: {2}, for example, does not resolve the {3} alias and resolves the path against the current working directory.","placeholders":["code","code","code","code"]},
       {"hash":"08d1284a2cd89690","kind":"heading","format":"markdown","words":2,"skeleton":"Migration Steps"},
       {"hash":"b240d828b9c3d255","kind":"paragraph","format":"markdown","words":12,"skeleton":"Get the instance in {0} and pass it to code that runs later:","placeholders":["code"]},
       {"hash":"cd32fb6c8c9cbdf7","kind":"paragraph","format":"markdown","words":15,"skeleton":"To call a function that uses {0} or {1} internally, such as a {2} utility, wrap it with {3}:","placeholders":["code","code","code","code"]},
+      {"hash":"946587c1dced9272","kind":"paragraph","format":"markdown","words":15,"skeleton":"The same applies to a template that a module registers, whether directly in {0} or through {1}:","placeholders":["code","code"]},
       {"hash":"8e27f3a1a9e86ce8","kind":"heading","format":"markdown","words":8,"skeleton":"Rspack Builder Is Replaced by the Rsbuild Builder"},
       {"hash":"b0ef36077ec75ac4","kind":"paragraph","format":"markdown","words":7,"skeleton":"🚦 **Impact Level**: Medium (only if you use {0})","placeholders":["code"]},
       {"hash":"2eeb11ec1191374a","kind":"heading","format":"markdown","words":2,"skeleton":"What Changed"},
