@@ -1,0 +1,14 @@
+{
+  "hash": "3a63562379e02be6",
+  "source": "This option is deprecated and will be removed in Nuxt 6, which always uses 'Bundler' resolution. Setting it to {0} logs a warning.",
+  "text": "Cette option est obsolète et sera supprimée dans Nuxt 6, qui utilise toujours la résolution « Bundler ». La définir sur {0} génère un avertissement.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cette option est obsolète et sera supprimée dans Nuxt 6, qui utilise toujours la résolution « Bundler ». La définir sur {0} génère un avertissement."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

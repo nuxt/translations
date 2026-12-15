@@ -1,0 +1,14 @@
+{
+  "hash": "2197ad155227858c",
+  "source": "{0} is deprecated and will be removed in Nuxt 6, which always uses {1} module resolution. Setting it to {2} logs a {3} warning, as does setting its former name, {4}, to {5} when {6} is not set.",
+  "text": "{0} wird nicht mehr empfohlen und in Nuxt 6 entfernt, das immer die {1}-Modulauflösung verwendet. Wenn du die Option auf {2} setzt, wird eine {3}-Warnung protokolliert. Das Gleiche gilt, wenn du den früheren Namen {4} auf {5} setzt und {6} nicht gesetzt ist.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "{0} wird nicht mehr empfohlen und in Nuxt 6 entfernt, das immer die {1}-Modulauflösung verwendet. Wenn du die Option auf {2} setzt, wird eine {3}-Warnung protokolliert. Das Gleiche gilt, wenn du den früheren Namen {4} auf {5} setzt und {6} nicht gesetzt ist."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "1fce44bae700960f",
+  "source": "**{0} deprecated**: Setting it to {1} {2}switches Nuxt's default module resolution to a mode TypeScript 6 deprecates{/2}, and the option will be removed in Nuxt 6",
+  "text": "**{0} est déprécié** : le définir à {1} {2}fait passer la résolution de modules par défaut de Nuxt à un mode que TypeScript 6 déprécie{/2}, et l'option sera supprimée dans Nuxt 6",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "**{0} est déprécié** : le définir à {1} {2}fait passer la résolution de modules par défaut de Nuxt à un mode que TypeScript 6 déprécie{/2}, et l'option sera supprimée dans Nuxt 6"
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

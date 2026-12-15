@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "88ed564b0b4485459a4816995891065da026af0a",
+  "sha": "7da513a4ebbc518db354fa3b68b5e406de1df8ce",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -1539,6 +1539,7 @@
       {"hash":"bdb9eae53b63e442","kind":"list-item","format":"markdown","words":13,"skeleton":"**Node-resolution config types**: The generated {0} tsconfig describes {1}how the runtime loads {2} and modules{/1}","placeholders":["code","link","code"]},
       {"hash":"b65a450ff26010eb","kind":"list-item","format":"markdown","words":11,"skeleton":"**Stricter side-effect imports**: The generated {0} enables {1} to match the TypeScript 7 default","placeholders":["code","link"]},
       {"hash":"c1fde0054d48a864","kind":"list-item","format":"markdown","words":12,"skeleton":"**TypeScript {0} ignored**: Generated TypeScript configurations {1}no longer use {2}{/1} to resolve Nuxt aliases","placeholders":["code","link","code"]},
+      {"hash":"1fce44bae700960f","kind":"list-item","format":"markdown","words":22,"skeleton":"**{0} deprecated**: Setting it to {1} {2}switches Nuxt's default module resolution to a mode TypeScript 6 deprecates{/2}, and the option will be removed in Nuxt 6","placeholders":["code","code","link"]},
       {"hash":"98f69705f15cf602","kind":"list-item","format":"markdown","words":11,"skeleton":"**PostCSS plugins**: {0} and {1} are {2}no longer installed or configured by default{/2}","placeholders":["code","code","link"]},
       {"hash":"ed0f78f6c198849a","kind":"list-item","format":"markdown","words":7,"skeleton":"**Optional dependencies**: {0} and {1} are installed on demand","placeholders":["link","link"]},
       {"hash":"525a82cc4f3418ed","kind":"list-item","format":"markdown","words":14,"skeleton":"**Peer dependencies**: {0}{1} and {2}{/0} come from your project, with {3} only needed when pages are enabled","placeholders":["link","code","code","code"]},
@@ -2460,6 +2461,15 @@
       {"hash":"d758d84d2fa33c6f","kind":"paragraph","format":"markdown","words":27,"skeleton":"TypeScript 6 deprecates {0}, and it is no longer required when using {1}. Removing the option also keeps Nuxt's generated aliases anchored consistently to the generated configuration that contains them.","placeholders":["code","code"]},
       {"hash":"08d1284a2cd89690","kind":"heading","format":"markdown","words":2,"skeleton":"Migration Steps"},
       {"hash":"1677b86d44e4e87b","kind":"paragraph","format":"markdown","words":23,"skeleton":"Remove {0} from your Nuxt TypeScript configuration. If you used it to anchor a relative Nuxt or Nitro alias, make that alias absolute instead:","placeholders":["code"]},
+      {"hash":"f31ba8f429abda9c","kind":"heading","format":"markdown","words":2,"skeleton":"{0} Is Deprecated","placeholders":["code"]},
+      {"hash":"512707ef0d2f0874","kind":"paragraph","format":"markdown","words":3,"skeleton":"🚦 **Impact Level**: Minimal"},
+      {"hash":"2eeb11ec1191374a","kind":"heading","format":"markdown","words":2,"skeleton":"What Changed"},
+      {"hash":"2197ad155227858c","kind":"paragraph","format":"markdown","words":30,"skeleton":"{0} is deprecated and will be removed in Nuxt 6, which always uses {1} module resolution. Setting it to {2} logs a {3} warning, as does setting its former name, {4}, to {5} when {6} is not set.","placeholders":["code","code","code","code","code","code","code"]},
+      {"hash":"6b1a8a7d812e5ba3","kind":"heading","format":"markdown","words":3,"skeleton":"Reasons for Change"},
+      {"hash":"9a8da104ef9d3634","kind":"paragraph","format":"markdown","words":39,"skeleton":"With the option set to {0}, and no {1} set in {2}, Nuxt generates {3} (TypeScript's {4} mode) in its TypeScript configurations. TypeScript 6 deprecates this mode and reports it as an error unless {5} is set, and TypeScript 7 removes it. {6} resolution is already the default.","placeholders":["code","code","code","code","code","code","code"]},
+      {"hash":"08d1284a2cd89690","kind":"heading","format":"markdown","words":2,"skeleton":"Migration Steps"},
+      {"hash":"4e09ddd300de93da","kind":"paragraph","format":"markdown","words":26,"skeleton":"Remove the option from your {0}, under both {1} and {2} if both are set. The warning names only the key Nuxt reads, which is {3} when both are present:","placeholders":["code","code","code","code"]},
+      {"hash":"5eab3ed45792dd77","kind":"paragraph","format":"markdown","words":30,"skeleton":"If you also set {0} to {1} or {2} in {3}, remove it too. Otherwise the generated TypeScript configurations keep that mode, and Nuxt does not warn about it once the option is gone:","placeholders":["code","code","code","code"]},
       {"hash":"127f3467ca9fc8d2","kind":"heading","format":"markdown","words":3,"skeleton":"Nitro v2 Compatibility"},
       {"hash":"0de918ba7580ef07","kind":"paragraph","format":"markdown","words":46,"skeleton":"The Nitro v3 changes listed above cover a lot of server code. You don't have to work through all of them before Nuxt 5 will build. Nuxt 5 includes a compatibility layer that runs older server code as it is, so you can upgrade first and migrate afterwards."},
       {"hash":"1702ab715384f6e4","kind":"paragraph","format":"markdown","words":22,"skeleton":"This section is about running Nitro v2 code on Nitro v3. To build with Nitro v2 itself, see {0}Choosing the Nitro Major{/0}.","placeholders":["link"]},
@@ -5914,10 +5924,11 @@
       {"hash":"950277651415e7b3","kind":"heading","format":"markdown","words":1,"skeleton":"multiApp"},
       {"hash":"a7b4b26b93979b67","kind":"paragraph","format":"markdown","words":24,"skeleton":"This enables early access to the experimental multi-app support. You can follow the {0}tracker issue #21635{/0} to see the progress of multi-app support in Nuxt.","placeholders":["link"]},
       {"hash":"a89a61cf00857a8c","kind":"heading","format":"markdown","words":1,"skeleton":"typescriptBundlerResolution"},
-      {"hash":"51a7414246bada8f","kind":"paragraph","format":"markdown","words":19,"skeleton":"This enables 'Bundler' module resolution mode for TypeScript, which is the recommended setting for frameworks like Nuxt and {0}Vite{/0}.","placeholders":["link"]},
+      {"hash":"3a63562379e02be6","kind":"component-slot","format":"markdown","words":21,"skeleton":"This option is deprecated and will be removed in Nuxt 6, which always uses 'Bundler' resolution. Setting it to {0} logs a warning.","placeholders":["code"]},
+      {"hash":"21e4a2d1a13e3f48","kind":"paragraph","format":"markdown","words":24,"skeleton":"This enables 'Bundler' module resolution mode for TypeScript, which is the recommended setting for frameworks like Nuxt and {0}Vite{/0}. It is enabled by default.","placeholders":["link"]},
       {"hash":"8bd56a1cbcea032f","kind":"paragraph","format":"markdown","words":9,"skeleton":"It improves type support when using modern libraries with {0}.","placeholders":["code"]},
       {"hash":"6a2f52dadad83c58","kind":"paragraph","format":"markdown","words":6,"skeleton":"See {0}the original TypeScript pull request{/0}.","placeholders":["link"]},
-      {"hash":"9273686eb232ea8c","kind":"paragraph","format":"markdown","words":18,"skeleton":"You can set it to false to use the legacy 'Node' mode, which is the default for TypeScript."}
+      {"hash":"59a3fa5fe8fc2f9d","kind":"paragraph","format":"markdown","words":27,"skeleton":"Unless {0} sets {1} itself, setting it to {2} generates the legacy 'Node' mode ({3}), which TypeScript 6 deprecates and TypeScript 7 no longer supports. See {4}the upgrade guide{/4} for how to migrate.","placeholders":["code","code","code","code","link"]}
     ],
     "docs/3.guide/6.going-further/1.internals.md": [
       {"hash":"df61893792c03d85","kind":"frontmatter","format":"plain","words":3,"skeleton":"How Nuxt Works?"},

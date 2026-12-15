@@ -1,0 +1,14 @@
+{
+  "hash": "3a63562379e02be6",
+  "source": "This option is deprecated and will be removed in Nuxt 6, which always uses 'Bundler' resolution. Setting it to {0} logs a warning.",
+  "text": "Diese Option wird nicht mehr empfohlen und in Nuxt 6 entfernt, das immer die „Bundler“-Auflösung verwendet. Wenn du sie auf {0} setzt, wird eine Warnung protokolliert.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Diese Option wird nicht mehr empfohlen und in Nuxt 6 entfernt, das immer die „Bundler“-Auflösung verwendet. Wenn du sie auf {0} setzt, wird eine Warnung protokolliert."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

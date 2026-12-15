@@ -1,0 +1,14 @@
+{
+  "hash": "9a8da104ef9d3634",
+  "source": "With the option set to {0}, and no {1} set in {2}, Nuxt generates {3} (TypeScript's {4} mode) in its TypeScript configurations. TypeScript 6 deprecates this mode and reports it as an error unless {5} is set, and TypeScript 7 removes it. {6} resolution is already the default.",
+  "text": "Lorsque l'option est définie à {0} et qu'aucun {1} n'est défini dans {2}, Nuxt génère {3} (le mode {4} de TypeScript) dans ses configurations TypeScript. TypeScript 6 déprécie ce mode et le signale comme une erreur sauf si {5} est défini, et TypeScript 7 le supprime. La résolution {6} est déjà celle par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Lorsque l'option est définie à {0} et qu'aucun {1} n'est défini dans {2}, Nuxt génère {3} (le mode {4} de TypeScript) dans ses configurations TypeScript. TypeScript 6 déprécie ce mode et le signale comme une erreur sauf si {5} est défini, et TypeScript 7 le supprime. La résolution {6} est déjà celle par défaut."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

@@ -1,0 +1,14 @@
+{
+  "hash": "4e09ddd300de93da",
+  "source": "Remove the option from your {0}, under both {1} and {2} if both are set. The warning names only the key Nuxt reads, which is {3} when both are present:",
+  "text": "Supprimez l'option de votre {0}, sous {1} et sous {2} si les deux sont définis. L'avertissement ne nomme que la clé lue par Nuxt, c'est-à-dire {3} lorsque les deux sont présentes :",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Supprimez l'option de votre {0}, sous {1} et sous {2} si les deux sont définis. L'avertissement ne nomme que la clé lue par Nuxt, c'est-à-dire {3} lorsque les deux sont présentes :"
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

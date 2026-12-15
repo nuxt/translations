@@ -1,0 +1,14 @@
+{
+  "hash": "5eab3ed45792dd77",
+  "source": "If you also set {0} to {1} or {2} in {3}, remove it too. Otherwise the generated TypeScript configurations keep that mode, and Nuxt does not warn about it once the option is gone:",
+  "text": "Wenn du außerdem {0} in {3} auf {1} oder {2} setzt, entferne auch das. Andernfalls behalten die generierten TypeScript-Konfigurationen diesen Modus bei, und Nuxt warnt nicht mehr davor, sobald die Option entfernt ist:",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn du außerdem {0} in {3} auf {1} oder {2} setzt, entferne auch das. Andernfalls behalten die generierten TypeScript-Konfigurationen diesen Modus bei, und Nuxt warnt nicht mehr davor, sobald die Option entfernt ist:"
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

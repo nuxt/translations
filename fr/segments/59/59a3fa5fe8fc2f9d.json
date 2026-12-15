@@ -1,0 +1,14 @@
+{
+  "hash": "59a3fa5fe8fc2f9d",
+  "source": "Unless {0} sets {1} itself, setting it to {2} generates the legacy 'Node' mode ({3}), which TypeScript 6 deprecates and TypeScript 7 no longer supports. See {4}the upgrade guide{/4} for how to migrate.",
+  "text": "À moins que {0} ne définisse lui-même {1}, la définir sur {2} génère l'ancien mode « Node » ({3}), que TypeScript 6 déclare obsolète et que TypeScript 7 ne prend plus en charge. Consultez {4}le guide de mise à niveau{/4} pour savoir comment migrer.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "À moins que {0} ne définisse lui-même {1}, la définir sur {2} génère l'ancien mode « Node » ({3}), que TypeScript 6 déclare obsolète et que TypeScript 7 ne prend plus en charge. Consultez {4}le guide de mise à niveau{/4} pour savoir comment migrer."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "21e4a2d1a13e3f48",
+  "source": "This enables 'Bundler' module resolution mode for TypeScript, which is the recommended setting for frameworks like Nuxt and {0}Vite{/0}. It is enabled by default.",
+  "text": "Cette option active le mode de résolution des modules « Bundler » pour TypeScript, qui est le réglage recommandé pour les frameworks comme Nuxt et {0}Vite{/0}. Elle est activée par défaut.",
+  "origin": "mt",
+  "review": "none",
+  "derived": "update",
+  "prev": "51a7414246bada8f",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Cette option active le mode de résolution des modules « Bundler » pour TypeScript, qui est le réglage recommandé pour les frameworks comme Nuxt et {0}Vite{/0}. Elle est activée par défaut."
+  },
+  "updatedAt": "2026-12-15T16:46:25.185Z"
+}
