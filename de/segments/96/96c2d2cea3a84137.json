@@ -1,0 +1,14 @@
+{
+  "hash": "96c2d2cea3a84137",
+  "source": "When {0} is missing, or at a major Nuxt does not support, {1} warns with the install command and finishes without the router types or the typed route declarations, so a {2} on a fresh clone still succeeds. {3} and {4} stop with the same install command ({5}).",
+  "text": "Wenn {0} fehlt oder in einer Major-Version vorliegt, die Nuxt nicht unterstützt, gibt {1} eine Warnung mit dem Installationsbefehl aus und läuft ohne die Router-Typen und die typisierten Routendeklarationen durch. Ein {2} in einem frisch geklonten Repository funktioniert dadurch weiterhin. {3} und {4} brechen mit demselben Installationsbefehl ab ({5}).",
+  "origin": "mt",
+  "review": "none",
+  "derived": "fresh",
+  "mt": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "promptVersion": "1",
+    "candidate": "Wenn {0} fehlt oder in einer Major-Version vorliegt, die Nuxt nicht unterstützt, gibt {1} eine Warnung mit dem Installationsbefehl aus und läuft ohne die Router-Typen und die typisierten Routendeklarationen durch. Ein {2} in einem frisch geklonten Repository funktioniert dadurch weiterhin. {3} und {4} brechen mit demselben Installationsbefehl ab ({5})."
+  },
+  "updatedAt": "2026-12-15T09:46:30.675Z"
+}

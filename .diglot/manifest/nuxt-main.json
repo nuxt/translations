@@ -2,7 +2,7 @@
   "version": 1,
   "source": "nuxt-main",
   "ref": "main",
-  "sha": "62ed6deac68958123757c4d1d38bcbe324fd101d",
+  "sha": "88ed564b0b4485459a4816995891065da026af0a",
   "policy": "f6e446c627d4102c",
   "files": {
     "docs/.navigation.yml": [
@@ -2240,12 +2240,13 @@
       {"hash":"537d23486eb96a6b","kind":"heading","format":"markdown","words":4,"skeleton":"{0} and {1} Are Peer Dependencies","placeholders":["code","code"]},
       {"hash":"512707ef0d2f0874","kind":"paragraph","format":"markdown","words":3,"skeleton":"🚦 **Impact Level**: Minimal"},
       {"hash":"2eeb11ec1191374a","kind":"heading","format":"markdown","words":2,"skeleton":"What Changed"},
-      {"hash":"9c9a022c0260816a","kind":"paragraph","format":"markdown","words":44,"skeleton":"{0} no longer installs its own copy of {1} and {2}. Both are peer dependencies, and Nuxt builds and runs your app with the copy your project installs. {3} is optional, and only needed when pages are enabled (for example, when your app has a {4} directory or sets {5}).","placeholders":["code","code","code","code","code","code"]},
+      {"hash":"11822659052ff07d","kind":"paragraph","format":"markdown","words":50,"skeleton":"{0} no longer installs its own copy of {1} and {2}. Both are peer dependencies that belong in your project's dependencies, and Nuxt builds and runs your app with the copy your project installs. {3} is optional, and only needed when pages are enabled (for example, when your app has a {4} directory or sets {5}).","placeholders":["code","code","code","code","code","code"]},
       {"hash":"4f91d83bc81bebd0","kind":"paragraph","format":"markdown","words":15,"skeleton":"Nuxt warns at startup if the installed {0} or {1} does not satisfy the range it supports.","placeholders":["code","code"]},
       {"hash":"6b1a8a7d812e5ba3","kind":"heading","format":"markdown","words":3,"skeleton":"Reasons for Change"},
       {"hash":"0fe499ebf07346e6","kind":"paragraph","format":"markdown","words":38,"skeleton":"Vue keeps its rendering state per copy, so every component in an app has to use the same copy of Vue. Taking {0} from your project means Nuxt, your app and your modules all share the copy you install.","placeholders":["code"]},
       {"hash":"08d1284a2cd89690","kind":"heading","format":"markdown","words":2,"skeleton":"Migration Steps"},
       {"hash":"8cef505aa9d51dc7","kind":"paragraph","format":"markdown","words":59,"skeleton":"New Nuxt projects have listed {0} and {1} in their {2} for a long time, so most projects need no changes. If yours does not, Nuxt prompts you to install {3} when it starts, and {4} when pages are enabled. Nuxt requires {5} v5, so if your {6} still lists {7}, upgrade it as well (see the {8}Vue Router migration guide{/8}). You can also add them yourself:","placeholders":["code","code","code","code","code","code","code","code","link"]},
+      {"hash":"96c2d2cea3a84137","kind":"paragraph","format":"markdown","words":42,"skeleton":"When {0} is missing, or at a major Nuxt does not support, {1} warns with the install command and finishes without the router types or the typed route declarations, so a {2} on a fresh clone still succeeds. {3} and {4} stop with the same install command ({5}).","placeholders":["code","code","code","code","code","code"]},
       {"hash":"66e90ed2a08e30a6","kind":"heading","format":"markdown","words":6,"skeleton":"Build-Time Proxy Support Uses Node.js"},
       {"hash":"c98230b9b3ad7283","kind":"paragraph","format":"markdown","words":10,"skeleton":"🚦 **Impact Level**: Minimal (Medium if you build behind a proxy)"},
       {"hash":"2eeb11ec1191374a","kind":"heading","format":"markdown","words":2,"skeleton":"What Changed"},
